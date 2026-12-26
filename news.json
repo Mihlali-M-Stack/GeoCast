@@ -2,7 +2,7 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-26T18:56:54.617828+00:00",
+      "updated": "2026-12-26T19:46:40.727710+00:00",
       "articles": [
         {
           "country": "Brazil",
@@ -23,8 +23,40 @@
       ]
     },
     "Russia": {
-      "updated": "2026-12-26T18:56:54.617828+00:00",
+      "updated": "2026-12-26T19:46:40.727710+00:00",
       "articles": [
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Zelensky Warns of New Russian Strike Before Year-End",
+          "url": "https://www.kyivpost.com/post/94031",
+          "source": "kyivpost.com",
+          "published": "2026-12-26T19:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "url": "https://www.ijpr.org/npr-news/2026-12-26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+          "source": "ijpr.org",
+          "published": "2026-12-26T19:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian strikes kill at least 2, injure 20 in Ukraine after Christmas ceasefire expires",
+          "url": "https://abc11.com/story/russian-strikes-kill-least-2-injure-20-ukraine-christmas-ceasefire-expires/20197583/",
+          "source": "abc11.com",
+          "published": "2026-12-26T19:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Deadly Russian strikes hit Kyiv hours after Christmas ceasefire ends",
+          "url": "https://komonews.com/news/nation-world/deadly-russian-strikes-hit-kyiv-hours-after-christmas-ceasefire-ends-moscow-russia-ukraine-united-states-ukrainian-president-volodymyr-zelenskyy-vladimir-putin-president-donald-trump-orthodox-christmas-new-years-eve",
+          "source": "komonews.com",
+          "published": "2026-12-26T19:15:00+00:00"
+        },
         {
           "country": "Russia",
           "topic": "Conflict",
@@ -56,14 +88,6 @@
           "url": "https://www.arabnews.com/world/zelensky-says-russia-used-north-korean-missiles-on-kyiv-power-plant-3017865",
           "source": "arabnews.com",
           "published": "2026-12-26T19:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Deadly Russian strikes hit Kyiv hours after Christmas ceasefire ends",
-          "url": "https://ktxs.com/news/nation-world/deadly-russian-strikes-hit-kyiv-hours-after-christmas-ceasefire-ends-moscow-russia-ukraine-united-states-ukrainian-president-volodymyr-zelenskyy-vladimir-putin-president-donald-trump-orthodox-christmas-new-years-eve",
-          "source": "ktxs.com",
-          "published": "2026-12-26T18:45:00+00:00"
         },
         {
           "country": "Russia",
@@ -124,14 +148,6 @@
         {
           "country": "Russia",
           "topic": "Conflict",
-          "title": "Russian strikes kill at least 2, injure 20 in Ukraine after Christmas ceasefire expires",
-          "url": "https://abc7ny.com/story/russian-strikes-kill-least-2-injure-20-ukraine-christmas-ceasefire-expires/20197583/",
-          "source": "abc7ny.com",
-          "published": "2026-12-26T18:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
           "title": "Russian stuff blowing up: Ukraine strikes Perm",
           "url": "https://www.dailykos.com/stories/2026/12/26/800146930/community/russian-stuff-blowing-up/",
           "source": "dailykos.com",
@@ -168,28 +184,20 @@
           "url": "https://www.lbc.co.uk/article/russia-hits-kyiv-with-missile-strikes-hours-after-ceasefire-ends-5Hjdpwb_2/",
           "source": "lbc.co.uk",
           "published": "2026-12-26T17:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia fires 11 ballistic missiles in latest attack, over 3,000 Kyiv buildings without heat \u2013 Zelenskyy",
-          "url": "https://en.interfax.com.ua/news/general/1258228.html",
-          "source": "interfax.com.ua",
-          "published": "2026-12-26T17:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian strikes kill at least 5, injure 20 in Ukraine as Christmas ceasefire expires",
-          "url": "https://kxly920.com/2026/12/26/russian-strikes-kill-at-least-2-injure-20-in-ukraine-as-christmas-ceasefire-expires/",
-          "source": "kxly920.com",
-          "published": "2026-12-26T17:45:00+00:00"
         }
       ]
     },
     "India": {
-      "updated": "2026-12-26T18:56:54.617828+00:00",
+      "updated": "2026-12-26T19:46:40.727710+00:00",
       "articles": [
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "M3.3 earthquake strikes near Bhind, India",
+          "url": "https://cedarnews.net/newstasks/1347913/m3-3-earthquake-strikes-near-bhind-india/",
+          "source": "cedarnews.net",
+          "published": "2026-12-26T19:15:00+00:00"
+        },
         {
           "country": "India",
           "topic": "Conflict",
@@ -341,19 +349,11 @@
           "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/himanta-biswa-sarma-re-elected-badminton-association-of-india-president-for-third-term",
           "source": "sentinelassam.com",
           "published": "2026-12-26T15:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Cyber",
-          "title": "Cyberattacks hit SBI, BoI, 6 other Indian banks: Is your bank on the list? What happened? How to keep your money safe",
-          "url": "https://www.livemint.com/industry/banking/cyberattacks-hit-sbi-boi-6-other-indian-banks-is-your-bank-on-the-list-what-happened-how-to-keep-your-money-safe-11798292058625.html",
-          "source": "livemint.com",
-          "published": "2026-12-26T15:00:00+00:00"
         }
       ]
     },
     "China": {
-      "updated": "2026-12-26T18:56:54.617828+00:00",
+      "updated": "2026-12-26T19:46:40.727710+00:00",
       "articles": [
         {
           "country": "China",
@@ -462,7 +462,7 @@
       ]
     },
     "South Africa": {
-      "updated": "2026-12-26T18:56:54.617828+00:00",
+      "updated": "2026-12-26T19:46:40.727710+00:00",
       "articles": [
         {
           "country": "South Africa",
@@ -475,7 +475,7 @@
       ]
     },
     "Egypt": {
-      "updated": "2026-12-26T18:56:54.617828+00:00",
+      "updated": "2026-12-26T19:46:40.727710+00:00",
       "articles": [
         {
           "country": "Egypt",
@@ -488,7 +488,7 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-26T18:56:54.617828+00:00",
+      "updated": "2026-12-26T19:46:40.727710+00:00",
       "articles": [
         {
           "country": "Ethiopia",
@@ -637,7 +637,7 @@
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-26T18:56:54.617828+00:00",
+      "updated": "2026-12-26T19:46:40.727710+00:00",
       "articles": [
         {
           "country": "Indonesia",
@@ -714,8 +714,16 @@
       ]
     },
     "Iran": {
-      "updated": "2026-12-26T18:56:54.617828+00:00",
+      "updated": "2026-12-26T19:46:40.727710+00:00",
       "articles": [
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran-Aligned Terror Group in Iraq Claims Revenge Attack Against US Base in Kuwait",
+          "url": "https://www.theepochtimes.com/world/iran-aligned-terror-group-in-iraq-claims-revenge-attack-against-us-base-in-kuwait-6141473",
+          "source": "theepochtimes.com",
+          "published": "2026-12-26T19:15:00+00:00"
+        },
         {
           "country": "Iran",
           "topic": "Political",
@@ -867,34 +875,26 @@
           "url": "https://www.siasat.com/iran-warns-us-of-attacks-on-ai-infrastructure-across-middle-east-3608396/",
           "source": "siasat.com",
           "published": "2026-12-26T13:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iraq sends pro-Iran politician to Tehran talks after ship attacks cause $700m in damage",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage/",
-          "source": "thenationalnews.com",
-          "published": "2026-12-26T13:00:00+00:00"
         }
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-26T18:56:54.617828+00:00",
+      "updated": "2026-12-26T19:46:40.727710+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+          "url": "https://mymotherlode.com/news/national/11415593/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile.html",
+          "source": "mymotherlode.com",
+          "published": "2026-12-26T19:15:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Conflict",
           "title": "Houthis claim attacks on 2 power stations, radar system in Saudi Arabia",
           "url": "https://aa.com.tr/en/middle-east/houthis-claim-attacks-on-2-power-stations-radar-system-in-saudi-arabia/4171973",
           "source": "aa.com.tr",
-          "published": "2026-12-26T19:00:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
-          "url": "https://www.ksat.com/news/world/2026/12/26/debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed/",
-          "source": "ksat.com",
           "published": "2026-12-26T19:00:00+00:00"
         },
         {
@@ -1044,15 +1044,15 @@
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-26T18:56:54.617828+00:00",
+      "updated": "2026-12-26T19:46:40.727710+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
           "topic": "Conflict",
           "title": "UAE condemns terrorist attack on military patrol in Chad",
-          "url": "http://www.bignewsnetwork.com/news/279526707/uae-condemns-terrorist-attack-on-military-patrol-in-chad",
-          "source": "bignewsnetwork.com",
-          "published": "2026-12-26T19:00:00+00:00"
+          "url": "http://www.africaleader.com/news/279526707/uae-condemns-terrorist-attack-on-military-patrol-in-chad",
+          "source": "africaleader.com",
+          "published": "2026-12-26T19:15:00+00:00"
         },
         {
           "country": "United Arab Emirates",
