@@ -1,9 +1,554 @@
 {
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
-    "Saudi Arabia": {
-      "updated": "2026-12-26T13:44:02.247863+00:00",
+    "Brazil": {
+      "updated": "2026-12-26T13:56:06.765930+00:00",
+      "articles": [
+        {
+          "country": "Brazil",
+          "topic": "Climate",
+          "title": "Rio Faces 41C Heat as Southern Brazil Floods",
+          "url": "https://www.riotimesonline.com/brazil-heat-warning-rio-sao-paulo-south-floods-dec-2026/",
+          "source": "riotimesonline.com",
+          "published": "2026-12-26T11:15:00+00:00"
+        }
+      ]
+    },
+    "Russia": {
+      "updated": "2026-12-26T13:56:06.765930+00:00",
+      "articles": [
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Fresh Attacks Reported As Ukraine-Russia Ceasefire Ends",
+          "url": "https://590kqnt.iheart.com/content/2026-12-26-fresh-attacks-reported-as-ukraine-russia-ceasefire-ends/",
+          "source": "iheart.com",
+          "published": "2026-12-26T13:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian missiles hit Ukrainian capital as Christmas truce ends",
+          "url": "https://www.newsandstar.co.uk/news/national/26847567.russian-missiles-hit-ukrainian-capital-christmas-truce-ends/",
+          "source": "newsandstar.co.uk",
+          "published": "2026-12-26T13:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends \u2013 Ghanamma.com",
+          "url": "https://www.ghanamma.com/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-7/",
+          "source": "ghanamma.com",
+          "published": "2026-12-26T13:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "url": "https://www.wuky.org/npr-news/2026-12-26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+          "source": "wuky.org",
+          "published": "2026-12-26T13:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Sanctions",
+          "title": "\u00a3300 million mansion in heart of London rotting away after sanctions over Russian invasion of Ukraine",
+          "url": "https://www.aol.co.uk/articles/300-million-mansion-heart-london-120625000.html",
+          "source": "aol.co.uk",
+          "published": "2026-12-26T13:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 and wounding 13",
+          "url": "http://www.leadertelegram.com/news/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1-and-wounding-13/article_0543d241-75eb-5f01-a765-9dbdd09749d8.html",
+          "source": "leadertelegram.com",
+          "published": "2026-12-26T13:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian strikes leave large swathes of Kyiv without water and power as Christmas truce ends",
+          "url": "https://kesq.com/news/national-world/cnn-world/2026/12/26/russian-missiles-and-drones-pummel-ukraine-as-christmas-truce-ends/",
+          "source": "kesq.com",
+          "published": "2026-12-26T13:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Nato to boost defences after suspected Russian missile shot down in Finland",
+          "url": "https://metro.co.uk/2026/12/26/nato-boost-defences-suspected-russian-missile-shot-finland-29863454/",
+          "source": "metro.co.uk",
+          "published": "2026-12-26T12:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "'Dangerous incident': Finland warns of escalating risks after Russian missile breach - London Business News",
+          "url": "https://londonlovesbusiness.com/dangerous-incident-finland-warns-of-escalating-risks-after-russian-missile-breach/",
+          "source": "londonlovesbusiness.com",
+          "published": "2026-12-26T12:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+          "url": "https://www.breakingnews.ie/world/nato-to-bolster-defences-after-suspected-russian-missile-shot-down-over-finland-1583348425.html",
+          "source": "breakingnews.ie",
+          "published": "2026-12-26T12:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Finland says airspace violated, suspects Russian military aircraft",
+          "url": "https://thefrontierpost.com/finland-says-airspace-violated-suspects-russian-military-aircraft/",
+          "source": "thefrontierpost.com",
+          "published": "2026-12-26T12:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian missiles target Kyiv after Christmas truce ends",
+          "url": "https://thefrontierpost.com/russian-missiles-target-kyiv-after-christmas-truce-ends/",
+          "source": "thefrontierpost.com",
+          "published": "2026-12-26T12:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+          "url": "https://www.hawaiitribune-herald.com/2026/12/26/nation-world-news/finland-says-object-it-shot-down-was-highly-likely-russian-cruise-missile-reports-new-airspace-violation/",
+          "source": "hawaiitribune-herald.com",
+          "published": "2026-12-26T12:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "One dead in Kyiv as Russia resumes missile strikes after Christmas truce | Indiablooms - First Portal on Digital News Management",
+          "url": "https://www.indiablooms.com/world/one-dead-in-kyiv-as-russia-resumes-missile-strikes-after-christmas-truce/details",
+          "source": "indiablooms.com",
+          "published": "2026-12-26T12:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian Missiles Strike Kyiv After Christmas Ceasefire Expires, Injuring 11",
+          "url": "https://newsroomamerica.com/a/RGCsPmjTtqjg1a7RbcRRGS4L5vO/ukraine_s_general_staff_says_russia_launched_101_attacks_during_the_48_hour_truce_while_moscow_accused_kyiv_of_346_violations_and_rejected_any_extension.html",
+          "source": "newsroomamerica.com",
+          "published": "2026-12-26T12:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia resumes strikes on Ukraine's military infrastructure after truce",
+          "url": "http://www.russiaherald.com/news/279526094/russia-resumes-strikes-on-ukraine-military-infrastructure-after-truce",
+          "source": "russiaherald.com",
+          "published": "2026-12-26T12:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+          "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+          "source": "cnbc.com",
+          "published": "2026-12-26T12:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia attacks Kyiv after Christmas ceasefire, 1 person killed",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/26/russia-attacks-kyiv-after-christmas-ceasefire-1-person-killed",
+          "source": "freemalaysiatoday.com",
+          "published": "2026-12-26T11:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Fresh Attacks Reported As Ukraine-Russia Ceasefire Ends | Newstalk 1400, 104.5, and 105.9 WJMX",
+          "url": "https://newstalk1400online.iheart.com/content/2026-12-26-fresh-attacks-reported-as-ukraine-russia-ceasefire-ends/",
+          "source": "iheart.com",
+          "published": "2026-12-26T11:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Likely Russian missile shot down over Finland an act of provocation, Carney says",
+          "url": "https://www.theglobeandmail.com/politics/article-carney-says-likely-downed-object-over-finland-russian-missile/",
+          "source": "theglobeandmail.com",
+          "published": "2026-12-26T11:45:00+00:00"
+        }
+      ]
+    },
+    "India": {
+      "updated": "2026-12-26T13:56:06.765930+00:00",
+      "articles": [
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Indian family injured in Riyadh airport attack returns home after treatment: Embassy",
+          "url": "https://www.prokerala.com/news/articles/a1853872.html",
+          "source": "prokerala.com",
+          "published": "2026-12-26T13:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Arab News | Indian seafarers groups raise concerns after sailors go missing following vessel attack off Oman",
+          "url": "https://www.arabnews.com/world/indian-seafarers-groups-raise-concerns-after-sailors-go-missing-following-vessel-attack-off-oman-3017842",
+          "source": "arabnews.com",
+          "published": "2026-12-26T12:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Climate",
+          "title": "Meet Popatrao Pawar: The Padma Shri awardee who turned drought-hit Hiware Bazar into India's 'crorepati village'",
+          "url": "https://www.moneycontrol.com/education/meet-popatrao-pawar-the-padma-shri-awardee-who-turned-drought-hit-hiware-bazar-into-india-s-crorepati-village-article-14111651.html",
+          "source": "moneycontrol.com",
+          "published": "2026-12-26T12:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Cardinal Baselios, in Christmas message, condemns attacks on Christians in India | News Headlines",
+          "url": "https://www.catholicculture.org/news/headlines/index.cfm?storyid=71657",
+          "source": "catholicculture.org",
+          "published": "2026-12-26T12:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India-EU Free Trade Agreement: India-EU FTA: Beyond tariff cuts, what the deal unlocks for Indian businesses",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-free-trade-agreement-fta-tariff-cuts-services-digital-trade-intellectual-property-customs-msmes-carbon-border-tax/articleshow/137059730.cms",
+          "source": "indiatimes.com",
+          "published": "2026-12-26T12:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "M3.6 earthquake strikes near Dondi, India",
+          "url": "https://cedarnews.net/newstasks/1345733/m3-6-earthquake-strikes-near-dondi-india/",
+          "source": "cedarnews.net",
+          "published": "2026-12-26T12:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "HIL is shaping the future of Indian and global hockey, says HI president RP Singh",
+          "url": "https://www.prokerala.com/news/articles/a1853831.html",
+          "source": "prokerala.com",
+          "published": "2026-12-26T11:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Explained: India's new rules bar OCIs and foreigners from taking part in protests",
+          "url": "https://www.newindianexpress.com/explainers/2026/Dec/26/explained-indias-new-rules-bar-ocis-and-foreigners-from-taking-part-in-protests",
+          "source": "newindianexpress.com",
+          "published": "2026-12-26T11:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Putin signs decree to conscript 286,000 Russians for military service in 2027 \u2013 The Indian Awaaz",
+          "url": "https://theindianawaaz.com/putin-signs-decree-to-conscript-286000-russians-for-military-service-in-2027/",
+          "source": "theindianawaaz.com",
+          "published": "2026-12-26T11:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Canadian government updates travel advisory for India",
+          "url": "https://cedarnews.net/newstasks/1345445/canadian-government-updates-travel-advisory-india/",
+          "source": "cedarnews.net",
+          "published": "2026-12-26T11:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "EU trade pact opens doors for Indian exporters, but tough standards pose challenge",
+          "url": "https://www.thehindubusinessline.com/economy/eu-trade-pact-opens-doors-for-indian-exporters-but-tough-standards-pose-challenge/article71858902.ece",
+          "source": "thehindubusinessline.com",
+          "published": "2026-12-26T11:15:00+00:00"
+        }
+      ]
+    },
+    "China": {
+      "updated": "2026-12-26T13:56:06.765930+00:00",
+      "articles": [
+        {
+          "country": "China",
+          "topic": "Political",
+          "title": "Taiwan to remove Chinese drones and components from government supply chains by 2028",
+          "url": "http://www.shanghainews.net/news/279526049/taiwan-to-remove-chinese-drones-and-components-from-government-supply-chains-by-2028",
+          "source": "shanghainews.net",
+          "published": "2026-12-26T13:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "Kazakhstan builds a new road link to strengthen China-Europe trade",
+          "url": "https://www.euronews.com/2026/12/26/kazakhstan-builds-a-new-road-link-to-strengthen-china-europe-trade",
+          "source": "euronews.com",
+          "published": "2026-12-26T13:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Climate",
+          "title": "Built to prevent flooding, this dam in China could shift Earth's axis and make days longer",
+          "url": "https://www.cronista.com/en/today/built-to-prevent-flooding-this-dam-in-china-could-shift-earths-axis-and-make-days-longer/",
+          "source": "cronista.com",
+          "published": "2026-12-26T12:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "U.S. and China will extend trade truce for six months",
+          "url": "https://www.theglobeandmail.com/business/article-us-china-extend-busan-trade-deal-december-23/",
+          "source": "theglobeandmail.com",
+          "published": "2026-12-26T12:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Political",
+          "title": "China Unicom appoints Tang as president",
+          "url": "https://www.telecompaper.com:443/news/china-unicom-appoints-tang-as-president--1592904",
+          "source": "telecompaper.com",
+          "published": "2026-12-26T12:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Political",
+          "title": "Chinese Embassy in Japan lodges strong protest over verdict in intrusion case",
+          "url": "http://www.japanherald.com/news/279522356/chinese-embassy-in-japan-lodges-strong-protest-over-verdict-in-intrusion-case",
+          "source": "japanherald.com",
+          "published": "2026-12-26T11:30:00+00:00"
+        }
+      ]
+    },
+    "South Africa": {
+      "updated": "2026-12-26T13:56:06.765930+00:00",
       "articles": []
+    },
+    "Egypt": {
+      "updated": "2026-12-26T13:56:06.765930+00:00",
+      "articles": []
+    },
+    "Ethiopia": {
+      "updated": "2026-12-26T13:56:06.765930+00:00",
+      "articles": [
+        {
+          "country": "Ethiopia",
+          "topic": "Conflict",
+          "title": "Tension surges between Ethiopia and Sudan's army-backed government over 'act of war'",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/26/tensions-between-ethiopia-and-sudans-military-backed-government-spike/",
+          "source": "thenationalnews.com",
+          "published": "2026-12-26T13:00:00+00:00"
+        },
+        {
+          "country": "Ethiopia",
+          "topic": "Conflict",
+          "title": "Three Dead as Sudan Army Says RSF Attacked from Ethiopia",
+          "url": "https://english.aawsat.com/arab-world/5356723-three-dead-sudan-army-says-rsf-attacked-ethiopia",
+          "source": "aawsat.com",
+          "published": "2026-12-26T12:30:00+00:00"
+        },
+        {
+          "country": "Ethiopia",
+          "topic": "Conflict",
+          "title": "Ethiopia rejects Sudan's border attack allegations, calls for ceasefire \u2013 Ghanamma.com",
+          "url": "https://www.ghanamma.com/2026/12/26/ethiopia-rejects-sudans-border-attack-allegations-calls-for-ceasefire-4/",
+          "source": "ghanamma.com",
+          "published": "2026-12-26T12:00:00+00:00"
+        },
+        {
+          "country": "Ethiopia",
+          "topic": "Conflict",
+          "title": "Ethiopia calls Sudan border conflict alarming, denies attacks came from its territory",
+          "url": "https://ksevradio.com/ethiopia-calls-sudan-border-conflict-alarming-denies-attacks-came-from-its-territory/",
+          "source": "ksevradio.com",
+          "published": "2026-12-26T11:45:00+00:00"
+        },
+        {
+          "country": "Ethiopia",
+          "topic": "Conflict",
+          "title": "Drone strikes kill 3 in Sudan as army reports RSF incursion from Ethiopia",
+          "url": "https://www.dailysabah.com/world/africa/drone-strikes-kill-3-in-sudan-as-army-reports-rsf-incursion-from-ethiopia",
+          "source": "dailysabah.com",
+          "published": "2026-12-26T11:45:00+00:00"
+        },
+        {
+          "country": "Ethiopia",
+          "topic": "Conflict",
+          "title": "Sudan says Ethiopian 'aggression' via Rapid Support Forces is 'declaration of war'",
+          "url": "https://article.wn.com/view/2026/12/26/Sudan_says_Ethiopian_aggression_via_Rapid_Support_Forces_is_/",
+          "source": "wn.com",
+          "published": "2026-12-26T11:15:00+00:00"
+        },
+        {
+          "country": "Ethiopia",
+          "topic": "Conflict",
+          "title": "What's happening along the Sudan-Ethiopia border? | Sudan war News",
+          "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
+          "source": "aljazeera.com",
+          "published": "2026-12-26T11:15:00+00:00"
+        }
+      ]
+    },
+    "Indonesia": {
+      "updated": "2026-12-26T13:56:06.765930+00:00",
+      "articles": [
+        {
+          "country": "Indonesia",
+          "topic": "Conflict",
+          "title": "M3.2 earthquake strikes near Ruteng, Indonesia",
+          "url": "https://cedarnews.net/newstasks/1345763/m3-2-earthquake-strikes-near-ruteng-indonesia-11/",
+          "source": "cedarnews.net",
+          "published": "2026-12-26T12:15:00+00:00"
+        },
+        {
+          "country": "Indonesia",
+          "topic": "Conflict",
+          "title": "M3.4 earthquake strikes near Lewoleba, Indonesia",
+          "url": "https://cedarnews.net/newstasks/1345683/m3-4-earthquake-strikes-near-lewoleba-indonesia-2/",
+          "source": "cedarnews.net",
+          "published": "2026-12-26T12:00:00+00:00"
+        }
+      ]
+    },
+    "Iran": {
+      "updated": "2026-12-26T13:56:06.765930+00:00",
+      "articles": [
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iraq sends pro-Iran politician to Tehran talks after ship attacks cause $700m in damage",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage/",
+          "source": "thenationalnews.com",
+          "published": "2026-12-26T13:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iraqi delegation in Iran for talks on tanker attacks, armed groups",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/26/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-armed-groups",
+          "source": "freemalaysiatoday.com",
+          "published": "2026-12-26T12:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Report: Iraqi Delegation in Iran for Talks on Tanker Attacks, Factions",
+          "url": "https://english.aawsat.com/arab-world/5357064-report-iraqi-delegation-iran-talks-tanker-attacks-factions",
+          "source": "aawsat.com",
+          "published": "2026-12-26T12:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iraqi delegation in Iran for talks on tanker attacks, factions: security source",
+          "url": "https://thefrontierpost.com/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source/",
+          "source": "thefrontierpost.com",
+          "published": "2026-12-26T12:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+          "url": "https://www.hawaiitribune-herald.com/2026/12/26/nation-world-news/iran-backed-iraq-militia-says-it-attacked-us-base-in-kuwait/",
+          "source": "hawaiitribune-herald.com",
+          "published": "2026-12-26T12:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran Says No Serious Talks with US to End War",
+          "url": "https://english.aawsat.com/world/5357074-iran-says-no-serious-talks-us-end-war",
+          "source": "aawsat.com",
+          "published": "2026-12-26T12:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iraq security source denies reported strike in pro-Iran group's stronghold",
+          "url": "https://mobile.naharnet.com/stories/en/324658-iraq-security-source-denies-reported-strike-in-pro-iran-group-s-stronghold",
+          "source": "naharnet.com",
+          "published": "2026-12-26T12:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Editorial: Trump's war with Iran poised to slog into the new year",
+          "url": "https://www.thetimes-tribune.com/2026/12/26/editorial-trumps-war-with-iran-poised-to-slog-into-the-new-year/",
+          "source": "thetimes-tribune.com",
+          "published": "2026-12-26T12:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran says third tanker on fire after mine strike east of Strait of Hormuz",
+          "url": "https://cedarnews.net/newstasks/1345571/iran-third-tanker-says-fire-mine-strike/",
+          "source": "cedarnews.net",
+          "published": "2026-12-26T11:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Political",
+          "title": "Macron calls on Iranian president to stop 'hostile actions' against France",
+          "url": "https://mobile.naharnet.com/stories/en/324660-macron-calls-on-iranian-president-to-stop-hostile-actions-against-france",
+          "source": "naharnet.com",
+          "published": "2026-12-26T11:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Arab News | Iraqi delegation in Iran for talks on tanker attacks, factions: security source",
+          "url": "https://www.arabnews.com/middle-east/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source-3017835",
+          "source": "arabnews.com",
+          "published": "2026-12-26T11:15:00+00:00"
+        }
+      ]
+    },
+    "Saudi Arabia": {
+      "updated": "2026-12-26T13:56:06.765930+00:00",
+      "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Economic",
+          "title": "Arab News | Saudi ports reshaping regional trade flows as logistics resilience drives growth",
+          "url": "https://www.arabnews.com/business/saudi-ports-reshaping-regional-trade-flows-as-logistics-resilience-drives-growth-3017653",
+          "source": "arabnews.com",
+          "published": "2026-12-26T12:45:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "General Saree Reports Fresh Saudi Attacks on Yemen - Islamic Invitation Turkey",
+          "url": "https://www.islamicinvitationturkey.com/general-saree-reports-fresh-saudi-attacks-on-yemen/",
+          "source": "islamicinvitationturkey.com",
+          "published": "2026-12-26T12:30:00+00:00"
+        }
+      ]
+    },
+    "United Arab Emirates": {
+      "updated": "2026-12-26T13:56:06.765930+00:00",
+      "articles": [
+        {
+          "country": "United Arab Emirates",
+          "topic": "Cyber",
+          "title": "UAE urges heightened cybersecurity measures across vital sectors",
+          "url": "http://thepeninsulaqatar.com/article/26/12/2026/uae-urges-heightened-cybersecurity-measures-across-vital-sectors",
+          "source": "thepeninsulaqatar.com",
+          "published": "2026-12-26T12:30:00+00:00"
+        },
+        {
+          "country": "United Arab Emirates",
+          "topic": "Political",
+          "title": "The Supervisory Committee For Initiatives Under The 'Sheikha Hind Bint Maktoum Family Programme' Discusses Strengthening Government Integration And Enhancing Services For Emirati Families #Dubai",
+          "url": "https://www.dubaicityguide.com/site/news/news-details.asp?newsid=80250",
+          "source": "dubaicityguide.com",
+          "published": "2026-12-26T12:00:00+00:00"
+        }
+      ]
     }
   }
 }
