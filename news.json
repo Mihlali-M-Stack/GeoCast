@@ -2,7 +2,7 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-26T15:45:56.981602+00:00",
+      "updated": "2026-12-26T16:49:49.233152+00:00",
       "articles": [
         {
           "country": "Brazil",
@@ -23,173 +23,261 @@
       ]
     },
     "Russia": {
-      "updated": "2026-12-26T15:45:56.981602+00:00",
+      "updated": "2026-12-26T16:49:49.233152+00:00",
       "articles": [
         {
           "country": "Russia",
           "topic": "Conflict",
-          "title": "Russian strikes leave large swaths of Kyiv without water, power",
-          "url": "https://www.wmur.com/article/russian-strikes-leave-large-swaths-of-kyiv-without-water-and-power-as-christmas-truce-ends-ukraine-war/74795775",
-          "source": "wmur.com",
-          "published": "2026-12-26T15:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Fresh Attacks Reported As Ukraine-Russia Ceasefire Ends | NewsRadio 1450/1370 WKIP",
-          "url": "https://1450wkip.iheart.com/content/2026-12-26-fresh-attacks-reported-as-ukraine-russia-ceasefire-ends/",
-          "source": "iheart.com",
-          "published": "2026-12-26T15:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-          "url": "https://cyprus-mail.com/2026/12/26/russia-pounds-kyiv-with-missiles-shortly-after-first-christmas-ceasefire-ends",
-          "source": "cyprus-mail.com",
-          "published": "2026-12-26T15:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia resumes strikes against Ukrainian targets after ceasefire expires-Xinhua",
-          "url": "https://english.news.cn/europe/20261226/6015a92be4b847179a65ca65ffdec3e6/c.html",
-          "source": "english.news.cn",
-          "published": "2026-12-26T15:15:00+00:00"
+          "title": "Russian strikes leave much of Kyiv without water, power after Christmas truce",
+          "url": "https://www.wtxl.com/politics/russia/russian-strikes-leave-much-of-kyiv-without-water-power-after-christmas-truce",
+          "source": "wtxl.com",
+          "published": "2026-12-26T17:00:00+00:00"
         },
         {
           "country": "Russia",
           "topic": "Conflict",
           "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-          "url": "http://www.thegazette.com/news/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/article_1cd421a1-eccb-5947-9a27-f7214d8e7fee.html",
-          "source": "thegazette.com",
-          "published": "2026-12-26T15:15:00+00:00"
+          "url": "https://www.news-gazette.com/news/nation-world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/article_ca701c77-ca96-5c5d-a061-020d439dc210.html",
+          "source": "news-gazette.com",
+          "published": "2026-12-26T17:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "url": "https://www.the-star.co.ke/news/world/2026-12-26-finland-accuses-russia-of-new-airspace-violation-days-after-shooting-down-suspected-missile",
+          "source": "the-star.co.ke",
+          "published": "2026-12-26T17:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Deadly Russian strikes hit Kyiv hours after Christmas ceasefire ends",
+          "url": "https://cbs2iowa.com/news/nation-world/deadly-russian-strikes-hit-kyiv-hours-after-christmas-ceasefire-ends-moscow-russia-ukraine-united-states-ukrainian-president-volodymyr-zelenskyy-vladimir-putin-president-donald-trump-orthodox-christmas-new-years-eve",
+          "source": "cbs2iowa.com",
+          "published": "2026-12-26T17:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian strikes kill at least 2, injure 20 in Ukraine after Christmas ceasefire expires",
+          "url": "https://abc7chicago.com/story/russian-strikes-kill-least-2-injure-20-ukraine-christmas-ceasefire-expires/20197583/",
+          "source": "abc7chicago.com",
+          "published": "2026-12-26T17:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian strikes leave large swaths of Kyiv without water, power",
+          "url": "https://www.wesh.com/article/russian-strikes-leave-large-swaths-of-kyiv-without-water-and-power-as-christmas-truce-ends-ukraine-war/74795775",
+          "source": "wesh.com",
+          "published": "2026-12-26T16:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine-Russia war latest: One killed in missile attack on Kyiv as Russia ends Christmas ceasefire",
+          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
+          "source": "independent.co.uk",
+          "published": "2026-12-26T16:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 - WSVN 7News | Miami News, Weather, Sports",
+          "url": "https://wsvn.com/news/us-world/russian-missiles-kill-kyiv/",
+          "source": "wsvn.com",
+          "published": "2026-12-26T16:30:00+00:00"
         },
         {
           "country": "Russia",
           "topic": "Conflict",
           "title": "Fresh Attacks Reported As Ukraine-Russia Ceasefire Ends",
-          "url": "https://wrak.iheart.com/content/2026-12-26-fresh-attacks-reported-as-ukraine-russia-ceasefire-ends/",
+          "url": "https://powertalk967.iheart.com/content/2026-12-26-fresh-attacks-reported-as-ukraine-russia-ceasefire-ends/",
           "source": "iheart.com",
-          "published": "2026-12-26T15:15:00+00:00"
+          "published": "2026-12-26T16:15:00+00:00"
         },
         {
           "country": "Russia",
           "topic": "Conflict",
-          "title": "Finland accuses Russian military plane of violating its airspace",
-          "url": "https://www.dailymail.com/news/article-16394795/Finland-Russian-military-plane-violating-airspac.html",
-          "source": "dailymail.com",
-          "published": "2026-12-26T15:15:00+00:00"
+          "title": "Russia resumes attacks on Ukraine after two-day Christmas ceasefire, strikes 10 regions",
+          "url": "https://www.moneycontrol.com/world/russia-resumes-attacks-on-ukraine-after-two-day-christmas-ceasefire-strikes-10-regions-article-14111716.html",
+          "source": "moneycontrol.com",
+          "published": "2026-12-26T16:15:00+00:00"
         },
         {
           "country": "Russia",
           "topic": "Conflict",
-          "title": "Fresh Attacks Reported As Ukraine-Russia Ceasefire Ends | News Radio 1410 AM & 100.9 FM",
-          "url": "https://newsradio1410.iheart.com/content/2026-12-26-fresh-attacks-reported-as-ukraine-russia-ceasefire-ends/",
+          "title": "Russia Resumes Ukraine Strikes As Finland Tensions Rise",
+          "url": "https://www.worthynews.com/120013-russia-ukraine-strikes-finland-tensions",
+          "source": "worthynews.com",
+          "published": "2026-12-26T16:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "The Russia-Ukraine Christmas Ceasefire Just Ended. Moscow Resumed Its Strikes.",
+          "url": "https://www.ibtimes.com/russia-ukraine-christmas-ceasefire-just-ended-moscow-resumed-its-strikes-3811296",
+          "source": "ibtimes.com",
+          "published": "2026-12-26T16:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia resumes strikes against Ukrainian targets after ceasefire expires",
+          "url": "http://www.bignewsnetwork.com/news/279526481/russia-resumes-strikes-against-ukrainian-targets-after-ceasefire-expires",
+          "source": "bignewsnetwork.com",
+          "published": "2026-12-26T16:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian strikes hit Kyiv after Christmas truce ends",
+          "url": "https://www.ckom.com/2026/12/26/russian-strikes-hit-kyiv-after-christmas-truce-ends/",
+          "source": "ckom.com",
+          "published": "2026-12-26T16:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+          "url": "https://www.aol.com/articles/russia-attacks-kyiv-missiles-ceasefire-012937000.html",
+          "source": "aol.com",
+          "published": "2026-12-26T15:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
+          "url": "https://www.naharnet.com:443/stories/en/324663-russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends",
+          "source": "naharnet.com",
+          "published": "2026-12-26T15:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine Hit By Deadly Russian Strikes After Christmas Cease-Fire Ends",
+          "url": "https://www.rferl.org/a/ukraine-hit-by-strikes-after-cease-fire/33928291.html",
+          "source": "rferl.org",
+          "published": "2026-12-26T15:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Polish F-16s intercept Russian Su-24MR as Moscow claims Flamingo missile in Finland",
+          "url": "https://www.bankingnews.gr/diethni/articles/919323/polish-f-16s-intercept-russian-su-24mr-as-moscow-claims-flamingo-missile-in-finland",
+          "source": "bankingnews.gr",
+          "published": "2026-12-26T15:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Fresh Attacks Reported As Ukraine-Russia Ceasefire Ends | WJBO Newsradio 1150 AM & 98.7 FM",
+          "url": "https://wjbo.iheart.com/content/2026-12-26-fresh-attacks-reported-as-ukraine-russia-ceasefire-ends/",
           "source": "iheart.com",
-          "published": "2026-12-26T15:15:00+00:00"
+          "published": "2026-12-26T15:30:00+00:00"
         },
         {
           "country": "Russia",
           "topic": "Conflict",
-          "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
-          "url": "https://bdnews24.com/world/vph1sfww1b",
-          "source": "bdnews24.com",
-          "published": "2026-12-26T15:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Thousands without heating in Kyiv as Russia resumes strikes",
-          "url": "https://www.breitbart.com/news/russian-missiles-target-kyiv-after-christmas-truce-ends/",
-          "source": "breitbart.com",
-          "published": "2026-12-26T15:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian strikes leave 3,000 Kyiv apartment buildings without heating",
-          "url": "https://www.dailysabah.com/world/europe/russian-strikes-leave-3000-kyiv-apartment-buildings-without-heating",
-          "source": "dailysabah.com",
-          "published": "2026-12-26T15:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Fresh Attacks Reported As Ukraine-Russia Ceasefire Ends | NewsRadio 1370 AM & 92.9 FM WSPD",
-          "url": "https://wspd.iheart.com/content/2026-12-26-fresh-attacks-reported-as-ukraine-russia-ceasefire-ends/",
+          "title": "Fresh Attacks Reported As Ukraine-Russia Ceasefire Ends | News Radio 103.1 and 810 WGY",
+          "url": "https://wgy.iheart.com/content/2026-12-26-fresh-attacks-reported-as-ukraine-russia-ceasefire-ends/",
           "source": "iheart.com",
-          "published": "2026-12-26T14:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Economic",
-          "title": "Russia and Ukraine trade violation claims as Christmas truce ends",
-          "url": "https://article.wn.com/view/2026/12/26/Russia_and_Ukraine_trade_violation_claims_as_Christmas_truce/",
-          "source": "wn.com",
-          "published": "2026-12-26T14:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia resumes attacks on Kyiv hours after Christmas cease-fire ends",
-          "url": "https://article.wn.com/view/2026/12/26/Russia_resumes_attacks_on_Kyiv_hours_after_Christmas_ceasefi/",
-          "source": "wn.com",
-          "published": "2026-12-26T14:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Europe to bolster air defences after Finland downs suspected Russian missile, reports new airspace violation",
-          "url": "https://article.wn.com/view/2026/12/26/Europe_to_bolster_air_defences_after_Finland_downs_suspected/",
-          "source": "wn.com",
-          "published": "2026-12-26T14:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-          "url": "https://www.wknofm.org/news-from-npr/2026-12-26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-          "source": "wknofm.org",
-          "published": "2026-12-26T14:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "After Russian attack, National Opera of Ukraine debuts new ballet",
-          "url": "https://www.wknofm.org/culture-npr/2026-12-25/after-russian-attack-national-opera-of-ukraine-debuts-new-ballet",
-          "source": "wknofm.org",
-          "published": "2026-12-26T14:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian missiles target Kyiv after Christmas truce ends",
-          "url": "https://article.wn.com/view/2026/12/26/Russian_missiles_target_Kyiv_after_Christmas_truce_ends_2d/",
-          "source": "wn.com",
-          "published": "2026-12-26T14:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Fresh Attacks Reported As Ukraine-Russia Ceasefire Ends | Talk Radio 105.9",
-          "url": "https://knrs.iheart.com/content/2026-12-26-fresh-attacks-reported-as-ukraine-russia-ceasefire-ends/",
-          "source": "iheart.com",
-          "published": "2026-12-26T14:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Finland says object shot down in its airspace was likely a Russian cruise missile",
-          "url": "https://article.wn.com/view/2026/12/26/Finland_says_object_shot_down_in_its_airspace_was_likely_a_R/",
-          "source": "wn.com",
-          "published": "2026-12-26T14:30:00+00:00"
+          "published": "2026-12-26T15:30:00+00:00"
         }
       ]
     },
     "India": {
-      "updated": "2026-12-26T15:45:56.981602+00:00",
+      "updated": "2026-12-26T16:49:49.233152+00:00",
       "articles": [
+        {
+          "country": "India",
+          "topic": "Cyber",
+          "title": "Cybersecurity incident disrupts Indian local gov't websites-Xinhua",
+          "url": "https://english.news.cn/asiapacific/20261227/1280d91a9b1b41c1a655d2ceba23320a/c.html",
+          "source": "english.news.cn",
+          "published": "2026-12-26T17:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Cyber",
+          "title": "Cyberattacks hit SBI, BoI, 6 other Indian banks | New Spotlight Magazine",
+          "url": "https://www.spotlightnepal.com/2026/12/26/cyberattacks-hit-sbi-boi-6-other-indian-banks/",
+          "source": "spotlightnepal.com",
+          "published": "2026-12-26T17:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "\"Nearly 50 crore people lifted out of poverty in India\": Union Minister Lalan Singh; highlights role of Panchayats",
+          "url": "http://www.asiabulletin.com/news/279526541/nearly-50-crore-people-lifted-out-of-poverty-in-india-union-minister-lalan-singh-highlights-role-of-panchayats",
+          "source": "asiabulletin.com",
+          "published": "2026-12-26T17:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Cyber",
+          "title": "Cybersecurity incident disrupts Indian local gov't websites",
+          "url": "http://www.bignewsnetwork.com/news/279526542/cybersecurity-incident-disrupts-indian-local-govt-websites",
+          "source": "bignewsnetwork.com",
+          "published": "2026-12-26T16:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Truckers' Protests Spread Across West Bengal Over Rubel Sheikh's Encounter Death \u2013 The Indian Awaaz",
+          "url": "https://theindianawaaz.com/truckers-protests-spread-across-west-bengal-over-rubel-sheikhs-encounter-death/",
+          "source": "theindianawaaz.com",
+          "published": "2026-12-26T16:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "South Sudan military helicopter crash; All 15 on board killed \u2013 The Indian Awaaz",
+          "url": "https://theindianawaaz.com/south-sudan-military-helicopter-crash-all-15-on-board-killed/",
+          "source": "theindianawaaz.com",
+          "published": "2026-12-26T16:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Indonesia: 5.5 magnitude Earthquake strikes Sulawesi Island \u2013 The Indian Awaaz",
+          "url": "https://theindianawaaz.com/indonesia-5-5-magnitude-earthquake-strikes-sulawesi-island/",
+          "source": "theindianawaaz.com",
+          "published": "2026-12-26T16:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Developed India by 2047 needs rural youth, innovation, says Vice-President",
+          "url": "https://www.business-standard.com/india-news/developed-india-by-2047-needs-rural-youth-innovation-says-vice-president-126122600578_1.html",
+          "source": "business-standard.com",
+          "published": "2026-12-26T16:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "No force can erase 'dharma' and India's civilisational ethos in Tamil soil: Vice-President",
+          "url": "https://www.thehindu.com/news/cities/Madurai/no-force-can-erase-dharma-and-indias-civilisational-ethos-in-tamil-soil-vice-president/article71859625.ece",
+          "source": "thehindu.com",
+          "published": "2026-12-26T16:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "10 Indian Crew Members Of Tanker Attacked Off Djibouti Leave For India",
+          "url": "https://idrw.org/10-indian-crew-members-of-tanker-attacked-off-djibouti-leave-for-india/",
+          "source": "idrw.org",
+          "published": "2026-12-26T15:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "Rice unbagged: Basmati battle exposes India's trade vulnerability",
+          "url": "https://thenorthlines.com/rice-unbagged-basmati-battle-exposes-indias-trade-vulnerability/",
+          "source": "thenorthlines.com",
+          "published": "2026-12-26T15:30:00+00:00"
+        },
         {
           "country": "India",
           "topic": "Political",
@@ -261,100 +349,36 @@
           "url": "https://thefrontierpost.com/indian-chemical-imports-worth-3-36-million-allegedly-enter-pakistan-through-thailand-despite-trade-ban/",
           "source": "thefrontierpost.com",
           "published": "2026-12-26T13:15:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "Indian family injured in Riyadh airport attack returns home after treatment: Embassy",
-          "url": "https://www.prokerala.com/news/articles/a1853872.html",
-          "source": "prokerala.com",
-          "published": "2026-12-26T13:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "Arab News | Indian seafarers groups raise concerns after sailors go missing following vessel attack off Oman",
-          "url": "https://www.arabnews.com/world/indian-seafarers-groups-raise-concerns-after-sailors-go-missing-following-vessel-attack-off-oman-3017842",
-          "source": "arabnews.com",
-          "published": "2026-12-26T12:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Climate",
-          "title": "Meet Popatrao Pawar: The Padma Shri awardee who turned drought-hit Hiware Bazar into India's 'crorepati village'",
-          "url": "https://www.moneycontrol.com/education/meet-popatrao-pawar-the-padma-shri-awardee-who-turned-drought-hit-hiware-bazar-into-india-s-crorepati-village-article-14111651.html",
-          "source": "moneycontrol.com",
-          "published": "2026-12-26T12:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "Cardinal Baselios, in Christmas message, condemns attacks on Christians in India | News Headlines",
-          "url": "https://www.catholicculture.org/news/headlines/index.cfm?storyid=71657",
-          "source": "catholicculture.org",
-          "published": "2026-12-26T12:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "India-EU Free Trade Agreement: India-EU FTA: Beyond tariff cuts, what the deal unlocks for Indian businesses",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-free-trade-agreement-fta-tariff-cuts-services-digital-trade-intellectual-property-customs-msmes-carbon-border-tax/articleshow/137059730.cms",
-          "source": "indiatimes.com",
-          "published": "2026-12-26T12:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "M3.6 earthquake strikes near Dondi, India",
-          "url": "https://cedarnews.net/newstasks/1345733/m3-6-earthquake-strikes-near-dondi-india/",
-          "source": "cedarnews.net",
-          "published": "2026-12-26T12:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "HIL is shaping the future of Indian and global hockey, says HI president RP Singh",
-          "url": "https://www.prokerala.com/news/articles/a1853831.html",
-          "source": "prokerala.com",
-          "published": "2026-12-26T11:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "Explained: India's new rules bar OCIs and foreigners from taking part in protests",
-          "url": "https://www.newindianexpress.com/explainers/2026/Dec/26/explained-indias-new-rules-bar-ocis-and-foreigners-from-taking-part-in-protests",
-          "source": "newindianexpress.com",
-          "published": "2026-12-26T11:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "Putin signs decree to conscript 286,000 Russians for military service in 2027 \u2013 The Indian Awaaz",
-          "url": "https://theindianawaaz.com/putin-signs-decree-to-conscript-286000-russians-for-military-service-in-2027/",
-          "source": "theindianawaaz.com",
-          "published": "2026-12-26T11:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "Canadian government updates travel advisory for India",
-          "url": "https://cedarnews.net/newstasks/1345445/canadian-government-updates-travel-advisory-india/",
-          "source": "cedarnews.net",
-          "published": "2026-12-26T11:15:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "EU trade pact opens doors for Indian exporters, but tough standards pose challenge",
-          "url": "https://www.thehindubusinessline.com/economy/eu-trade-pact-opens-doors-for-indian-exporters-but-tough-standards-pose-challenge/article71858902.ece",
-          "source": "thehindubusinessline.com",
-          "published": "2026-12-26T11:15:00+00:00"
         }
       ]
     },
     "China": {
-      "updated": "2026-12-26T15:45:56.981602+00:00",
+      "updated": "2026-12-26T16:49:49.233152+00:00",
       "articles": [
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "Japan boosts military spending amid China tensions",
+          "url": "http://www.azerbaijannews.net/news/279524991/japan-boosts-military-spending-amid-china-tensions",
+          "source": "azerbaijannews.net",
+          "published": "2026-12-26T16:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "The Empty Magazine: America's Missile Shortage Is Keeping Oil Under $150... And Handing China A Window On Taiwan",
+          "url": "https://www.zerohedge.com/geopolitical/empty-magazine-americas-missile-shortage-keeping-oil-under-150-and-handing-china",
+          "source": "zerohedge.com",
+          "published": "2026-12-26T16:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "China's matchmaking markets expose clash between career ambitions, family expectations",
+          "url": "https://www.prokerala.com/news/articles/a1853930.html",
+          "source": "prokerala.com",
+          "published": "2026-12-26T15:30:00+00:00"
+        },
         {
           "country": "China",
           "topic": "Political",
@@ -362,14 +386,6 @@
           "url": "http://www.beijingbulletin.com/news/279526049/taiwan-to-remove-chinese-drones-and-components-from-government-supply-chains-by-2028",
           "source": "beijingbulletin.com",
           "published": "2026-12-26T15:15:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Conflict",
-          "title": "Japan boosts military spending amid China tensions",
-          "url": "http://www.myanmarnews.net/news/279524991/japan-boosts-military-spending-amid-china-tensions",
-          "source": "myanmarnews.net",
-          "published": "2026-12-26T15:00:00+00:00"
         },
         {
           "country": "China",
@@ -430,7 +446,7 @@
       ]
     },
     "South Africa": {
-      "updated": "2026-12-26T15:45:56.981602+00:00",
+      "updated": "2026-12-26T16:49:49.233152+00:00",
       "articles": [
         {
           "country": "South Africa",
@@ -443,12 +459,28 @@
       ]
     },
     "Egypt": {
-      "updated": "2026-12-26T15:45:56.981602+00:00",
+      "updated": "2026-12-26T16:49:49.233152+00:00",
       "articles": []
     },
     "Ethiopia": {
-      "updated": "2026-12-26T15:45:56.981602+00:00",
+      "updated": "2026-12-26T16:49:49.233152+00:00",
       "articles": [
+        {
+          "country": "Ethiopia",
+          "topic": "Conflict",
+          "title": "Ethiopia rejects Sudan's accusations of backing RSF attacks",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/26/ethiopia-rejects-sudan-s-accusations-of-backing-rsf-attacks",
+          "source": "freemalaysiatoday.com",
+          "published": "2026-12-26T15:45:00+00:00"
+        },
+        {
+          "country": "Ethiopia",
+          "topic": "Conflict",
+          "title": "Sudan calls alleged Ethiopian 'aggression' through RSF 'declaration of war'",
+          "url": "https://www.prokerala.com/news/articles/a1853929.html",
+          "source": "prokerala.com",
+          "published": "2026-12-26T15:30:00+00:00"
+        },
         {
           "country": "Ethiopia",
           "topic": "Conflict",
@@ -564,8 +596,16 @@
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-26T15:45:56.981602+00:00",
+      "updated": "2026-12-26T16:49:49.233152+00:00",
       "articles": [
+        {
+          "country": "Indonesia",
+          "topic": "Conflict",
+          "title": "Indonesia: 5.5 magnitude Earthquake strikes Sulawesi Island \u2013 The Indian Awaaz",
+          "url": "https://theindianawaaz.com/indonesia-5-5-magnitude-earthquake-strikes-sulawesi-island/",
+          "source": "theindianawaaz.com",
+          "published": "2026-12-26T16:30:00+00:00"
+        },
         {
           "country": "Indonesia",
           "topic": "Economic",
@@ -625,8 +665,32 @@
       ]
     },
     "Iran": {
-      "updated": "2026-12-26T15:45:56.981602+00:00",
+      "updated": "2026-12-26T16:49:49.233152+00:00",
       "articles": [
+        {
+          "country": "Iran",
+          "topic": "Political",
+          "title": "Opinion: A year ago, protests rocked Iran \u2014 despite a turbulent 12 months, Islamic Republic exudes control",
+          "url": "https://kspress.com/news/2026/12/26/opinion-a-year-ago-protests-rocked-iran-%E2%80%94-despite-a-turbulent-12-months-islamic",
+          "source": "kspress.com",
+          "published": "2026-12-26T17:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Media Monitor: Washington Post Reports Pentagon Budget Strain Amid Iran War Costs, Recruiting Surge",
+          "url": "https://newsroomamerica.com/a/QVUNKqFQTxqduu69uUKHOsWrDzu/the_washington_post_reports_that_the_cost_of_the_iran_war_and_renewed_military_recruiting_interest_have_strained_the_pentagon_s_budget_drawing_democratic_accusations_of_mismanagement.html",
+          "source": "newsroomamerica.com",
+          "published": "2026-12-26T15:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Two women killed, 24 injured by falling shrapnel from intercepted Iran-backed Houthi missile in Riyadh",
+          "url": "https://www.arabtimesonline.com/news/two-women-killed-24-injured-by-falling-shrapnel-from-intercepted-iran-backed-houthi-missile-in-riyadh/",
+          "source": "arabtimesonline.com",
+          "published": "2026-12-26T15:30:00+00:00"
+        },
         {
           "country": "Iran",
           "topic": "Conflict",
@@ -750,15 +814,71 @@
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-26T15:45:56.981602+00:00",
+      "updated": "2026-12-26T16:49:49.233152+00:00",
       "articles": [
         {
           "country": "Saudi Arabia",
           "topic": "Conflict",
+          "title": "2 women killed in Saudi capital by debris from an intercepted missile that is blamed on Houthis",
+          "url": "https://www.wboc.com/news/international/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile-that-is-blamed/article_5171b427-912e-52e0-a1c5-1b729be34d29.html",
+          "source": "wboc.com",
+          "published": "2026-12-26T17:00:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Political",
+          "title": "Saudi-led coalition says takes actions against 4 ships over alleged smuggling to Houthis-Xinhua",
+          "url": "https://english.news.cn/20261226/5e14f6b45e124ebb920238e8b9a7d40d/c.html",
+          "source": "english.news.cn",
+          "published": "2026-12-26T17:00:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+          "url": "https://www.therecord.com/business/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile/article_aaba4ae1-f3e5-58d3-95b0-6bca1c07b795.html",
+          "source": "therecord.com",
+          "published": "2026-12-26T16:45:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "2 women killed in Saudi capital by debris from an intercepted missile",
+          "url": "https://economictimes.indiatimes.com/news/defence/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile/articleshow/137065535.cms",
+          "source": "indiatimes.com",
+          "published": "2026-12-26T16:45:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
           "title": "Yemen's Houthis claim attacks on Riyadh power stations, radar site in Saudi Arabia",
-          "url": "http://www.bignewsnetwork.com/news/279526305/yemen-houthis-claim-attacks-on-riyadh-power-stations-radar-site-in-saudi-arabia",
-          "source": "bignewsnetwork.com",
-          "published": "2026-12-26T14:45:00+00:00"
+          "url": "https://www.prokerala.com/news/articles/a1853963.html",
+          "source": "prokerala.com",
+          "published": "2026-12-26T16:45:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Two women killed by shrapnel from intercepted Houthi missile in Riyadh region, Saudi authorities say",
+          "url": "https://ksevradio.com/two-women-killed-by-shrapnel-from-intercepted-houthi-missile-in-riyadh-region-saudi-authorities-say/",
+          "source": "ksevradio.com",
+          "published": "2026-12-26T16:15:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "2 women killed in Saudi capital by debris from an intercepted missile that is blamed on Houthis \u2013 Winnipeg Free Press",
+          "url": "https://www.winnipegfreepress.com/arts-and-life/life/faith/2026/12/26/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile",
+          "source": "winnipegfreepress.com",
+          "published": "2026-12-26T15:45:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Saudi-led coalition destroys missile headed towards Riyadh",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-destroys-missile-headed-towards-riyadh",
+          "source": "middleeasteye.net",
+          "published": "2026-12-26T15:45:00+00:00"
         },
         {
           "country": "Saudi Arabia",
@@ -803,7 +923,7 @@
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-26T15:45:56.981602+00:00",
+      "updated": "2026-12-26T16:49:49.233152+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
