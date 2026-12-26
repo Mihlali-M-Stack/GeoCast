@@ -2,7 +2,7 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-26T19:46:40.727710+00:00",
+      "updated": "2026-12-26T20:49:10.709632+00:00",
       "articles": [
         {
           "country": "Brazil",
@@ -23,8 +23,128 @@
       ]
     },
     "Russia": {
-      "updated": "2026-12-26T19:46:40.727710+00:00",
+      "updated": "2026-12-26T20:49:10.709632+00:00",
       "articles": [
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Zelenskyy warns Russia is 'stockpiling missiles' for 'massive' New Year attack",
+          "url": "https://www.lbc.co.uk/article/zelenskyy-russia-stockpiling-missiles-massive-new-year-attack-5Hjdpwj_2/",
+          "source": "lbc.co.uk",
+          "published": "2026-12-26T20:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Can Russia continue the war until 2030?",
+          "url": "https://news.az/news/can-russia-continue-the-war-until-2030",
+          "source": "news.az",
+          "published": "2026-12-26T20:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia resumes strikes on Ukraine following expiration of Christmas ceasefire",
+          "url": "https://news.az/news/russia-resumes-strikes-on-ukraine-following-expiration-of-christmas-ceasefire",
+          "source": "news.az",
+          "published": "2026-12-26T20:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian strikes leave much of Kyiv without water, power after Christmas truce",
+          "url": "https://www.kktv.com/politics/russia/russian-strikes-leave-much-of-kyiv-without-water-power-after-christmas-truce",
+          "source": "kktv.com",
+          "published": "2026-12-26T20:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+          "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant",
+          "source": "aljazeera.com",
+          "published": "2026-12-26T20:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian strikes kill at least 2, injure 20 in Ukraine after Christmas ceasefire expires",
+          "url": "https://abc30.com/story/russian-strikes-kill-least-2-injure-20-ukraine-christmas-ceasefire-expires/20197583/",
+          "source": "abc30.com",
+          "published": "2026-12-26T20:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
+          "url": "https://www.channelnewsasia.com/world/zelenksyy-warn-russia-strike-new-year-6737736",
+          "source": "channelnewsasia.com",
+          "published": "2026-12-26T20:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+          "url": "https://www.inquirer.com/news/nation-world/russia-ukraine-missile-attack-kyiv-christmas-truce-20261226.html",
+          "source": "inquirer.com",
+          "published": "2026-12-26T20:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
+          "url": "https://tert.am/en/news/2026/12/26/Finland/4295488",
+          "source": "tert.am",
+          "published": "2026-12-26T20:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Deadly Russian strikes hit Kyiv hours after Christmas ceasefire ends",
+          "url": "https://weartv.com/news/nation-world/deadly-russian-strikes-hit-kyiv-hours-after-christmas-ceasefire-ends-moscow-russia-ukraine-united-states-ukrainian-president-volodymyr-zelenskyy-vladimir-putin-president-donald-trump-orthodox-christmas-new-years-eve",
+          "source": "weartv.com",
+          "published": "2026-12-26T20:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Zelenskyy warns Russia may launch 'massive attack' before New Year's",
+          "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
+          "source": "foxnews.com",
+          "published": "2026-12-26T20:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian strikes hit Kyiv after Christmas truce ends",
+          "url": "https://www.cjme.com/2026/12/26/russian-strikes-hit-kyiv-after-christmas-truce-ends/",
+          "source": "cjme.com",
+          "published": "2026-12-26T20:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia resumes military operations in Ukraine after Christmas ceasefire ends",
+          "url": "https://sana.sy/en/international/2371740/",
+          "source": "sana.sy",
+          "published": "2026-12-26T19:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia renews attacks on Ukraine after Christmas truce",
+          "url": "https://nationalpost.com/news/world/russia-attacks-ukraine-christmas-truce-over/",
+          "source": "nationalpost.com",
+          "published": "2026-12-26T19:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian strikes leave 3,000 Kyiv apartment buildings without heating",
+          "url": "https://article.wn.com/view/2026/12/26/Russian_strikes_leave_3000_Kyiv_apartment_buildings_without_/",
+          "source": "wn.com",
+          "published": "2026-12-26T19:30:00+00:00"
+        },
         {
           "country": "Russia",
           "topic": "Conflict",
@@ -40,30 +160,6 @@
           "url": "https://www.ijpr.org/npr-news/2026-12-26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
           "source": "ijpr.org",
           "published": "2026-12-26T19:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian strikes kill at least 2, injure 20 in Ukraine after Christmas ceasefire expires",
-          "url": "https://abc11.com/story/russian-strikes-kill-least-2-injure-20-ukraine-christmas-ceasefire-expires/20197583/",
-          "source": "abc11.com",
-          "published": "2026-12-26T19:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Deadly Russian strikes hit Kyiv hours after Christmas ceasefire ends",
-          "url": "https://komonews.com/news/nation-world/deadly-russian-strikes-hit-kyiv-hours-after-christmas-ceasefire-ends-moscow-russia-ukraine-united-states-ukrainian-president-volodymyr-zelenskyy-vladimir-putin-president-donald-trump-orthodox-christmas-new-years-eve",
-          "source": "komonews.com",
-          "published": "2026-12-26T19:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-          "url": "http://www.dailyadvance.com/news/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/article_cafc3515-0959-5f39-a0ec-f5c5d588287d.html",
-          "source": "dailyadvance.com",
-          "published": "2026-12-26T19:00:00+00:00"
         },
         {
           "country": "Russia",
@@ -88,108 +184,28 @@
           "url": "https://www.arabnews.com/world/zelensky-says-russia-used-north-korean-missiles-on-kyiv-power-plant-3017865",
           "source": "arabnews.com",
           "published": "2026-12-26T19:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian missiles and drones hit Kyiv after Christmas ceasefire ends, killing one and injuring 13",
-          "url": "https://kenya-today.com/report-russian-missiles-and-drones-hit-kyiv-after-christmas-ceasefire-ends-killing-one-and-injuring-13-47894/",
-          "source": "kenya-today.com",
-          "published": "2026-12-26T18:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Ukraine\u2026Russia War\u2026 Morning\u2026Day Number 1768\u2026Merry Christmas?",
-          "url": "https://politicaldog101.com/tag/ukrainerussia-war-morning-day-number-1768-merry-christmas/",
-          "source": "politicaldog101.com",
-          "published": "2026-12-26T18:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Ukraine\u2026Russia War\u2026 Morning\u2026Day Number 1,768\u2026Merry Christmas?\u2026Let the Civilian Bombing Resume\u2026",
-          "url": "https://politicaldog101.com/2026/12/ukrainerussia-war-morning-day-number-1768-merry-christmas-let-the-civilian-bombing-resume/",
-          "source": "politicaldog101.com",
-          "published": "2026-12-26T18:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia pounds Kyiv with missiles just after Christmas ceasefire ends",
-          "url": "https://www.staradvertiser.com/2026/12/26/breaking-news/russia-pounds-kyiv-with-missiles-just-after-christmas-ceasefire-ends/",
-          "source": "staradvertiser.com",
-          "published": "2026-12-26T18:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia fired BALLISTIC MISSILES at Kyiv about an hour after the Christmas truce ran out",
-          "url": "https://www.investmentwatchblog.com/russia-fired-ballistic-missiles-at-kyiv-about-an-hour-after-the-christmas-truce-ran-out/",
-          "source": "investmentwatchblog.com",
-          "published": "2026-12-26T18:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Christmas truce ends, Russian strikes cause outages in Kyiv | Nation & World News",
-          "url": "https://www.komu.com/news/nationworld/russian-strikes-leave-large-swathes-of-kyiv-without-water-and-power-as-christmas-truce-ends/article_c6b1e6ee-1811-5afe-9d1a-14b4afc3984f.html",
-          "source": "komu.com",
-          "published": "2026-12-26T18:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian strikes leave large swaths of Kyiv without water, power",
-          "url": "https://www.wbaltv.com/article/russian-strikes-leave-large-swaths-of-kyiv-without-water-and-power-as-christmas-truce-ends-ukraine-war/74795775",
-          "source": "wbaltv.com",
-          "published": "2026-12-26T18:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian stuff blowing up: Ukraine strikes Perm",
-          "url": "https://www.dailykos.com/stories/2026/12/26/800146930/community/russian-stuff-blowing-up/",
-          "source": "dailykos.com",
-          "published": "2026-12-26T18:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Finland reports suspected airspace violation by Russian military aircraft",
-          "url": "https://www.newdelhitimes.com/finland-reports-suspected-airspace-violation-by-russian-military-aircraft/",
-          "source": "newdelhitimes.com",
-          "published": "2026-12-26T18:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "At least four killed in Russian strikes on Ukraine after Christmas ceasefire ends",
-          "url": "https://www.channel4.com/news/at-least-four-killed-in-russian-strikes-on-ukraine-after-christmas-ceasefire-ends",
-          "source": "channel4.com",
-          "published": "2026-12-26T18:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia Decrees Massive Military Draft On Christmas Day",
-          "url": "https://dailycaller.com/2026/12/26/russia-orders-286000-conscripts-russian-citizens-second-largest-russian-military-draft-decade-christmas-day-decree/",
-          "source": "dailycaller.com",
-          "published": "2026-12-26T18:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia hit Kyiv with missile strikes hours after ceasefire ended",
-          "url": "https://www.lbc.co.uk/article/russia-hits-kyiv-with-missile-strikes-hours-after-ceasefire-ends-5Hjdpwb_2/",
-          "source": "lbc.co.uk",
-          "published": "2026-12-26T17:45:00+00:00"
         }
       ]
     },
     "India": {
-      "updated": "2026-12-26T19:46:40.727710+00:00",
+      "updated": "2026-12-26T20:49:10.709632+00:00",
       "articles": [
+        {
+          "country": "India",
+          "topic": "Sanctions",
+          "title": "SMPP Defence Firm Blacklisted by Munitions India for One Year",
+          "url": "https://idrw.org/smpp-blacklisted-munitions-india-bribery-case/",
+          "source": "idrw.org",
+          "published": "2026-12-26T20:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "\"Nearly 50 crore people lifted out of poverty in India\": Union Minister Lalan Singh; highlights role of Panchayats",
+          "url": "http://www.indiagazette.com/news/279526541/nearly-50-crore-people-lifted-out-of-poverty-in-india-union-minister-lalan-singh-highlights-role-of-panchayats",
+          "source": "indiagazette.com",
+          "published": "2026-12-26T20:00:00+00:00"
+        },
         {
           "country": "India",
           "topic": "Conflict",
@@ -212,14 +228,6 @@
           "title": "Weerawansa uses India trade deal to attack Malaiyaha Tamils",
           "url": "https://www.tamilguardian.com/content/weerawansa-uses-india-trade-deal-attack-malaiyaha-tamils",
           "source": "tamilguardian.com",
-          "published": "2026-12-26T18:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "\"Nearly 50 crore people lifted out of poverty in India\": Union Minister Lalan Singh; highlights role of Panchayats",
-          "url": "http://www.mexicostar.com/news/279526541/nearly-50-crore-people-lifted-out-of-poverty-in-india-union-minister-lalan-singh-highlights-role-of-panchayats",
-          "source": "mexicostar.com",
           "published": "2026-12-26T18:45:00+00:00"
         },
         {
@@ -341,20 +349,28 @@
           "url": "https://thenorthlines.com/rice-unbagged-basmati-battle-exposes-indias-trade-vulnerability/",
           "source": "thenorthlines.com",
           "published": "2026-12-26T15:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "Himanta Biswa Sarma Re-elected Badminton Association of India President for Third Term",
-          "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/himanta-biswa-sarma-re-elected-badminton-association-of-india-president-for-third-term",
-          "source": "sentinelassam.com",
-          "published": "2026-12-26T15:00:00+00:00"
         }
       ]
     },
     "China": {
-      "updated": "2026-12-26T19:46:40.727710+00:00",
+      "updated": "2026-12-26T20:49:10.709632+00:00",
       "articles": [
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "Cuba's Cobalt Reserves Fuel Marjorie Taylor Greene's Theory That AI Race With China Is Driving Trump's Military Posture",
+          "url": "https://www.foreignpolicyjournal.com/2026/12/26/cubas-cobalt-reserves-fuel-marjorie-taylor-greenes-theory-that-ai-race-with-china-is-driving-trumps-military-posture/",
+          "source": "foreignpolicyjournal.com",
+          "published": "2026-12-26T20:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "Kazakhstan builds a new road link to strengthen China-Europe trade",
+          "url": "https://tert.am/en/news/2026/12/26/Kazakhstan/4295490",
+          "source": "tert.am",
+          "published": "2026-12-26T20:00:00+00:00"
+        },
         {
           "country": "China",
           "topic": "Conflict",
@@ -421,14 +437,6 @@
         },
         {
           "country": "China",
-          "topic": "Economic",
-          "title": "Kazakhstan builds a new road link to strengthen China-Europe trade",
-          "url": "https://www.euronews.com/2026/12/26/kazakhstan-builds-a-new-road-link-to-strengthen-china-europe-trade",
-          "source": "euronews.com",
-          "published": "2026-12-26T13:00:00+00:00"
-        },
-        {
-          "country": "China",
           "topic": "Climate",
           "title": "Built to prevent flooding, this dam in China could shift Earth's axis and make days longer",
           "url": "https://www.cronista.com/en/today/built-to-prevent-flooding-this-dam-in-china-could-shift-earths-axis-and-make-days-longer/",
@@ -462,7 +470,7 @@
       ]
     },
     "South Africa": {
-      "updated": "2026-12-26T19:46:40.727710+00:00",
+      "updated": "2026-12-26T20:49:10.709632+00:00",
       "articles": [
         {
           "country": "South Africa",
@@ -475,7 +483,7 @@
       ]
     },
     "Egypt": {
-      "updated": "2026-12-26T19:46:40.727710+00:00",
+      "updated": "2026-12-26T20:49:10.709632+00:00",
       "articles": [
         {
           "country": "Egypt",
@@ -488,7 +496,7 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-26T19:46:40.727710+00:00",
+      "updated": "2026-12-26T20:49:10.709632+00:00",
       "articles": [
         {
           "country": "Ethiopia",
@@ -637,8 +645,16 @@
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-26T19:46:40.727710+00:00",
+      "updated": "2026-12-26T20:49:10.709632+00:00",
       "articles": [
+        {
+          "country": "Indonesia",
+          "topic": "Conflict",
+          "title": "M3.3 earthquake strikes near Ternate, Indonesia",
+          "url": "https://cedarnews.net/newstasks/1348153/m3-3-earthquake-strikes-near-ternate-indonesia/",
+          "source": "cedarnews.net",
+          "published": "2026-12-26T20:15:00+00:00"
+        },
         {
           "country": "Indonesia",
           "topic": "Conflict",
@@ -714,8 +730,32 @@
       ]
     },
     "Iran": {
-      "updated": "2026-12-26T19:46:40.727710+00:00",
+      "updated": "2026-12-26T20:49:10.709632+00:00",
       "articles": [
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "How the Iran war reshaped Gulf economies in 2026",
+          "url": "https://www.al-monitor.com/originals/2026/12/how-iran-war-reshaped-gulf-economies-2026",
+          "source": "al-monitor.com",
+          "published": "2026-12-26T20:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Israeli Defence Minister urges probe of Netanyahu over Iran strike plans",
+          "url": "https://www.africanews.com/2026/12/26/israeli-defence-minister-urges-probe-of-netanyahu-over-iran-strike-plans/",
+          "source": "africanews.com",
+          "published": "2026-12-26T20:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump's warnings raise questions over prospects for US-Iran war in 2027: report",
+          "url": "https://bdnews24.com/world/ipizrpzvbz",
+          "source": "bdnews24.com",
+          "published": "2026-12-26T19:45:00+00:00"
+        },
         {
           "country": "Iran",
           "topic": "Conflict",
@@ -851,43 +891,51 @@
           "url": "https://www.citizensvoice.com/2026/12/26/editorial-trumps-war-with-iran-poised-to-slog-into-the-new-year/",
           "source": "citizensvoice.com",
           "published": "2026-12-26T15:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Qatar takes Iran LNG tanker strike to UN as IRGC threatens UAE",
-          "url": "https://www.bankingnews.gr/diethni/articles/919297/qatar-takes-iran-lng-tanker-strike-to-un-as-irgc-threatens-uae",
-          "source": "bankingnews.gr",
-          "published": "2026-12-26T13:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iraq Sends High-Level Delegation to Iran Amid Tensions Over Tanker Attacks",
-          "url": "https://gulfnews.com/world/mena/iraq-sends-top-delegation-to-iran-over-tanker-attacks-1.500796710",
-          "source": "gulfnews.com",
-          "published": "2026-12-26T13:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran warns US of attacks on AI infrastructure across Middle East",
-          "url": "https://www.siasat.com/iran-warns-us-of-attacks-on-ai-infrastructure-across-middle-east-3608396/",
-          "source": "siasat.com",
-          "published": "2026-12-26T13:30:00+00:00"
         }
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-26T19:46:40.727710+00:00",
+      "updated": "2026-12-26T20:49:10.709632+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Political",
+          "title": "Saudi-led coalition takes action against four ships over alleged smuggling to Houthis",
+          "url": "https://news.az/news/saudi-led-coalition-takes-action-against-four-ships-over-alleged-smuggling-to-houthis",
+          "source": "news.az",
+          "published": "2026-12-26T20:45:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "2 killed, 24 injured in Saudi as intercepted missile debris hits homes",
+          "url": "https://www.business-standard.com/world-news/2-killed-24-injured-in-saudi-as-intercepted-missile-debris-hits-homes-126122600856_1.html",
+          "source": "business-standard.com",
+          "published": "2026-12-26T20:45:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Yemeni forces strike two power stations in Riyadh, radar site in SW Saudi Arabia",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/26/784125/power-stations-in-riyadh-radar-site-in-sw-saudi-arabia-hit-in-yemeni-strikes",
+          "source": "presstv.co.uk",
+          "published": "2026-12-26T20:30:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Conflict",
           "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
-          "url": "https://mymotherlode.com/news/national/11415593/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile.html",
-          "source": "mymotherlode.com",
-          "published": "2026-12-26T19:15:00+00:00"
+          "url": "https://www.wral.com/news/ap/dc0c5-debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed/",
+          "source": "wral.com",
+          "published": "2026-12-26T20:30:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Two women killed in Saudi Arabia after missile interception",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-women-killed-saudi-arabia-after-missile-interception",
+          "source": "middleeasteye.net",
+          "published": "2026-12-26T19:45:00+00:00"
         },
         {
           "country": "Saudi Arabia",
@@ -1008,51 +1056,19 @@
           "url": "https://www.prokerala.com/news/articles/a1853963.html",
           "source": "prokerala.com",
           "published": "2026-12-26T16:45:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Two women killed by shrapnel from intercepted Houthi missile in Riyadh region, Saudi authorities say",
-          "url": "https://ksevradio.com/two-women-killed-by-shrapnel-from-intercepted-houthi-missile-in-riyadh-region-saudi-authorities-say/",
-          "source": "ksevradio.com",
-          "published": "2026-12-26T16:15:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "2 women killed in Saudi capital by debris from an intercepted missile that is blamed on Houthis \u2013 Winnipeg Free Press",
-          "url": "https://www.winnipegfreepress.com/arts-and-life/life/faith/2026/12/26/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile",
-          "source": "winnipegfreepress.com",
-          "published": "2026-12-26T15:45:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Saudi-led coalition destroys missile headed towards Riyadh",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-destroys-missile-headed-towards-riyadh",
-          "source": "middleeasteye.net",
-          "published": "2026-12-26T15:45:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Yemen's Houthis claim attacks on Riyadh power stations, radar site in Saudi Arabia-Xinhua",
-          "url": "https://english.news.cn/20261226/f14eef142af94944ae409bb1198c04b5/c.html",
-          "source": "english.news.cn",
-          "published": "2026-12-26T14:30:00+00:00"
         }
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-26T19:46:40.727710+00:00",
+      "updated": "2026-12-26T20:49:10.709632+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
           "topic": "Conflict",
           "title": "UAE condemns terrorist attack on military patrol in Chad",
-          "url": "http://www.africaleader.com/news/279526707/uae-condemns-terrorist-attack-on-military-patrol-in-chad",
-          "source": "africaleader.com",
-          "published": "2026-12-26T19:15:00+00:00"
+          "url": "http://www.middleeaststar.com/news/279526707/uae-condemns-terrorist-attack-on-military-patrol-in-chad",
+          "source": "middleeaststar.com",
+          "published": "2026-12-26T20:30:00+00:00"
         },
         {
           "country": "United Arab Emirates",
