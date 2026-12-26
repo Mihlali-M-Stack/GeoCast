@@ -1,10 +1,12 @@
-"""Collect recent headlines for BRICS members from GDELT into news.json."""
+"""Collect BRICS headlines from GDELT's 15-minute news files into news.json."""
+import csv
+import html
+import io
 import json
 import re
-import time
-import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+import zipfile
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 COUNTRIES = ["Brazil", "Russia", "India", "China", "South Africa", "Egypt",
@@ -30,62 +32,92 @@ def pattern(words):
 
 PATTERNS = {topic: pattern(words) for topic, words in TOPICS.items()}
 OUTPUT = Path("news.json")
+BASE = "http://data.gdeltproject.org/gdeltv2/"
+FILES = 12  # 15-minute files to read: the last 3 hours
+csv.field_size_limit(10_000_000)
+
+# Words in a headline that link it to a country.
+NAMES = {
+    "Brazil": ["brazil*"], "Russia": ["russia*"], "India": ["india", "indian", "indians"],
+    "China": ["china", "chinese"], "South Africa": ["south africa*"],
+    "Egypt": ["egypt*"], "Ethiopia": ["ethiopia*"], "Indonesia": ["indonesia*"],
+    "Iran": ["iran", "iranian*"], "Saudi Arabia": ["saudi*"],
+    "United Arab Emirates": ["united arab emirates", "uae", "emirati*"],
+}
+MATCHERS = {country: pattern(words) for country, words in NAMES.items()}
 
 
-def fetch(country):
-    params = urllib.parse.urlencode({
-        "query": f'"{country}" sourcelang:english',
-        "mode": "artlist",
-        "format": "json",
-        "maxrecords": 75,
-        "timespan": "24h",
-        "sort": "datedesc",
-    })
-    url = "https://api.gdeltproject.org/api/v2/doc/doc?" + params
+def download(url):
     with urllib.request.urlopen(url, timeout=60) as response:
-        return json.load(response).get("articles", [])
+        return response.read()
 
 
-def tidy(country, raw):
-    articles, seen = [], set()
-    for item in raw:
-        title = item.get("title", "").strip()
-        topic = next((t for t, p in PATTERNS.items() if p.search(title)), None)
-        if not topic or title.lower() in seen:
-            continue
-        seen.add(title.lower())
-        published = datetime.strptime(item["seendate"], "%Y%m%dT%H%M%SZ")
-        articles.append({
-            "country": country,
-            "topic": topic,
-            "title": title,
-            "url": item["url"],
-            "source": item.get("domain", ""),
-            "published": published.replace(tzinfo=timezone.utc).isoformat(),
-        })
-    return articles[:20]
+def file_urls():
+    listing = download(BASE + "lastupdate.txt").decode()
+    latest = next(line.split()[-1] for line in listing.splitlines()
+                  if line.endswith(".gkg.csv.zip"))
+    end = datetime.strptime(latest.split("/")[-1][:14], "%Y%m%d%H%M%S")
+    return [f"{BASE}{end - timedelta(minutes=15 * i):%Y%m%d%H%M%S}.gkg.csv.zip"
+            for i in range(FILES)]
+
+
+def read_articles(data):
+    """Yield an article for each headline that matches a country and topic."""
+    with zipfile.ZipFile(io.BytesIO(data)) as archive:
+        with archive.open(archive.namelist()[0]) as raw:
+            text = io.TextIOWrapper(raw, encoding="utf-8", errors="replace")
+            for row in csv.reader(text, delimiter="\t", quoting=csv.QUOTE_NONE):
+                if len(row) < 27:
+                    continue
+                found = re.search(r"<PAGE_TITLE>(.*?)</PAGE_TITLE>", row[26])
+                if not found:
+                    continue
+                title = html.unescape(found.group(1)).strip()
+                topic = next((t for t, p in PATTERNS.items() if p.search(title)), None)
+                if not topic:
+                    continue
+                published = datetime.strptime(row[1], "%Y%m%d%H%M%S")
+                for country, matcher in MATCHERS.items():
+                    if matcher.search(title):
+                        yield {
+                            "country": country,
+                            "topic": topic,
+                            "title": title,
+                            "url": row[4],
+                            "source": row[3],
+                            "published": published.replace(tzinfo=timezone.utc).isoformat(),
+                        }
 
 
 def main():
     old = json.loads(OUTPUT.read_text()) if OUTPUT.exists() else {}
-    countries = old.get("countries", {})
-    succeeded = 0
+    found, succeeded = [], 0
 
-    for country in COUNTRIES:
+    for url in file_urls():
         try:
-            articles = tidy(country, fetch(country))
-            countries[country] = {
-                "updated": datetime.now(timezone.utc).isoformat(),
-                "articles": articles,
-            }
+            found.extend(read_articles(download(url)))
             succeeded += 1
-            print(f"{country}: {len(articles)} articles")
-        except Exception as error:  # keep the previous articles
-            print(f"{country}: failed ({error})")
-        time.sleep(10)  # GDELT limits request frequency
+        except Exception as error:
+            print(f"{url}: failed ({error})")
 
     if not succeeded:
-        raise SystemExit("No country could be updated.")
+        raise SystemExit("No news files could be read.")
+    print(f"Read {succeeded} of {FILES} files")
+
+    now = datetime.now(timezone.utc)
+    cutoff = (now - timedelta(hours=24)).isoformat()
+    countries = {}
+    for country in COUNTRIES:
+        previous = old.get("countries", {}).get(country, {}).get("articles", [])
+        newest = sorted((a for a in found + previous
+                         if a["country"] == country and a["published"] >= cutoff),
+                        key=lambda a: a["published"], reverse=True)
+        unique = {}
+        for article in newest:
+            unique.setdefault(article["title"].lower(), article)
+        articles = list(unique.values())[:20]
+        countries[country] = {"updated": now.isoformat(), "articles": articles}
+        print(f"{country}: {len(articles)} articles")
 
     OUTPUT.write_text(json.dumps({
         "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
