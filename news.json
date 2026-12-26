@@ -2,7 +2,7 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-26T22:46:16.980129+00:00",
+      "updated": "2026-12-26T23:44:38.163126+00:00",
       "articles": [
         {
           "country": "Brazil",
@@ -23,8 +23,24 @@
       ]
     },
     "Russia": {
-      "updated": "2026-12-26T22:46:16.980129+00:00",
+      "updated": "2026-12-26T23:44:38.163126+00:00",
       "articles": [
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Blasts Shake Kyiv: Russian Strikes Kill One and Injure 13 After Christmas Ceasefire Ends, Disrupt Power",
+          "url": "https://www.ibtimes.co.uk/russian-strikes-kill-injure-kyiv-after-christmas-ceasefire-1841053",
+          "source": "ibtimes.co.uk",
+          "published": "2026-12-26T23:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Two killed as Russian forces strike Kyiv barely an hour after Christmas ceasefire ends",
+          "url": "https://www.dailymail.com/news/article-16395417/Two-killed-Russian-forces-strike-Kyiv.html",
+          "source": "dailymail.com",
+          "published": "2026-12-26T23:00:00+00:00"
+        },
         {
           "country": "Russia",
           "topic": "Conflict",
@@ -168,28 +184,20 @@
           "url": "https://www.kktv.com/politics/russia/russian-strikes-leave-much-of-kyiv-without-water-power-after-christmas-truce",
           "source": "kktv.com",
           "published": "2026-12-26T20:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-          "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant",
-          "source": "aljazeera.com",
-          "published": "2026-12-26T20:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian strikes kill at least 2, injure 20 in Ukraine after Christmas ceasefire expires",
-          "url": "https://abc30.com/story/russian-strikes-kill-least-2-injure-20-ukraine-christmas-ceasefire-expires/20197583/",
-          "source": "abc30.com",
-          "published": "2026-12-26T20:30:00+00:00"
         }
       ]
     },
     "India": {
-      "updated": "2026-12-26T22:46:16.980129+00:00",
+      "updated": "2026-12-26T23:44:38.163126+00:00",
       "articles": [
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Indian family affected by Riyadh airport attack returns home after treatment",
+          "url": "https://www.dailyexcelsior.com/indian-family-affected-by-riyadh-airport-attack-returns-home-after-treatment/",
+          "source": "dailyexcelsior.com",
+          "published": "2026-12-26T23:00:00+00:00"
+        },
         {
           "country": "India",
           "topic": "Cyber",
@@ -341,19 +349,11 @@
           "url": "https://theindianawaaz.com/truckers-protests-spread-across-west-bengal-over-rubel-sheikhs-encounter-death/",
           "source": "theindianawaaz.com",
           "published": "2026-12-26T16:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "South Sudan military helicopter crash; All 15 on board killed \u2013 The Indian Awaaz",
-          "url": "https://theindianawaaz.com/south-sudan-military-helicopter-crash-all-15-on-board-killed/",
-          "source": "theindianawaaz.com",
-          "published": "2026-12-26T16:30:00+00:00"
         }
       ]
     },
     "China": {
-      "updated": "2026-12-26T22:46:16.980129+00:00",
+      "updated": "2026-12-26T23:44:38.163126+00:00",
       "articles": [
         {
           "country": "China",
@@ -486,7 +486,7 @@
       ]
     },
     "South Africa": {
-      "updated": "2026-12-26T22:46:16.980129+00:00",
+      "updated": "2026-12-26T23:44:38.163126+00:00",
       "articles": [
         {
           "country": "South Africa",
@@ -499,7 +499,7 @@
       ]
     },
     "Egypt": {
-      "updated": "2026-12-26T22:46:16.980129+00:00",
+      "updated": "2026-12-26T23:44:38.163126+00:00",
       "articles": [
         {
           "country": "Egypt",
@@ -512,7 +512,7 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-26T22:46:16.980129+00:00",
+      "updated": "2026-12-26T23:44:38.163126+00:00",
       "articles": [
         {
           "country": "Ethiopia",
@@ -661,7 +661,7 @@
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-26T22:46:16.980129+00:00",
+      "updated": "2026-12-26T23:44:38.163126+00:00",
       "articles": [
         {
           "country": "Indonesia",
@@ -778,7 +778,7 @@
       ]
     },
     "Iran": {
-      "updated": "2026-12-26T22:46:16.980129+00:00",
+      "updated": "2026-12-26T23:44:38.163126+00:00",
       "articles": [
         {
           "country": "Iran",
@@ -943,8 +943,24 @@
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-26T22:46:16.980129+00:00",
+      "updated": "2026-12-26T23:44:38.163126+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "2 women killed in Saudi capital by debris from intercepted missile",
+          "url": "https://www.dailyexcelsior.com/2-women-killed-in-saudi-capital-by-debris-from-intercepted-missile/",
+          "source": "dailyexcelsior.com",
+          "published": "2026-12-26T23:00:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
+          "url": "https://kesq.com/news/national-world/cnn-world/2026/12/26/two-women-killed-from-intercepted-houthi-missile-over-riyadh-region-saudi-arabia-says/",
+          "source": "kesq.com",
+          "published": "2026-12-26T23:00:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Conflict",
@@ -952,14 +968,6 @@
           "url": "https://localnews8.com/news/national-world/cnn-world/2026/12/26/two-women-killed-from-intercepted-houthi-missile-over-riyadh-region-saudi-arabia-says/",
           "source": "localnews8.com",
           "published": "2026-12-26T22:45:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
-          "url": "https://krdo.com/news/national-world/cnn-world/2026/12/26/two-women-killed-from-intercepted-houthi-missile-over-riyadh-region-saudi-arabia-says/",
-          "source": "krdo.com",
-          "published": "2026-12-26T22:30:00+00:00"
         },
         {
           "country": "Saudi Arabia",
@@ -1092,14 +1100,6 @@
         {
           "country": "Saudi Arabia",
           "topic": "Conflict",
-          "title": "2 women killed in Saudi capital by debris from intercepted missile",
-          "url": "https://www.thehindu.com/news/international/2-women-killed-in-saudi-capital-by-debris-from-intercepted-missile/article71860002.ece",
-          "source": "thehindu.com",
-          "published": "2026-12-26T17:15:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
           "title": "2 women killed, 24 injured after debris from Houthi missile falls in Saudi Arabia's Riyadh",
           "url": "https://article.wn.com/view/2026/12/26/2_women_killed_24_injured_after_debris_from_Houthi_missile_f/",
           "source": "wn.com",
@@ -1108,7 +1108,7 @@
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-26T22:46:16.980129+00:00",
+      "updated": "2026-12-26T23:44:38.163126+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
