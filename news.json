@@ -2,7 +2,7 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-26T21:46:15.997676+00:00",
+      "updated": "2026-12-26T22:46:16.980129+00:00",
       "articles": [
         {
           "country": "Brazil",
@@ -23,22 +23,102 @@
       ]
     },
     "Russia": {
-      "updated": "2026-12-26T21:46:15.997676+00:00",
+      "updated": "2026-12-26T22:46:16.980129+00:00",
       "articles": [
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia and Ukraine launch mutual attacks post-ceasefire",
+          "url": "https://www.bordermail.com.au/story/9414178/russia-and-ukraine-launch-mutual-attacks-post-ceasefire/",
+          "source": "bordermail.com.au",
+          "published": "2026-12-26T22:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Political",
+          "title": "Suspected Russian drone crashes in Poland: defense minister-Xinhua",
+          "url": "https://english.news.cn/20261227/07d26f6f292c4e11a1b903b78b43aecb/c.html",
+          "source": "english.news.cn",
+          "published": "2026-12-26T22:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia resumes strikes against Ukrainian targets after ceasefire expires",
+          "url": "http://www.russiaherald.com/news/279526481/russia-resumes-strikes-against-ukrainian-targets-after-ceasefire-expires",
+          "source": "russiaherald.com",
+          "published": "2026-12-26T22:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "\u0baa\u0bc1\u0ba4\u0bcd\u0ba4\u0bbe\u0ba3\u0bcd\u0b9f\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0bae\u0bc1\u0ba9\u0bcd \u0bb0\u0bb7\u0bcd\u0baf\u0bbe\u0bb5\u0bbf\u0ba9\u0bcd \u0bae\u0bbf\u0b95\u0baa\u0bcd\u0baa\u0bc6\u0bb0\u0bbf\u0baf \u0ba4\u0bbe\u0b95\u0bcd\u0b95\u0bc1\u0ba4\u0bb2\u0bcd \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bb2\u0bbe\u0bae\u0bcd-\u0b89\u0b95\u0bcd\u0bb0\u0bc8\u0ba9\u0bcd \u0b85\u0ba4\u0bbf\u0baa\u0bb0\u0bcd \u0b9c\u0bc6\u0bb2\u0bc6\u0ba9\u0bcd\u0bb8\u0bcd\u0b95\u0bbf \u0b8e\u0b9a\u0bcd\u0b9a\u0bb0\u0bbf\u0b95\u0bcd\u0b95-Ukraine President Zelensky Warns Russian Attacks Before 2027 New Year's Eve",
+          "url": "https://www.maalaimalar.com/news/world/ukraine-president-zelensky-warns-russian-attacks-before-2027-new-years-eve",
+          "source": "maalaimalar.com",
+          "published": "2026-12-26T22:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Poland and Finland report new Russian military airspace violations",
+          "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations",
+          "source": "aljazeera.com",
+          "published": "2026-12-26T22:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Legendary Russian military commander canonized",
+          "url": "http://www.bignewsnetwork.com/news/279526841/legendary-russian-military-commander-canonized",
+          "source": "bignewsnetwork.com",
+          "published": "2026-12-26T22:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia Hits Kyiv with Missiles After Christmas Truce Ends, Killing 1",
+          "url": "https://english.aawsat.com/world/5357028-russia-hits-kyiv-missiles-after-christmas-truce-ends-killing-1",
+          "source": "aawsat.com",
+          "published": "2026-12-26T22:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Volodymyr Zelensky accuses Russia of using ballistics from North Korea in power plant blast as brief ceasefire ends - and warns Vladimir Putin is stockpiling missiles for new 'massive attack'",
+          "url": "https://www.dailymail.com/news/article-16395309/Volodymyr-Zelensky-Russia-ballistics-North-Korea-Vladimir-Putin-missiles-new-massive-attack.html",
+          "source": "dailymail.com",
+          "published": "2026-12-26T22:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian drone enters Polish airspace: military-Xinhua",
+          "url": "https://english.news.cn/europe/20261227/4d51ef6f1d4a4f82bc39aa8ebdacda34/c.html",
+          "source": "english.news.cn",
+          "published": "2026-12-26T21:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Zelensky Warns Of Possible \"Massive\" Russian Strikes Before New Year",
+          "url": "https://www.cinaradio.com/2026/12/26/zelensky-warns-of-possible-massive-russian-strikes-before-new-year/",
+          "source": "cinaradio.com",
+          "published": "2026-12-26T21:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Finland Downplays Russian Missile That Turned 90 Degrees Toward Its Largest Arms Depot",
+          "url": "https://redstate.com/streiff/2026/12/26/finland-downplays-russian-missile-that-turned-90-degrees-toward-its-largest-arms-depot-n2210918",
+          "source": "redstate.com",
+          "published": "2026-12-26T21:30:00+00:00"
+        },
         {
           "country": "Russia",
           "topic": "Conflict",
           "title": "Zelensky warns of massive Russian attacks at the end of 2026: Moscow is stockpiling missiles",
           "url": "https://albeu.com/english/zelensky-warns-of-massive-russian-attacks-at-the-end-of-2026-moscow-is-stockpiling-missiles/1155903/",
           "source": "albeu.com",
-          "published": "2026-12-26T21:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-          "url": "https://www.chicagotribune.com/2026/12/26/russia-hits-kyiv-after-christmas-truce/",
-          "source": "chicagotribune.com",
           "published": "2026-12-26T21:15:00+00:00"
         },
         {
@@ -104,92 +184,36 @@
           "url": "https://abc30.com/story/russian-strikes-kill-least-2-injure-20-ukraine-christmas-ceasefire-expires/20197583/",
           "source": "abc30.com",
           "published": "2026-12-26T20:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
-          "url": "https://www.channelnewsasia.com/world/zelenksyy-warn-russia-strike-new-year-6737736",
-          "source": "channelnewsasia.com",
-          "published": "2026-12-26T20:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
-          "url": "https://tert.am/en/news/2026/12/26/Finland/4295488",
-          "source": "tert.am",
-          "published": "2026-12-26T20:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Deadly Russian strikes hit Kyiv hours after Christmas ceasefire ends",
-          "url": "https://weartv.com/news/nation-world/deadly-russian-strikes-hit-kyiv-hours-after-christmas-ceasefire-ends-moscow-russia-ukraine-united-states-ukrainian-president-volodymyr-zelenskyy-vladimir-putin-president-donald-trump-orthodox-christmas-new-years-eve",
-          "source": "weartv.com",
-          "published": "2026-12-26T20:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Zelenskyy warns Russia may launch 'massive attack' before New Year's",
-          "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
-          "source": "foxnews.com",
-          "published": "2026-12-26T20:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian strikes hit Kyiv after Christmas truce ends",
-          "url": "https://www.cjme.com/2026/12/26/russian-strikes-hit-kyiv-after-christmas-truce-ends/",
-          "source": "cjme.com",
-          "published": "2026-12-26T20:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia resumes military operations in Ukraine after Christmas ceasefire ends",
-          "url": "https://sana.sy/en/international/2371740/",
-          "source": "sana.sy",
-          "published": "2026-12-26T19:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia renews attacks on Ukraine after Christmas truce",
-          "url": "https://nationalpost.com/news/world/russia-attacks-ukraine-christmas-truce-over/",
-          "source": "nationalpost.com",
-          "published": "2026-12-26T19:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian strikes leave 3,000 Kyiv apartment buildings without heating",
-          "url": "https://article.wn.com/view/2026/12/26/Russian_strikes_leave_3000_Kyiv_apartment_buildings_without_/",
-          "source": "wn.com",
-          "published": "2026-12-26T19:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Zelensky Warns of New Russian Strike Before Year-End",
-          "url": "https://www.kyivpost.com/post/94031",
-          "source": "kyivpost.com",
-          "published": "2026-12-26T19:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-          "url": "https://www.ijpr.org/npr-news/2026-12-26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-          "source": "ijpr.org",
-          "published": "2026-12-26T19:15:00+00:00"
         }
       ]
     },
     "India": {
-      "updated": "2026-12-26T21:46:15.997676+00:00",
+      "updated": "2026-12-26T22:46:16.980129+00:00",
       "articles": [
+        {
+          "country": "India",
+          "topic": "Cyber",
+          "title": "Cybersecurity incident disrupts Indian local government websites",
+          "url": "http://thepeninsulaqatar.com/article/26/12/2026/cybersecurity-incident-disrupts-indian-local-government-websites",
+          "source": "thepeninsulaqatar.com",
+          "published": "2026-12-26T21:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "BJP-Akali alliance secures majority in Chandigarh MC elections winning 18 seats \u2013 The Indian Awaaz",
+          "url": "https://theindianawaaz.com/bjp-akali-alliance-secures-majority-in-chandigarh-mc-elections-winning-18-seats/",
+          "source": "theindianawaaz.com",
+          "published": "2026-12-26T21:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "President Murmu confers Rashtriya Bal Puraskar on 22 children \u2013 The Indian Awaaz",
+          "url": "https://theindianawaaz.com/president-murmu-confers-rashtriya-bal-puraskar-on-22-children/",
+          "source": "theindianawaaz.com",
+          "published": "2026-12-26T21:30:00+00:00"
+        },
         {
           "country": "India",
           "topic": "Conflict",
@@ -325,36 +349,28 @@
           "url": "https://theindianawaaz.com/south-sudan-military-helicopter-crash-all-15-on-board-killed/",
           "source": "theindianawaaz.com",
           "published": "2026-12-26T16:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "Indonesia: 5.5 magnitude Earthquake strikes Sulawesi Island \u2013 The Indian Awaaz",
-          "url": "https://theindianawaaz.com/indonesia-5-5-magnitude-earthquake-strikes-sulawesi-island/",
-          "source": "theindianawaaz.com",
-          "published": "2026-12-26T16:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "Developed India by 2047 needs rural youth, innovation, says Vice-President",
-          "url": "https://www.business-standard.com/india-news/developed-india-by-2047-needs-rural-youth-innovation-says-vice-president-126122600578_1.html",
-          "source": "business-standard.com",
-          "published": "2026-12-26T16:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "No force can erase 'dharma' and India's civilisational ethos in Tamil soil: Vice-President",
-          "url": "https://www.thehindu.com/news/cities/Madurai/no-force-can-erase-dharma-and-indias-civilisational-ethos-in-tamil-soil-vice-president/article71859625.ece",
-          "source": "thehindu.com",
-          "published": "2026-12-26T16:00:00+00:00"
         }
       ]
     },
     "China": {
-      "updated": "2026-12-26T21:46:15.997676+00:00",
+      "updated": "2026-12-26T22:46:16.980129+00:00",
       "articles": [
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China-BRI trade rises 19.4pc to 25.5 trillion yuan, with CPE",
+          "url": "https://www.pakistantoday.com.pk/2026/12/27/china-bri-trade-surges-194pc-to-255tr-yuan-opening-new-avenues-for-pakistan",
+          "source": "pakistantoday.com.pk",
+          "published": "2026-12-26T21:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "Myanmar's military-backed leader to visit China ahead of peace conference",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/myanmar039s-military-backed-leader-to-visit-china-ahead-of-peace-conference",
+          "source": "thestar.com.my",
+          "published": "2026-12-26T21:30:00+00:00"
+        },
         {
           "country": "China",
           "topic": "Conflict",
@@ -470,7 +486,7 @@
       ]
     },
     "South Africa": {
-      "updated": "2026-12-26T21:46:15.997676+00:00",
+      "updated": "2026-12-26T22:46:16.980129+00:00",
       "articles": [
         {
           "country": "South Africa",
@@ -483,7 +499,7 @@
       ]
     },
     "Egypt": {
-      "updated": "2026-12-26T21:46:15.997676+00:00",
+      "updated": "2026-12-26T22:46:16.980129+00:00",
       "articles": [
         {
           "country": "Egypt",
@@ -496,7 +512,7 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-26T21:46:15.997676+00:00",
+      "updated": "2026-12-26T22:46:16.980129+00:00",
       "articles": [
         {
           "country": "Ethiopia",
@@ -645,8 +661,32 @@
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-26T21:46:15.997676+00:00",
+      "updated": "2026-12-26T22:46:16.980129+00:00",
       "articles": [
+        {
+          "country": "Indonesia",
+          "topic": "Conflict",
+          "title": "M2.8 earthquake strikes near Pelabuhanratu, Indonesia",
+          "url": "https://cedarnews.net/newstasks/1348697/m2-8-earthquake-strikes-near-pelabuhanratu-indonesia-2/",
+          "source": "cedarnews.net",
+          "published": "2026-12-26T22:15:00+00:00"
+        },
+        {
+          "country": "Indonesia",
+          "topic": "Conflict",
+          "title": "M3.3 earthquake strikes near Pelabuhanratu, Indonesia",
+          "url": "https://cedarnews.net/newstasks/1348653/m3-3-earthquake-strikes-near-pelabuhanratu-indonesia-2/",
+          "source": "cedarnews.net",
+          "published": "2026-12-26T22:00:00+00:00"
+        },
+        {
+          "country": "Indonesia",
+          "topic": "Conflict",
+          "title": "M3.1 earthquake strikes near Poso, Indonesia",
+          "url": "https://cedarnews.net/newstasks/1348495/m3-1-earthquake-strikes-near-poso-indonesia-4/",
+          "source": "cedarnews.net",
+          "published": "2026-12-26T21:30:00+00:00"
+        },
         {
           "country": "Indonesia",
           "topic": "Conflict",
@@ -738,8 +778,56 @@
       ]
     },
     "Iran": {
-      "updated": "2026-12-26T21:46:15.997676+00:00",
+      "updated": "2026-12-26T22:46:16.980129+00:00",
       "articles": [
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran threatens to turn U.S. SI infrastructure 'into ashes' if military strikes resume \u2013 One America News Network",
+          "url": "https://www.oann.com/newsroom/iran-threatens-to-turn-u-s-si-infrastructure-into-ashes-if-military-strikes-resume/",
+          "source": "oann.com",
+          "published": "2026-12-26T22:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran's war beneath the war",
+          "url": "https://www.baltimoresun.com/2026/12/26/iran-war-shortages-editorial/",
+          "source": "baltimoresun.com",
+          "published": "2026-12-26T21:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Political",
+          "title": "Iran's Regime Faces Renewed Protests, Internal Divisions and Mounting Security Anxieties",
+          "url": "https://www.ncr-iran.org/en/news/iran-protests/irans-regime-faces-renewed-protests-internal-divisions-and-mounting-security-anxieties/",
+          "source": "ncr-iran.org",
+          "published": "2026-12-26T21:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Does Trump-Eisenkot offer the military deal before attacking Iran?",
+          "url": "https://www.raialyoum.com/does-trump-eisenkot-offer-the-military-deal-before-attacking-iran/",
+          "source": "raialyoum.com",
+          "published": "2026-12-26T21:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iraqi Security Forces Have Surrounded the Iranian Embassy After Tanker Attacks, Threat to US Embassy",
+          "url": "https://redstate.com/nick-arama/2026/12/26/trouble-in-iraq-threat-to-us-embassy-n2210916",
+          "source": "redstate.com",
+          "published": "2026-12-26T21:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran Threatens to Reduce American AI Assets in the Persian Gulf to 'Ashes' If Trump Strikes Again",
+          "url": "https://redstate.com/wardclark/2026/12/26/iran-threatens-to-burn-americas-gulf-ai-infrastructure-if-trump-strikes-again-n2210909",
+          "source": "redstate.com",
+          "published": "2026-12-26T21:30:00+00:00"
+        },
         {
           "country": "Iran",
           "topic": "Conflict",
@@ -851,67 +939,43 @@
           "url": "https://article.wn.com/view/2026/12/26/Iran_foreign_minister_calls_for_calm_in_Iraq_after_Kataib_He/",
           "source": "wn.com",
           "published": "2026-12-26T17:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iraqi Delegation in Iran for Talks on Tanker Attacks, Factions",
-          "url": "https://english.aawsat.com/arab-world/5357064-iraqi-delegation-iran-talks-tanker-attacks-factions",
-          "source": "aawsat.com",
-          "published": "2026-12-26T17:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran threatens to turn US's AI infrastructure 'into ashes' if more attacks are launched",
-          "url": "https://article.wn.com/view/2026/12/26/iran_threatens_to_turn_us_8217s_ai_infrastructure_8216into_a/",
-          "source": "wn.com",
-          "published": "2026-12-26T17:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Political",
-          "title": "Opinion: A year ago, protests rocked Iran \u2014 despite a turbulent 12 months, Islamic Republic exudes control",
-          "url": "https://kspress.com/news/2026/12/26/opinion-a-year-ago-protests-rocked-iran-%E2%80%94-despite-a-turbulent-12-months-islamic",
-          "source": "kspress.com",
-          "published": "2026-12-26T17:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Media Monitor: Washington Post Reports Pentagon Budget Strain Amid Iran War Costs, Recruiting Surge",
-          "url": "https://newsroomamerica.com/a/QVUNKqFQTxqduu69uUKHOsWrDzu/the_washington_post_reports_that_the_cost_of_the_iran_war_and_renewed_military_recruiting_interest_have_strained_the_pentagon_s_budget_drawing_democratic_accusations_of_mismanagement.html",
-          "source": "newsroomamerica.com",
-          "published": "2026-12-26T15:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Two women killed, 24 injured by falling shrapnel from intercepted Iran-backed Houthi missile in Riyadh",
-          "url": "https://www.arabtimesonline.com/news/two-women-killed-24-injured-by-falling-shrapnel-from-intercepted-iran-backed-houthi-missile-in-riyadh/",
-          "source": "arabtimesonline.com",
-          "published": "2026-12-26T15:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran Threatens US Artificial Intelligence Infrastructure If Attacked Again \u00bb Pirate's Cove",
-          "url": "https://www.thepiratescove.us/2026/12/26/iran-threatens-us-artificial-intelligence-infrastructure-if-attacked-again/",
-          "source": "thepiratescove.us",
-          "published": "2026-12-26T15:00:00+00:00"
         }
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-26T21:46:15.997676+00:00",
+      "updated": "2026-12-26T22:46:16.980129+00:00",
       "articles": [
         {
           "country": "Saudi Arabia",
           "topic": "Conflict",
+          "title": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says - LocalNews8.com",
+          "url": "https://localnews8.com/news/national-world/cnn-world/2026/12/26/two-women-killed-from-intercepted-houthi-missile-over-riyadh-region-saudi-arabia-says/",
+          "source": "localnews8.com",
+          "published": "2026-12-26T22:45:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
+          "url": "https://krdo.com/news/national-world/cnn-world/2026/12/26/two-women-killed-from-intercepted-houthi-missile-over-riyadh-region-saudi-arabia-says/",
+          "source": "krdo.com",
+          "published": "2026-12-26T22:30:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
           "title": "Houthi missile debris kills 2 in Saudi capital",
-          "url": "https://www.al-monitor.com/originals/2026/12/houthi-missile-debris-kills-2-saudi-capital",
-          "source": "al-monitor.com",
-          "published": "2026-12-26T21:15:00+00:00"
+          "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/27/houthi-missile-debris-kills-2-in-saudi-capital",
+          "source": "freemalaysiatoday.com",
+          "published": "2026-12-26T22:30:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Qatar strongly condemns Houthi attack on Saudi Arabia's Riyadh region",
+          "url": "http://thepeninsulaqatar.com/article/26/12/2026/qatar-strongly-condemns-houthi-attack-on-saudi-arabias-riyadh-region",
+          "source": "thepeninsulaqatar.com",
+          "published": "2026-12-26T21:45:00+00:00"
         },
         {
           "country": "Saudi Arabia",
@@ -988,14 +1052,6 @@
         {
           "country": "Saudi Arabia",
           "topic": "Conflict",
-          "title": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
-          "url": "https://kvia.com/news/us-world/cnn-world/2026/12/26/two-women-killed-from-intercepted-houthi-missile-over-riyadh-region-saudi-arabia-says/",
-          "source": "kvia.com",
-          "published": "2026-12-26T18:00:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
           "title": "2 women killed in Saudi capital by debris from an intercepted missile",
           "url": "http://www.leadertelegram.com/news/nation-world/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile/article_4cdf2aac-a4cd-52ac-988e-09e9530349ab.html",
           "source": "leadertelegram.com",
@@ -1048,35 +1104,27 @@
           "url": "https://article.wn.com/view/2026/12/26/2_women_killed_24_injured_after_debris_from_Houthi_missile_f/",
           "source": "wn.com",
           "published": "2026-12-26T17:15:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "2 women killed in Saudi capital by debris from an intercepted missile that is blamed on Houthis",
-          "url": "https://www.wboc.com/news/international/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile-that-is-blamed/article_5171b427-912e-52e0-a1c5-1b729be34d29.html",
-          "source": "wboc.com",
-          "published": "2026-12-26T17:00:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Political",
-          "title": "Saudi-led coalition says takes actions against 4 ships over alleged smuggling to Houthis-Xinhua",
-          "url": "https://english.news.cn/20261226/5e14f6b45e124ebb920238e8b9a7d40d/c.html",
-          "source": "english.news.cn",
-          "published": "2026-12-26T17:00:00+00:00"
         }
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-26T21:46:15.997676+00:00",
+      "updated": "2026-12-26T22:46:16.980129+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
           "topic": "Conflict",
+          "title": "UAE calls on government and private sectors to immediately report cyber attacks",
+          "url": "https://www.thenationalnews.com/news/uae/2026/12/26/uae-calls-on-government-and-private-sectors-to-immediately-report-cyber-attacks/",
+          "source": "thenationalnews.com",
+          "published": "2026-12-26T22:45:00+00:00"
+        },
+        {
+          "country": "United Arab Emirates",
+          "topic": "Conflict",
           "title": "UAE condemns terrorist attack on military patrol in Chad",
-          "url": "http://www.arabherald.com/news/279526707/uae-condemns-terrorist-attack-on-military-patrol-in-chad",
-          "source": "arabherald.com",
-          "published": "2026-12-26T21:00:00+00:00"
+          "url": "http://www.nigeriasun.com/news/279526707/uae-condemns-terrorist-attack-on-military-patrol-in-chad",
+          "source": "nigeriasun.com",
+          "published": "2026-12-26T22:30:00+00:00"
         },
         {
           "country": "United Arab Emirates",
