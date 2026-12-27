@@ -115,7 +115,7 @@ def main():
         unique = {}
         for article in newest:
             unique.setdefault(article["title"].lower(), article)
-        articles = list(unique.values())[:20]
+        articles = list(unique.values())[:200]
         countries[country] = {"updated": now.isoformat(), "articles": articles}
         print(f"{country}: {len(articles)} articles")
 
