@@ -2,7 +2,7 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-27T22:48:40.712119+00:00",
+      "updated": "2026-12-27T23:45:03.417702+00:00",
       "articles": [
         {
           "country": "Brazil",
@@ -47,23 +47,63 @@
       ]
     },
     "Russia": {
-      "updated": "2026-12-27T22:48:40.712119+00:00",
+      "updated": "2026-12-27T23:45:03.417702+00:00",
       "articles": [
         {
           "country": "Russia",
           "topic": "Conflict",
+          "title": "Object shot down over Finland confirmed as Russian missile",
+          "url": "https://nationalpost.com/news/finland-russian-cruise-missile-explosives/",
+          "source": "nationalpost.com",
+          "published": "2026-12-27T23:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "World News: Ten dead in Russia strikes on Ukraine",
+          "url": "https://www.gdnonline.com:443/Details/1417037",
+          "source": "gdnonline.com",
+          "published": "2026-12-27T23:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Finland confirms missile that violated its airspace was Russian Kh-101 cruise missile",
+          "url": "https://aa.com.tr/en/europe/finland-confirms-missile-that-violated-its-airspace-was-russian-kh-101-cruise-missile/4172767",
+          "source": "aa.com.tr",
+          "published": "2026-12-27T23:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Zelensky warns of more Russian attacks after strikes leave thousands without water and power",
+          "url": "https://kyma.com/news/top-stories/2026/12/27/zelensky-warns-of-more-russian-attacks-after-strikes-leave-thousands-without-water-and-power/",
+          "source": "kyma.com",
+          "published": "2026-12-27T23:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says - LocalNews8.com",
+          "url": "https://localnews8.com/news/national-world/cnn-world/2026/12/27/ukraine-strikes-inside-russia-using-its-own-ballistic-missile-for-first-time-zelensky-says/",
+          "source": "localnews8.com",
+          "published": "2026-12-27T23:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
           "title": "Finland confirms downed object was Russian cruise missile",
-          "url": "https://www.nzherald.co.nz/world/finland-confirms-downed-object-was-russian-cruise-missile/224TZ2CJLZAUHC3XD4VWECNZGM/",
-          "source": "nzherald.co.nz",
-          "published": "2026-12-27T22:45:00+00:00"
+          "url": "https://torontosun.com/news/world/finland-confirms-downed-object-was-russian-cruise-missile/",
+          "source": "torontosun.com",
+          "published": "2026-12-27T23:00:00+00:00"
         },
         {
           "country": "Russia",
           "topic": "Conflict",
           "title": "NATO 2026 and 2027: From proxy conflict to open war with Russia?",
-          "url": "http://www.europesun.com/news/279528374/nato-2026-and-2027-from-proxy-conflict-to-open-war-with-russia",
-          "source": "europesun.com",
-          "published": "2026-12-27T22:30:00+00:00"
+          "url": "http://www.austinglobe.com/news/279528374/nato-2026-and-2027-from-proxy-conflict-to-open-war-with-russia",
+          "source": "austinglobe.com",
+          "published": "2026-12-27T23:00:00+00:00"
         },
         {
           "country": "Russia",
@@ -908,7 +948,7 @@
       ]
     },
     "India": {
-      "updated": "2026-12-27T22:48:40.712119+00:00",
+      "updated": "2026-12-27T23:45:03.417702+00:00",
       "articles": [
         {
           "country": "India",
@@ -1389,20 +1429,52 @@
           "url": "https://www.catholicworldreport.com/2026/12/26/mobs-attack-christians-celebrating-christmas-in-indias-west-bengal/",
           "source": "catholicworldreport.com",
           "published": "2026-12-27T01:15:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "Indian family affected by Riyadh airport attack returns home after treatment",
-          "url": "https://www.dailyexcelsior.com/indian-family-affected-by-riyadh-airport-attack-returns-home-after-treatment/",
-          "source": "dailyexcelsior.com",
-          "published": "2026-12-26T23:00:00+00:00"
         }
       ]
     },
     "China": {
-      "updated": "2026-12-27T22:48:40.712119+00:00",
+      "updated": "2026-12-27T23:45:03.417702+00:00",
       "articles": [
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "Trump abandons pledge to sign chip bill, leaving China export curbs to take effect",
+          "url": "https://13wham.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
+          "source": "13wham.com",
+          "published": "2026-12-27T23:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "Intel could score up to $22 billion in China AI chip sales as Nvidia's export freeze pushes tech giants toward an unexpected rival",
+          "url": "https://www.techradar.com/pro/intel-jumps-on-new-nvidia-restrictions-to-secure-big-orders-for-its-ai-chips-in-china-two-million-crescent-island-d270-gpus-could-be-worth-usd20-billion",
+          "source": "techradar.com",
+          "published": "2026-12-27T23:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "Trump to allow China AI chip export bill to become law",
+          "url": "https://www.bendigoadvertiser.com.au/story/9414400/trump-to-allow-china-ai-chip-export-bill-to-become-law/",
+          "source": "bendigoadvertiser.com.au",
+          "published": "2026-12-27T23:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
+          "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
+          "source": "yahoo.com",
+          "published": "2026-12-27T23:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "Shock as Don Jr slates his dad's disastrous Iran war, with new military report revealing bombing was so badly planned that US no longer has enough weapons to see off China",
+          "url": "https://www.dailymail.com/news/article-16396467/don-jr-dad-iran-war-military-report-badly-planned-weapons-fight-chinese.html",
+          "source": "dailymail.com",
+          "published": "2026-12-27T23:00:00+00:00"
+        },
         {
           "country": "China",
           "topic": "Conflict",
@@ -1902,8 +1974,16 @@
       ]
     },
     "South Africa": {
-      "updated": "2026-12-27T22:48:40.712119+00:00",
+      "updated": "2026-12-27T23:45:03.417702+00:00",
       "articles": [
+        {
+          "country": "South Africa",
+          "topic": "Conflict",
+          "title": "Ward 8 ANC Commissioner pushes for action after fatal shooting \u2013 NBC4 Washington",
+          "url": "https://www.nbcwashington.com/news/local/ward-8-anc-commissioner-pushes-for-action-after-fatal-shooting/4200261/",
+          "source": "nbcwashington.com",
+          "published": "2026-12-27T23:15:00+00:00"
+        },
         {
           "country": "South Africa",
           "topic": "Political",
@@ -1914,17 +1994,17 @@
         },
         {
           "country": "South Africa",
-          "topic": "Political",
-          "title": "Government Concerned Over Multiple Road Crashes",
-          "url": "https://allafrica.com/stories/202612230317.html",
+          "topic": "Economic",
+          "title": "South Africa Cuts Power, Water to Nigerian Consulate Over 8m Rand Debt",
+          "url": "https://allafrica.com/stories/202612230018.html",
           "source": "allAfrica.com",
           "published": "2026-12-27T20:40:10.914337+00:00"
         },
         {
           "country": "South Africa",
-          "topic": "Economic",
-          "title": "South Africa Cuts Power, Water to Nigerian Consulate Over 8m Rand Debt",
-          "url": "https://allafrica.com/stories/202612230018.html",
+          "topic": "Political",
+          "title": "Government Concerned Over Multiple Road Crashes",
+          "url": "https://allafrica.com/stories/202612230317.html",
           "source": "allAfrica.com",
           "published": "2026-12-27T20:40:10.914337+00:00"
         },
@@ -1963,7 +2043,7 @@
       ]
     },
     "Egypt": {
-      "updated": "2026-12-27T22:48:40.712119+00:00",
+      "updated": "2026-12-27T23:45:03.417702+00:00",
       "articles": [
         {
           "country": "Egypt",
@@ -2032,8 +2112,16 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-27T22:48:40.712119+00:00",
+      "updated": "2026-12-27T23:45:03.417702+00:00",
       "articles": [
+        {
+          "country": "Ethiopia",
+          "topic": "Conflict",
+          "title": "Sudan recalls ambassador to Ethiopia, accuses Ethiopian aircraft of attacking its territory",
+          "url": "https://aa.com.tr/en/world/sudan-recalls-ambassador-to-ethiopia-accuses-ethiopian-aircraft-of-attacking-its-territory/4172762",
+          "source": "aa.com.tr",
+          "published": "2026-12-27T23:15:00+00:00"
+        },
         {
           "country": "Ethiopia",
           "topic": "Conflict",
@@ -2173,8 +2261,32 @@
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-27T22:48:40.712119+00:00",
+      "updated": "2026-12-27T23:45:03.417702+00:00",
       "articles": [
+        {
+          "country": "Indonesia",
+          "topic": "Conflict",
+          "title": "M4.1 earthquake strikes near Ende, Indonesia",
+          "url": "https://cedarnews.net/newstasks/1354948/m4-1-earthquake-strikes-near-ende-indonesia-2/",
+          "source": "cedarnews.net",
+          "published": "2026-12-27T23:15:00+00:00"
+        },
+        {
+          "country": "Indonesia",
+          "topic": "Conflict",
+          "title": "M3.4 earthquake strikes near Pelabuhanratu, Indonesia",
+          "url": "https://cedarnews.net/newstasks/1354918/m3-4-earthquake-strikes-near-pelabuhanratu-indonesia/",
+          "source": "cedarnews.net",
+          "published": "2026-12-27T23:15:00+00:00"
+        },
+        {
+          "country": "Indonesia",
+          "topic": "Conflict",
+          "title": "M3.8 earthquake strikes near Ende, Indonesia",
+          "url": "https://cedarnews.net/newstasks/1354954/m3-8-earthquake-strikes-near-ende-indonesia/",
+          "source": "cedarnews.net",
+          "published": "2026-12-27T23:15:00+00:00"
+        },
         {
           "country": "Indonesia",
           "topic": "Conflict",
@@ -2286,28 +2398,68 @@
           "url": "https://cedarnews.net/newstasks/1349084/m3-1-earthquake-strikes-near-molucca-sea-indonesia-2/",
           "source": "cedarnews.net",
           "published": "2026-12-27T00:30:00+00:00"
-        },
-        {
-          "country": "Indonesia",
-          "topic": "Conflict",
-          "title": "M2.6 earthquake strikes near Pelabuhanratu, Indonesia",
-          "url": "https://cedarnews.net/newstasks/1348984/m2-6-earthquake-strikes-near-pelabuhanratu-indonesia-2/",
-          "source": "cedarnews.net",
-          "published": "2026-12-26T23:45:00+00:00"
-        },
-        {
-          "country": "Indonesia",
-          "topic": "Conflict",
-          "title": "M2.7 earthquake strikes near Pelabuhanratu, Indonesia",
-          "url": "https://cedarnews.net/newstasks/1348954/m2-7-earthquake-strikes-near-pelabuhanratu-indonesia-2/",
-          "source": "cedarnews.net",
-          "published": "2026-12-26T23:30:00+00:00"
         }
       ]
     },
     "Iran": {
-      "updated": "2026-12-27T22:48:40.712119+00:00",
+      "updated": "2026-12-27T23:45:03.417702+00:00",
       "articles": [
+        {
+          "country": "Iran",
+          "topic": "Sanctions",
+          "title": "Yearender: Iran through 2026 -- weathering war and sanctions",
+          "url": "http://www.nepalnational.com/news/279528505/yearender-iran-through-2026-weathering-war-and-sanctions",
+          "source": "nepalnational.com",
+          "published": "2026-12-27T23:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Confidential Air Force Review Details U.S. Shortcomings in Iran War, Report Says",
+          "url": "https://www.haaretz.com/us-news/2026-12-27/ty-article/.premium/confidential-air-force-review-details-u-s-shortcomings-in-iran-war-report-says/000001a2-b8e0-df37-aff6-bbf2795e0000",
+          "source": "haaretz.com",
+          "published": "2026-12-27T23:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Secret report found Air Force was unprepared for Iran war",
+          "url": "https://www.sfexaminer.com/secret-report-found-air-force-was-unprepared-for-iran-war/article_c9f5fb50-7b75-5f9a-9618-add8bd732b3b.html",
+          "source": "sfexaminer.com",
+          "published": "2026-12-27T23:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran denounces Israeli strike that eliminated Hezbollah commander",
+          "url": "https://www.israelnationalnews.com/news/439724",
+          "source": "israelnationalnews.com",
+          "published": "2026-12-27T23:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iranian army says it downed US drone near Strait of Hormuz",
+          "url": "https://aa.com.tr/en/middle-east/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz/4172766",
+          "source": "aa.com.tr",
+          "published": "2026-12-27T23:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Secret study finds major planning, communications failures left US unprepared for Iran war: Report",
+          "url": "https://aa.com.tr/en/middle-east/secret-study-finds-major-planning-communications-failures-left-us-unprepared-for-iran-war-report/4172702",
+          "source": "aa.com.tr",
+          "published": "2026-12-27T23:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Shock as Don Jr slates his dad's disastrous Iran war, with new military report revealing bombing was so badly planned that US no longer has enough weapons to see off China",
+          "url": "https://www.dailymail.com/news/article-16396467/don-jr-dad-iran-war-military-report-badly-planned-weapons-fight-chinese.html",
+          "source": "dailymail.com",
+          "published": "2026-12-27T23:00:00+00:00"
+        },
         {
           "country": "Iran",
           "topic": "Conflict",
@@ -2347,14 +2499,6 @@
           "url": "https://middle-east-online.com/en/explosive-drone-targets-iranian-kurdish-opposition-camp-near-erbil",
           "source": "middle-east-online.com",
           "published": "2026-12-27T22:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Secret report found Air Force was unprepared for Iran war",
-          "url": "https://www.sun-sentinel.com/2026/12/27/secret-report-found-air-force-was-unprepared-for-iran-war/",
-          "source": "sun-sentinel.com",
-          "published": "2026-12-27T21:45:00+00:00"
         },
         {
           "country": "Iran",
@@ -2935,8 +3079,24 @@
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-27T22:48:40.712119+00:00",
+      "updated": "2026-12-27T23:45:03.417702+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Arab News | Coalition destroys drones targeting Saudi west, capital",
+          "url": "https://www.arabnews.com/saudi-arabia/coalition-destroys-drones-targeting-saudi-west-capital-3017988",
+          "source": "arabnews.com",
+          "published": "2026-12-27T23:15:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Houthis claim 4 attacks on vital facilities, military sites in Saudi Arabia",
+          "url": "https://aa.com.tr/en/middle-east/houthis-claim-4-attacks-on-vital-facilities-military-sites-in-saudi-arabia/4172774",
+          "source": "aa.com.tr",
+          "published": "2026-12-27T23:15:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Conflict",
@@ -3284,7 +3444,7 @@
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-27T22:48:40.712119+00:00",
+      "updated": "2026-12-27T23:45:03.417702+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
