@@ -2,7 +2,7 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-27T14:48:14.347669+00:00",
+      "updated": "2026-12-27T15:46:45.366582+00:00",
       "articles": [
         {
           "country": "Brazil",
@@ -39,30 +39,86 @@
       ]
     },
     "Russia": {
-      "updated": "2026-12-27T14:48:14.347669+00:00",
+      "updated": "2026-12-27T15:46:45.366582+00:00",
       "articles": [
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
+          "url": "https://www.heraldseries.co.uk/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
+          "source": "heraldseries.co.uk",
+          "published": "2026-12-27T15:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says",
+          "url": "https://ksevradio.com/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says/",
+          "source": "ksevradio.com",
+          "published": "2026-12-27T15:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Kyiv hit by Russian missiles as ceasefire ends",
+          "url": "http://www.newjerseytelegraph.com/news/279526571/kyiv-hit-by-russian-missiles-as-ceasefire-ends",
+          "source": "newjerseytelegraph.com",
+          "published": "2026-12-27T15:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Zelensky warns of more Russian attacks after strikes on Kyiv leave swaths without water and power - WSVN 7News | Miami News, Weather, Sports",
+          "url": "https://wsvn.com/news/us-world/zelensky-warns-of-more-russian-attacks-after-strikes-on-kyiv-leave-swaths-without-water-and-power/",
+          "source": "wsvn.com",
+          "published": "2026-12-27T15:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+          "url": "https://www.wgal.com/article/russia-drone-crash-southeastern-poland/74797767",
+          "source": "wgal.com",
+          "published": "2026-12-27T15:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia resumes missile attacks on Kyiv after Christmas truce",
+          "url": "http://www.bignewsnetwork.com/news/279526571/russia-resumes-missile-attacks-on-kyiv-after-christmas-truce",
+          "source": "bignewsnetwork.com",
+          "published": "2026-12-27T15:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian attacks kill 10 in Ukraine as Europe reports drone crashes, incursions",
+          "url": "https://www.kztv10.com/world/europe/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+          "source": "kztv10.com",
+          "published": "2026-12-27T15:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Political",
+          "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
+          "url": "http://www.wdtimes.com/news/world/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says/article_9ddae6c7-bc7a-5c5a-a0b4-d96aaecfd6a6.html",
+          "source": "wdtimes.com",
+          "published": "2026-12-27T15:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian Strikes Hammer Infrastructure Used by Ukrainian Military",
+          "url": "https://sputnikglobe.com/20261227/russian-strikes-hammer-infrastructure-used-by-ukrainian-military-1125310697.html",
+          "source": "sputnikglobe.com",
+          "published": "2026-12-27T14:45:00+00:00"
+        },
         {
           "country": "Russia",
           "topic": "Conflict",
           "title": "Ukraine War Latest Update: Russian Strikes Kill Civilians, Cut Power Across Ukraine",
           "url": "https://www.kyivpost.com/post/94048",
           "source": "kyivpost.com",
-          "published": "2026-12-27T14:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
-          "url": "https://www.wiltshiretimes.co.uk/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
-          "source": "wiltshiretimes.co.uk",
-          "published": "2026-12-27T14:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
-          "url": "https://www.koco.com/article/russia-drone-crash-southeastern-poland/74797767",
-          "source": "koco.com",
           "published": "2026-12-27T14:15:00+00:00"
         },
         {
@@ -167,14 +223,6 @@
           "title": "Zelensky warns of more Russian attacks after strikes on Kyiv leave swaths without water and power",
           "url": "https://krdo.com/news/national-world/cnn-world/2026/12/27/russian-missiles-and-drones-pummel-ukraine-as-christmas-truce-ends/",
           "source": "krdo.com",
-          "published": "2026-12-27T12:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Political",
-          "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
-          "url": "https://www.wboc.com/news/international/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says/article_12d02a5b-7e95-593a-860c-f23adc995f76.html",
-          "source": "wboc.com",
           "published": "2026-12-27T12:45:00+00:00"
         },
         {
@@ -404,8 +452,80 @@
       ]
     },
     "India": {
-      "updated": "2026-12-27T14:48:14.347669+00:00",
+      "updated": "2026-12-27T15:46:45.366582+00:00",
       "articles": [
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India's exports may sustain growth momentum in FY27 as trade agreements widen market access: Govt",
+          "url": "http://www.australiannews.net/news/279527708/india-exports-may-sustain-growth-momentum-in-fy27-as-trade-agreements-widen-market-access-govt",
+          "source": "australiannews.net",
+          "published": "2026-12-27T15:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "M3.1 earthquake strikes near Bunjwah, India",
+          "url": "https://cedarnews.net/newstasks/1352561/m2-8-earthquake-strikes-near-bunjwah-india/",
+          "source": "cedarnews.net",
+          "published": "2026-12-27T15:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Malda Dancer Arrested for Performance with Indian and Pakistani Flags, Sparks Protests",
+          "url": "https://dailypioneer.com/india/malda-dancer-arrested-flags-performance-protests",
+          "source": "dailypioneer.com",
+          "published": "2026-12-27T15:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India-Canada CEPA offers opportunity to young Indians aspiring to participate in interconnected global economy: Report",
+          "url": "https://www.prokerala.com/news/articles/a1854224.html",
+          "source": "prokerala.com",
+          "published": "2026-12-27T15:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Indian Missiles on Rafale: Who Controls the Final Clearance?",
+          "url": "https://idrw.org/rafale-astra-indian-weapons-integration-certification-sovereignty/",
+          "source": "idrw.org",
+          "published": "2026-12-27T15:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Starc injury raises concerns over Australia's pace attack ahead of India tour",
+          "url": "https://theshillongtimes.com/2026/12/27/starc-injury-raises-concerns-over-australias-pace-attack-ahead-of-india-tour/",
+          "source": "theshillongtimes.com",
+          "published": "2026-12-27T14:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India expands global trade footprint in calendar year 2026",
+          "url": "https://organiser.org/2026/12/27/434859/bharat/bharat-expands-global-trade-footprint-in-calendar-year-2026-exports-reach-862-8-billion-dollars/",
+          "source": "organiser.org",
+          "published": "2026-12-27T14:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "From 'anti-China' to 'anti-war': A Bollywood film caught in India-China geopolitical complexity",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/from-anti-china-to-anti-war-a-bollywood-film-caught-in-india-china-geopolitical-complexity",
+          "source": "thestar.com.my",
+          "published": "2026-12-27T14:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Cyber",
+          "title": "IANS Year Ender: India battles rising cyber threats as AI reshapes digital security landscape",
+          "url": "https://www.prokerala.com/news/articles/a1854198.html",
+          "source": "prokerala.com",
+          "published": "2026-12-27T14:30:00+00:00"
+        },
         {
           "country": "India",
           "topic": "Economic",
@@ -469,14 +589,6 @@
           "url": "https://tv.rediff.com/news/indiabangladesh-border-trade-halted-amid-hasinas-return/420324",
           "source": "rediff.com",
           "published": "2026-12-27T12:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "India's exports may sustain growth momentum in FY27 as trade agreements widen market access: Govt",
-          "url": "http://www.newzealandstar.com/news/279527708/india-exports-may-sustain-growth-momentum-in-fy27-as-trade-agreements-widen-market-access-govt",
-          "source": "newzealandstar.com",
-          "published": "2026-12-27T12:30:00+00:00"
         },
         {
           "country": "India",
@@ -681,8 +793,72 @@
       ]
     },
     "China": {
-      "updated": "2026-12-27T14:48:14.347669+00:00",
+      "updated": "2026-12-27T15:46:45.366582+00:00",
       "articles": [
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China completes US trade probes but holds back findings",
+          "url": "https://www.businessday.co.za/world/asia/2026-12-27-china-completes-us-trade-probes-but-holds-back-findings/",
+          "source": "businessday.co.za",
+          "published": "2026-12-27T15:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Cyber",
+          "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+          "url": "https://tribune.com.pk/story/2647647/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+          "source": "tribune.com.pk",
+          "published": "2026-12-27T15:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "Why China is holding back findings from US trade investigations",
+          "url": "https://news.az/news/why-china-is-holding-back-findings-from-us-trade-investigations",
+          "source": "news.az",
+          "published": "2026-12-27T15:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "Why Taiwan matters to US security as China's military threat looms",
+          "url": "https://www.foxnews.com/world/why-taiwan-matters-americas-national-security-experts-weigh-threats-from-china",
+          "source": "foxnews.com",
+          "published": "2026-12-27T15:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "From 'anti-China' to 'anti-war': A Bollywood film caught in India-China geopolitical complexity",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/from-anti-china-to-anti-war-a-bollywood-film-caught-in-india-china-geopolitical-complexity",
+          "source": "thestar.com.my",
+          "published": "2026-12-27T14:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Cyber",
+          "title": "South Korea, China hit by series of cyberattacks during Christmas holidays",
+          "url": "https://www.prokerala.com/news/articles/a1854207.html",
+          "source": "prokerala.com",
+          "published": "2026-12-27T14:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China completes US trade barrier probes, holds back findings - Asia & Pacific",
+          "url": "http://www.thejakartapost.com/world/2026/12/27/china-completes-us-trade-barrier-probes-holds-back-findings",
+          "source": "thejakartapost.com",
+          "published": "2026-12-27T14:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China concludes probe on US trade barrier practices",
+          "url": "https://sundayworld.co.za/news/china-concludes-probe-on-us-trade-barrier-practices/",
+          "source": "sundayworld.co.za",
+          "published": "2026-12-27T14:30:00+00:00"
+        },
         {
           "country": "China",
           "topic": "Cyber",
@@ -769,14 +945,6 @@
           "title": "AI hackers breach accounts at 50-plus Chinese payment firms, one loses millions",
           "url": "https://www.moneycontrol.com/world/ai-hackers-breach-accounts-at-50-plus-chinese-payment-firms-one-loses-millions-article-14111930.html",
           "source": "moneycontrol.com",
-          "published": "2026-12-27T12:00:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Cyber",
-          "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-          "url": "https://dunyanews.tv/en/Technology/990444-aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
-          "source": "dunyanews.tv",
           "published": "2026-12-27T12:00:00+00:00"
         },
         {
@@ -990,8 +1158,16 @@
       ]
     },
     "South Africa": {
-      "updated": "2026-12-27T14:48:14.347669+00:00",
+      "updated": "2026-12-27T15:46:45.366582+00:00",
       "articles": [
+        {
+          "country": "South Africa",
+          "topic": "Conflict",
+          "title": "South Africa Warns U.S. Against Military Action, Calling It a \"Crime of Aggression\"",
+          "url": "https://www.cubaheadlines.com/articles/349230",
+          "source": "cubaheadlines.com",
+          "published": "2026-12-27T15:00:00+00:00"
+        },
         {
           "country": "South Africa",
           "topic": "Climate",
@@ -1019,7 +1195,7 @@
       ]
     },
     "Egypt": {
-      "updated": "2026-12-27T14:48:14.347669+00:00",
+      "updated": "2026-12-27T15:46:45.366582+00:00",
       "articles": [
         {
           "country": "Egypt",
@@ -1048,7 +1224,7 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-27T14:48:14.347669+00:00",
+      "updated": "2026-12-27T15:46:45.366582+00:00",
       "articles": [
         {
           "country": "Ethiopia",
@@ -1121,27 +1297,11 @@
           "url": "https://article.wn.com/view/2026/12/26/Drone_strikes_kill_3_in_Sudan_as_army_reports_RSF_incursion_/",
           "source": "wn.com",
           "published": "2026-12-26T17:15:00+00:00"
-        },
-        {
-          "country": "Ethiopia",
-          "topic": "Conflict",
-          "title": "Ethiopia rejects Sudan's accusations of backing RSF attacks",
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/26/ethiopia-rejects-sudan-s-accusations-of-backing-rsf-attacks",
-          "source": "freemalaysiatoday.com",
-          "published": "2026-12-26T15:45:00+00:00"
-        },
-        {
-          "country": "Ethiopia",
-          "topic": "Conflict",
-          "title": "Sudan calls alleged Ethiopian 'aggression' through RSF 'declaration of war'",
-          "url": "https://www.prokerala.com/news/articles/a1853929.html",
-          "source": "prokerala.com",
-          "published": "2026-12-26T15:30:00+00:00"
         }
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-27T14:48:14.347669+00:00",
+      "updated": "2026-12-27T15:46:45.366582+00:00",
       "articles": [
         {
           "country": "Indonesia",
@@ -1286,20 +1446,68 @@
           "url": "https://theindianawaaz.com/indonesia-5-5-magnitude-earthquake-strikes-sulawesi-island/",
           "source": "theindianawaaz.com",
           "published": "2026-12-26T16:30:00+00:00"
-        },
-        {
-          "country": "Indonesia",
-          "topic": "Economic",
-          "title": "Indonesia faces risks of rising food prices amid looming El Ni\u00f1o threat - Economy",
-          "url": "http://www.thejakartapost.com/business/2026/12/26/indonesia-faces-risks-of-rising-food-prices-amid-looming-el-nio-threat",
-          "source": "thejakartapost.com",
-          "published": "2026-12-26T15:00:00+00:00"
         }
       ]
     },
     "Iran": {
-      "updated": "2026-12-27T14:48:14.347669+00:00",
+      "updated": "2026-12-27T15:46:45.366582+00:00",
       "articles": [
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/27/iraq-appoints-new-navy-and-air-defence-commanders-amid-heightened-security-alert",
+          "source": "internazionale.it",
+          "published": "2026-12-27T15:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Zionist Air Force Officer Faces Trial Over Iran War Betting Charges",
+          "url": "https://www.islamicinvitationturkey.com/zionist-air-force-officer-faces-trial-over-iran-war/",
+          "source": "islamicinvitationturkey.com",
+          "published": "2026-12-27T15:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran boosts military spending as war squeezes finances",
+          "url": "https://www.centralwesterndaily.com.au/story/9414327/iran-boosts-military-spending-as-war-squeezes-finances/",
+          "source": "centralwesterndaily.com.au",
+          "published": "2026-12-27T15:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Defiant Iran plans record military spending in 2027",
+          "url": "https://www.businessday.co.za/world/middle-east/2026-12-27-defiant-iran-plans-record-military-spending-in-2027/",
+          "source": "businessday.co.za",
+          "published": "2026-12-27T15:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran prioritises military spending as war squeezes finances",
+          "url": "https://www.aol.com/articles/iran-prioritises-military-spending-war-114925000.html",
+          "source": "aol.com",
+          "published": "2026-12-27T15:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran prioritizes military spending as war with US strains finances",
+          "url": "https://www.jpost.com:443/middle-east/iran-news/article-919498",
+          "source": "jpost.com",
+          "published": "2026-12-27T15:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Netanyahu's Iran bombshell risked turning political theater into war",
+          "url": "https://www.jpost.com:443/opinion/article-919463",
+          "source": "jpost.com",
+          "published": "2026-12-27T15:00:00+00:00"
+        },
         {
           "country": "Iran",
           "topic": "Conflict",
@@ -1314,22 +1522,6 @@
           "title": "Iran's president says arrangements made for round-the-clock missile, drone production",
           "url": "http://www.iranherald.com/news/279527734/iran-president-says-arrangements-made-for-round-the-clock-missile-drone-production",
           "source": "iranherald.com",
-          "published": "2026-12-27T14:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Defiant Iran plans record military spending in 2027",
-          "url": "https://www.timeslive.co.za/news/world/2026-12-27-defiant-iran-plans-record-military-spending-in-2027/",
-          "source": "timeslive.co.za",
-          "published": "2026-12-27T14:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran boosts military spending as war squeezes finances",
-          "url": "https://www.singletonargus.com.au/story/9414327/iran-boosts-military-spending-as-war-squeezes-finances/",
-          "source": "singletonargus.com.au",
           "published": "2026-12-27T14:15:00+00:00"
         },
         {
@@ -1355,14 +1547,6 @@
           "url": "https://naharnet.com/stories/en/324660-macron-calls-on-iranian-president-to-stop-hostile-actions-against-france",
           "source": "naharnet.com",
           "published": "2026-12-27T13:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran prioritises military spending as war squeezes finances",
-          "url": "https://www.thestar.com.my/news/world/2026/12/27/iran-prioritises-military-spending-as-war-squeezes-finances",
-          "source": "thestar.com.my",
-          "published": "2026-12-27T13:00:00+00:00"
         },
         {
           "country": "Iran",
@@ -1475,14 +1659,6 @@
           "url": "https://www.gdnonline.com:443/Details/1416987",
           "source": "gdnonline.com",
           "published": "2026-12-27T10:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Netanyahu's Iran bombshell risked turning political theater into war",
-          "url": "https://www.jpost.com/opinion/article-919463",
-          "source": "jpost.com",
-          "published": "2026-12-27T10:15:00+00:00"
         },
         {
           "country": "Iran",
@@ -1607,8 +1783,24 @@
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-27T14:48:14.347669+00:00",
+      "updated": "2026-12-27T15:46:45.366582+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Yemeni Forces Kill Saudi-Backed Commander in Lahj Anti-Armor Missile Strike",
+          "url": "https://www.islamicinvitationturkey.com/yemeni-forces-kill-saudi-backed-commander-in-lahj-anti/",
+          "source": "islamicinvitationturkey.com",
+          "published": "2026-12-27T15:30:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Gulf markets fall on tanker attacks, Saudi-Houthi tensions",
+          "url": "https://dailypioneer.com/business/gulf-markets-fall-as-tanker-attacks-saudi-houthi-tensions-weigh",
+          "source": "dailypioneer.com",
+          "published": "2026-12-27T15:15:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Political",
@@ -1820,7 +2012,7 @@
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-27T14:48:14.347669+00:00",
+      "updated": "2026-12-27T15:46:45.366582+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
