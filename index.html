@@ -12,6 +12,10 @@
   main { max-width:900px; margin:auto; padding:24px 16px; }
   h1 { margin:0; font-size:2rem; color:var(--accent); }
   h2, th { color:var(--accent); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:24px; }
+  .grid div { border-top:2px dashed var(--accent); }
+  .grid h3 { font-size:1.15rem; line-height:1.25; }
+  .grid ul { padding-left:18px; }
   .logo { display:flex; align-items:center; gap:12px; line-height:1.05; font-weight:500; }
   .logo svg { width:64px; height:64px; flex:none; }
   .logo span, .logo small { display:block; }
@@ -46,7 +50,7 @@
 <main>
   <h1 class="logo"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#globe"/></svg><span>GeoCast <small>Analytics</small></span></h1>
   <nav class="tabs">
-    <a href="#news">News</a><a href="#heatmap-tab">Heatmap</a><a href="#about">About</a><a href="#methodology">Methodology</a>
+    <a href="#news">News</a><a href="#heatmap-tab">Heatmap</a><a href="#industries">Industries</a><a href="#about">About</a><a href="#methodology">Methodology</a>
   </nav>
   <p class="muted">BRICS+ geopolitical risk monitor. Headlines are sorted automatically by keyword and may be wrong.</p>
   <section id="news">
@@ -62,6 +66,19 @@
   <p class="muted">Number of matching headlines, not a risk score. Brighter yellow means more coverage. Click a number to see the stories. A + means the country hit the 200-headline limit.</p>
   <div class="scroll"><table id="heatmap"></table></div>
   </section>
+  <section id="industries">
+    <h2>Industry Solutions</h2>
+    <p>Tailored political risk reports for multinational and international businesses, focused on your sector, markets and decisions.</p>
+    <div class="grid">
+      <div><h3>Finance &amp; Markets</h3><ul><li>Market volatility and capital-flow analysis</li><li>Investment and sovereign risk</li><li>Financial sanctions and policy exposure</li><li>BRICS+ financial and market intelligence</li></ul></div>
+      <div><h3>Trade, Logistics &amp; Global Value Chains</h3><ul><li>Supply-chain and logistics disruption</li><li>Trade policy and customs exposure</li><li>Global value-chain resilience and supplier risk</li><li>BRICS+ trade corridors and connectivity</li></ul></div>
+      <div><h3>Energy, Minerals &amp; Strategic Resources</h3><ul><li>Energy transition and commodity volatility</li><li>Critical minerals and resource security</li><li>Infrastructure, industrial and geopolitical risk</li><li>BRICS+ energy and resource markets</li></ul></div>
+      <div><h3>Automotive &amp; Advanced Manufacturing</h3><ul><li>Tariffs, localisation and industrial policy</li><li>Chinese competition and market entry</li><li>Component and semiconductor supply risk</li><li>Labour, investment and plant-location risk</li></ul></div>
+      <div><h3>Technology, Telecoms &amp; Cyber</h3><ul><li>Cyber threats and critical infrastructure</li><li>Data protection and localisation rules</li><li>Technology sanctions and export controls</li><li>Digital market access and regulation</li></ul></div>
+      <div><h3>Agriculture, Food &amp; Consumer Goods</h3><ul><li>Climate and food-security disruption</li><li>Import, export and biosecurity restrictions</li><li>Input costs and currency exposure</li><li>Consumer unrest and regulatory change</li></ul></div>
+    </div>
+  </section>
+
   <section id="about">
     <div class="logo big"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#globe"/></svg><span>GeoCast <small>Analytics</small></span></div>
     <h2>About GeoCast Analytics</h2>
