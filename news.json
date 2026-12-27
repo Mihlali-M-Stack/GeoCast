@@ -2,7 +2,7 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-27T21:46:27.007816+00:00",
+      "updated": "2026-12-27T22:48:40.712119+00:00",
       "articles": [
         {
           "country": "Brazil",
@@ -47,8 +47,56 @@
       ]
     },
     "Russia": {
-      "updated": "2026-12-27T21:46:27.007816+00:00",
+      "updated": "2026-12-27T22:48:40.712119+00:00",
       "articles": [
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Finland confirms downed object was Russian cruise missile",
+          "url": "https://www.nzherald.co.nz/world/finland-confirms-downed-object-was-russian-cruise-missile/224TZ2CJLZAUHC3XD4VWECNZGM/",
+          "source": "nzherald.co.nz",
+          "published": "2026-12-27T22:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "NATO 2026 and 2027: From proxy conflict to open war with Russia?",
+          "url": "http://www.europesun.com/news/279528374/nato-2026-and-2027-from-proxy-conflict-to-open-war-with-russia",
+          "source": "europesun.com",
+          "published": "2026-12-27T22:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
+          "url": "https://kesq.com/news/national-world/cnn-world/2026/12/27/ukraine-strikes-inside-russia-using-its-own-ballistic-missile-for-first-time-zelensky-says/",
+          "source": "kesq.com",
+          "published": "2026-12-27T22:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Political",
+          "title": "Serbia Presidential Election: Low Turnout and Russia Suspicions Shape the Vote",
+          "url": "https://www.latintimes.com/serbia-presidential-election-radomir-saicic-student-list-603511",
+          "source": "latintimes.com",
+          "published": "2026-12-27T22:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian Attacks Kill 12 In Ukraine As European Nations Report Drone Crashes And Incursions \u2013 710am KURV",
+          "url": "https://www.kurv.com/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/",
+          "source": "kurv.com",
+          "published": "2026-12-27T22:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+          "url": "https://www.mercurynews.com/2026/12/27/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/",
+          "source": "mercurynews.com",
+          "published": "2026-12-27T22:00:00+00:00"
+        },
         {
           "country": "Russia",
           "topic": "Conflict",
@@ -64,30 +112,6 @@
           "url": "https://www.ksby.com/world/europe/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
           "source": "ksby.com",
           "published": "2026-12-27T21:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "NATO 2026 and 2027: From proxy conflict to open war with Russia?",
-          "url": "http://www.batonrougepost.com/news/279528374/nato-2026-and-2027-from-proxy-conflict-to-open-war-with-russia",
-          "source": "batonrougepost.com",
-          "published": "2026-12-27T21:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Finland confirms downed object was Russian cruise missile",
-          "url": "https://timesofmalta.com/article/finland-confirms-downed-object-russian-cruise-missile.1139128",
-          "source": "timesofmalta.com",
-          "published": "2026-12-27T21:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
-          "url": "https://krdo.com/news/national-world/cnn-world/2026/12/27/ukraine-strikes-inside-russia-using-its-own-ballistic-missile-for-first-time-zelensky-says/",
-          "source": "krdo.com",
-          "published": "2026-12-27T21:30:00+00:00"
         },
         {
           "country": "Russia",
@@ -312,14 +336,6 @@
           "url": "https://www.aol.co.uk/articles/ukraine-warns-massive-russian-strikes-175256000.html",
           "source": "aol.co.uk",
           "published": "2026-12-27T18:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian Attacks Kill 12 in Ukraine as European Nations Report Drone Crashes and Incursions",
-          "url": "https://www.military.com/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
-          "source": "military.com",
-          "published": "2026-12-27T18:15:00+00:00"
         },
         {
           "country": "Russia",
@@ -892,7 +908,7 @@
       ]
     },
     "India": {
-      "updated": "2026-12-27T21:46:27.007816+00:00",
+      "updated": "2026-12-27T22:48:40.712119+00:00",
       "articles": [
         {
           "country": "India",
@@ -1385,15 +1401,39 @@
       ]
     },
     "China": {
-      "updated": "2026-12-27T21:46:27.007816+00:00",
+      "updated": "2026-12-27T22:48:40.712119+00:00",
       "articles": [
         {
           "country": "China",
           "topic": "Conflict",
+          "title": "White House warns chip export bill could trigger Chinese attack on Taiwan: Report",
+          "url": "https://article.wn.com/view/2026/12/27/White_House_warns_chip_export_bill_could_trigger_Chinese_att/",
+          "source": "wn.com",
+          "published": "2026-12-27T22:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "SecretAir Force study foundIran war exposed US military vulnerabilities against China: Report",
+          "url": "https://article.wn.com/view/2026/12/27/Secret_Air_Force_study_found_Iran_war_exposed_US_military_vu/",
+          "source": "wn.com",
+          "published": "2026-12-27T22:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
           "title": "Report: Secret study says Air Force wasn't ready for Iran war, risks China conflict",
-          "url": "https://fox56.com/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
-          "source": "fox56.com",
-          "published": "2026-12-27T21:45:00+00:00"
+          "url": "https://wgme.com/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
+          "source": "wgme.com",
+          "published": "2026-12-27T22:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "Trump still lobbying against bill restricting China chip exports, says Taiwan attack now 'inevitable': Report",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-still-lobbying-against-bill-restricting-china-chip-exports-says-taiwan-attack-now-inevitable-report-101798402930230.html",
+          "source": "hindustantimes.com",
+          "published": "2026-12-27T22:00:00+00:00"
         },
         {
           "country": "China",
@@ -1862,7 +1902,7 @@
       ]
     },
     "South Africa": {
-      "updated": "2026-12-27T21:46:27.007816+00:00",
+      "updated": "2026-12-27T22:48:40.712119+00:00",
       "articles": [
         {
           "country": "South Africa",
@@ -1923,7 +1963,7 @@
       ]
     },
     "Egypt": {
-      "updated": "2026-12-27T21:46:27.007816+00:00",
+      "updated": "2026-12-27T22:48:40.712119+00:00",
       "articles": [
         {
           "country": "Egypt",
@@ -1992,8 +2032,16 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-27T21:46:27.007816+00:00",
+      "updated": "2026-12-27T22:48:40.712119+00:00",
       "articles": [
+        {
+          "country": "Ethiopia",
+          "topic": "Conflict",
+          "title": "Sudan declares Ethiopia an 'aggressor state' over alleged cross-border attacks",
+          "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
+          "source": "euronews.com",
+          "published": "2026-12-27T22:15:00+00:00"
+        },
         {
           "country": "Ethiopia",
           "topic": "Political",
@@ -2125,7 +2173,7 @@
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-27T21:46:27.007816+00:00",
+      "updated": "2026-12-27T22:48:40.712119+00:00",
       "articles": [
         {
           "country": "Indonesia",
@@ -2254,28 +2302,52 @@
           "url": "https://cedarnews.net/newstasks/1348954/m2-7-earthquake-strikes-near-pelabuhanratu-indonesia-2/",
           "source": "cedarnews.net",
           "published": "2026-12-26T23:30:00+00:00"
-        },
-        {
-          "country": "Indonesia",
-          "topic": "Conflict",
-          "title": "M2.8 earthquake strikes near Pelabuhanratu, Indonesia",
-          "url": "https://cedarnews.net/newstasks/1348697/m2-8-earthquake-strikes-near-pelabuhanratu-indonesia-2/",
-          "source": "cedarnews.net",
-          "published": "2026-12-26T22:15:00+00:00"
-        },
-        {
-          "country": "Indonesia",
-          "topic": "Conflict",
-          "title": "M3.3 earthquake strikes near Pelabuhanratu, Indonesia",
-          "url": "https://cedarnews.net/newstasks/1348653/m3-3-earthquake-strikes-near-pelabuhanratu-indonesia-2/",
-          "source": "cedarnews.net",
-          "published": "2026-12-26T22:00:00+00:00"
         }
       ]
     },
     "Iran": {
-      "updated": "2026-12-27T21:46:27.007816+00:00",
+      "updated": "2026-12-27T22:48:40.712119+00:00",
       "articles": [
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran announces downing of US drone",
+          "url": "https://en.apa.az/asia/iran-announces-downing-of-us-drone-544776",
+          "source": "en.apa.az",
+          "published": "2026-12-27T22:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Drone attack in Iraqi Kurdistan raises fears of renewed Iranian aggression",
+          "url": "https://www.jpost.com:443/middle-east/article-919523",
+          "source": "jpost.com",
+          "published": "2026-12-27T22:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Stock market 2026: How A.I. and the Iran war shaped the economy.",
+          "url": "https://slate.com/podcasts/slate-money/2026/12/stock-market-2026-ai-iran-war-shaped-economy-oil-sam-ro",
+          "source": "slate.com",
+          "published": "2026-12-27T22:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Report: Secret study says Air Force wasn't ready for Iran war, risks China conflict",
+          "url": "https://wgme.com/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
+          "source": "wgme.com",
+          "published": "2026-12-27T22:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Explosive drone targets Iranian Kurdish opposition camp near Erbil",
+          "url": "https://middle-east-online.com/en/explosive-drone-targets-iranian-kurdish-opposition-camp-near-erbil",
+          "source": "middle-east-online.com",
+          "published": "2026-12-27T22:00:00+00:00"
+        },
         {
           "country": "Iran",
           "topic": "Conflict",
@@ -2290,14 +2362,6 @@
           "title": "Iran plans to more than double military spending, president says",
           "url": "https://www.clevelandjewishnews.com/jns/iran-plans-to-more-than-double-military-spending-president-says/article_8cacee65-5523-5191-ad13-7571eefd1a01.html",
           "source": "clevelandjewishnews.com",
-          "published": "2026-12-27T21:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Report: Secret study says Air Force wasn't ready for Iran war, risks China conflict",
-          "url": "https://fox56.com/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
-          "source": "fox56.com",
           "published": "2026-12-27T21:45:00+00:00"
         },
         {
@@ -2339,14 +2403,6 @@
           "url": "https://www.jpost.com/israel-news/defense-news/article-919517",
           "source": "jpost.com",
           "published": "2026-12-27T21:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Drone attack in Iraqi Kurdistan raises fears of renewed Iranian aggression",
-          "url": "https://www.jpost.com/middle-east/article-919523",
-          "source": "jpost.com",
-          "published": "2026-12-27T20:45:00+00:00"
         },
         {
           "country": "Iran",
@@ -2879,8 +2935,16 @@
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-27T21:46:27.007816+00:00",
+      "updated": "2026-12-27T22:48:40.712119+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Saudi Arabia Reports Houthi Attack on Jeddah Power Station",
+          "url": "https://english.globalarabnetwork.com/2026/12/27/saudi-arabia-reports-houthi-attack-on-jeddah-power-station/",
+          "source": "globalarabnetwork.com",
+          "published": "2026-12-27T22:15:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Conflict",
@@ -3220,7 +3284,7 @@
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-27T21:46:27.007816+00:00",
+      "updated": "2026-12-27T22:48:40.712119+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
@@ -3237,22 +3301,6 @@
           "url": "https://www.arabtimesonline.com/news/kuwait-qatar-uae-jordan-bahrain-turkey-and-pakistan-condemn-houthi-attack-on-saudi-arabia/",
           "source": "arabtimesonline.com",
           "published": "2026-12-27T05:45:00+00:00"
-        },
-        {
-          "country": "United Arab Emirates",
-          "topic": "Conflict",
-          "title": "UAE calls on government and private sectors to immediately report cyber attacks",
-          "url": "https://www.thenationalnews.com/news/uae/2026/12/26/uae-calls-on-government-and-private-sectors-to-immediately-report-cyber-attacks/",
-          "source": "thenationalnews.com",
-          "published": "2026-12-26T22:45:00+00:00"
-        },
-        {
-          "country": "United Arab Emirates",
-          "topic": "Conflict",
-          "title": "UAE condemns terrorist attack on military patrol in Chad",
-          "url": "http://www.nigeriasun.com/news/279526707/uae-condemns-terrorist-attack-on-military-patrol-in-chad",
-          "source": "nigeriasun.com",
-          "published": "2026-12-26T22:30:00+00:00"
         }
       ]
     }
