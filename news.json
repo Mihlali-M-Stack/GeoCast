@@ -2,7 +2,7 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-27T13:55:12.142393+00:00",
+      "updated": "2026-12-27T14:48:14.347669+00:00",
       "articles": [
         {
           "country": "Brazil",
@@ -35,42 +35,82 @@
           "url": "https://en.apa.az/america/brazils-lula-da-silva-declines-to-announce-full-composition-of-new-government-544709",
           "source": "en.apa.az",
           "published": "2026-12-27T03:30:00+00:00"
-        },
-        {
-          "country": "Brazil",
-          "topic": "Climate",
-          "title": "El Nino takes toll as drought dries up lakes across Brazil's Amazon",
-          "url": "https://article.wn.com/view/2026/12/26/El_Nino_takes_toll_as_drought_dries_up_lakes_across_Brazil_s/",
-          "source": "wn.com",
-          "published": "2026-12-26T14:30:00+00:00"
         }
       ]
     },
     "Russia": {
-      "updated": "2026-12-27T13:55:12.142393+00:00",
+      "updated": "2026-12-27T14:48:14.347669+00:00",
       "articles": [
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine War Latest Update: Russian Strikes Kill Civilians, Cut Power Across Ukraine",
+          "url": "https://www.kyivpost.com/post/94048",
+          "source": "kyivpost.com",
+          "published": "2026-12-27T14:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
+          "url": "https://www.wiltshiretimes.co.uk/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
+          "source": "wiltshiretimes.co.uk",
+          "published": "2026-12-27T14:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+          "url": "https://www.koco.com/article/russia-drone-crash-southeastern-poland/74797767",
+          "source": "koco.com",
+          "published": "2026-12-27T14:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Drone Explodes in Moldova after Three Breach Airspace during Russian Attack on Ukraine",
+          "url": "https://www.kyivpost.com/post/94059",
+          "source": "kyivpost.com",
+          "published": "2026-12-27T14:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Political",
+          "title": "President Donald Trump's son-in-law Jared Kushner proposes dividing spheres of influence between the U.S. and Russia during a meeting with Vladimir Putin, who enthusiastically responds, a report says: 'Yes! That's what we need'",
+          "url": "https://www.aol.com/articles/president-donald-trump-son-law-081800000.html",
+          "source": "aol.com",
+          "published": "2026-12-27T14:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine strikes a military factory in Russia with a new ballistic missile",
+          "url": "https://www.kosovarja-ks.com/en/2026/12/ukraine-strikes-military-factory-russia-ballistic-missile/",
+          "source": "kosovarja-ks.com",
+          "published": "2026-12-27T14:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Opinion: Why Putin's War Goes Beyond NATO: Ukraine's Independence and Russia's Imperial Ambitions Explained",
+          "url": "https://www.kyivpost.com/opinion/94054",
+          "source": "kyivpost.com",
+          "published": "2026-12-27T14:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Zelensky: Ukraine Uses 4 Homegrown Missile Types in First Strike on Russian Military Plant",
+          "url": "https://www.kyivpost.com/post/94061",
+          "source": "kyivpost.com",
+          "published": "2026-12-27T14:15:00+00:00"
+        },
         {
           "country": "Russia",
           "topic": "Conflict",
           "title": "Zelenskyy says 4 killed, 12 injured in Russian strikes on Ukraine",
           "url": "https://aa.com.tr/en/russia-ukraine-war/zelenskyy-says-4-killed-12-injured-in-russian-strikes-on-ukraine/4172378",
           "source": "aa.com.tr",
-          "published": "2026-12-27T14:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
-          "url": "https://www.wpbf.com/article/russia-drone-crash-southeastern-poland/74797767",
-          "source": "wpbf.com",
-          "published": "2026-12-27T14:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
-          "url": "https://www.burytimes.co.uk/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
-          "source": "burytimes.co.uk",
           "published": "2026-12-27T14:00:00+00:00"
         },
         {
@@ -364,7 +404,7 @@
       ]
     },
     "India": {
-      "updated": "2026-12-27T13:55:12.142393+00:00",
+      "updated": "2026-12-27T14:48:14.347669+00:00",
       "articles": [
         {
           "country": "India",
@@ -641,7 +681,7 @@
       ]
     },
     "China": {
-      "updated": "2026-12-27T13:55:12.142393+00:00",
+      "updated": "2026-12-27T14:48:14.347669+00:00",
       "articles": [
         {
           "country": "China",
@@ -950,7 +990,7 @@
       ]
     },
     "South Africa": {
-      "updated": "2026-12-27T13:55:12.142393+00:00",
+      "updated": "2026-12-27T14:48:14.347669+00:00",
       "articles": [
         {
           "country": "South Africa",
@@ -979,7 +1019,7 @@
       ]
     },
     "Egypt": {
-      "updated": "2026-12-27T13:55:12.142393+00:00",
+      "updated": "2026-12-27T14:48:14.347669+00:00",
       "articles": [
         {
           "country": "Egypt",
@@ -1008,7 +1048,7 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-27T13:55:12.142393+00:00",
+      "updated": "2026-12-27T14:48:14.347669+00:00",
       "articles": [
         {
           "country": "Ethiopia",
@@ -1097,51 +1137,11 @@
           "url": "https://www.prokerala.com/news/articles/a1853929.html",
           "source": "prokerala.com",
           "published": "2026-12-26T15:30:00+00:00"
-        },
-        {
-          "country": "Ethiopia",
-          "topic": "Conflict",
-          "title": "Sudan says attack launched from Ethiopia amounts to \"declaration of war\"",
-          "url": "https://sana.sy/en/international/2371728/",
-          "source": "sana.sy",
-          "published": "2026-12-26T14:45:00+00:00"
-        },
-        {
-          "country": "Ethiopia",
-          "topic": "Political",
-          "title": "Ethiopia Demands Sudan End Support for Anti-Government Armed Groups",
-          "url": "https://english.globalarabnetwork.com/2026/12/26/ethiopia-demands-sudan-end-support-for-anti-government-armed-groups/",
-          "source": "globalarabnetwork.com",
-          "published": "2026-12-26T14:45:00+00:00"
-        },
-        {
-          "country": "Ethiopia",
-          "topic": "Conflict",
-          "title": "Sudan accuses Ethiopia of supporting RSF after reported cross-border attack",
-          "url": "https://article.wn.com/view/2026/12/26/Sudan_accuses_Ethiopia_of_supporting_RSF_after_reported_cros/",
-          "source": "wn.com",
-          "published": "2026-12-26T14:30:00+00:00"
-        },
-        {
-          "country": "Ethiopia",
-          "topic": "Conflict",
-          "title": "Sudan calls alleged Ethiopian 'aggression' through RSF a 'declaration of war'",
-          "url": "https://article.wn.com/view/2026/12/26/Sudan_calls_alleged_Ethiopian_aggression_through_RSF_a_decla/",
-          "source": "wn.com",
-          "published": "2026-12-26T14:30:00+00:00"
-        },
-        {
-          "country": "Ethiopia",
-          "topic": "Conflict",
-          "title": "Arab News | Ethiopia rejects Sudan's accusations of supporting RSF attacks",
-          "url": "https://www.arabnews.com/middle-east/ethiopia-rejects-sudans-accusations-of-supporting-rsf-attacks-3017851",
-          "source": "arabnews.com",
-          "published": "2026-12-26T14:15:00+00:00"
         }
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-27T13:55:12.142393+00:00",
+      "updated": "2026-12-27T14:48:14.347669+00:00",
       "articles": [
         {
           "country": "Indonesia",
@@ -1294,36 +1294,44 @@
           "url": "http://www.thejakartapost.com/business/2026/12/26/indonesia-faces-risks-of-rising-food-prices-amid-looming-el-nio-threat",
           "source": "thejakartapost.com",
           "published": "2026-12-26T15:00:00+00:00"
-        },
-        {
-          "country": "Indonesia",
-          "topic": "Conflict",
-          "title": "M3.4 earthquake strikes near Yogyakarta, Indonesia",
-          "url": "https://cedarnews.net/newstasks/1346356/m3-4-earthquake-strikes-near-yogyakarta-indonesia/",
-          "source": "cedarnews.net",
-          "published": "2026-12-26T14:30:00+00:00"
-        },
-        {
-          "country": "Indonesia",
-          "topic": "Conflict",
-          "title": "M3.3 earthquake strikes near Ruteng, Indonesia",
-          "url": "https://cedarnews.net/newstasks/1346319/m3-3-earthquake-strikes-near-ruteng-indonesia-4/",
-          "source": "cedarnews.net",
-          "published": "2026-12-26T14:15:00+00:00"
-        },
-        {
-          "country": "Indonesia",
-          "topic": "Economic",
-          "title": "Indonesia Projected 12th Biggest Economy by 2041 | WELT 2027",
-          "url": "https://www.indonesia-investments.com/news/todays-headlines/indonesia-projected-to-be-the-world-s-12th-biggest-economy-by-2041/item10074",
-          "source": "indonesia-investments.com",
-          "published": "2026-12-26T14:00:00+00:00"
         }
       ]
     },
     "Iran": {
-      "updated": "2026-12-27T13:55:12.142393+00:00",
+      "updated": "2026-12-27T14:48:14.347669+00:00",
       "articles": [
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+          "url": "http://www.iranherald.com/news/279519587/trump-says-he-and-israel-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran",
+          "source": "iranherald.com",
+          "published": "2026-12-27T14:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran's president says arrangements made for round-the-clock missile, drone production",
+          "url": "http://www.iranherald.com/news/279527734/iran-president-says-arrangements-made-for-round-the-clock-missile-drone-production",
+          "source": "iranherald.com",
+          "published": "2026-12-27T14:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Defiant Iran plans record military spending in 2027",
+          "url": "https://www.timeslive.co.za/news/world/2026-12-27-defiant-iran-plans-record-military-spending-in-2027/",
+          "source": "timeslive.co.za",
+          "published": "2026-12-27T14:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran boosts military spending as war squeezes finances",
+          "url": "https://www.singletonargus.com.au/story/9414327/iran-boosts-military-spending-as-war-squeezes-finances/",
+          "source": "singletonargus.com.au",
+          "published": "2026-12-27T14:15:00+00:00"
+        },
         {
           "country": "Iran",
           "topic": "Conflict",
@@ -1331,14 +1339,6 @@
           "url": "https://www.israelnationalnews.com/flashes/701637",
           "source": "israelnationalnews.com",
           "published": "2026-12-27T14:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran boosts military spending as war squeezes finances",
-          "url": "https://www.examiner.com.au/story/9414327/iran-boosts-military-spending-as-war-squeezes-finances/",
-          "source": "examiner.com.au",
-          "published": "2026-12-27T13:45:00+00:00"
         },
         {
           "country": "Iran",
@@ -1607,7 +1607,7 @@
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-27T13:55:12.142393+00:00",
+      "updated": "2026-12-27T14:48:14.347669+00:00",
       "articles": [
         {
           "country": "Saudi Arabia",
@@ -1820,7 +1820,7 @@
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-27T13:55:12.142393+00:00",
+      "updated": "2026-12-27T14:48:14.347669+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
