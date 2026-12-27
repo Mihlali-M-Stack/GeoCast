@@ -18,11 +18,11 @@ COUNTRIES = ["Brazil", "Russia", "India", "China", "South Africa", "Egypt",
 # A trailing * matches any ending (sanction* matches sanctions).
 TOPICS = {
     "Sanctions": ["sanction*", "embargo*", "blacklist*"],
-    "Conflict": ["war", "attack*", "strike*", "military", "troops", "clash*", "missile*"],
+    "Conflict": ["violence", "shooting*", "unrest", "insurgen*", "drone*", "war", "attack*", "strike*", "military", "troops", "clash*", "missile*"],
     "Cyber": ["cyber*", "hack*", "phishing", "ransomware", "data breach*"],
     "Climate": ["drought*", "flood*", "climate", "cyclone*", "heatwave*", "wildfire*"],
-    "Economic": ["economy", "inflation", "tariff*", "trade", "central bank", "gdp", "currency", "debt"],
-    "Political": ["election*", "protest*", "parliament", "president", "coalition*", "government", "minister*"],
+    "Economic": ["load shedding", "loadshedding", "rand", "unemployment", "budget", "investment*", "export*", "oil price*", "interest rate*", "economy", "inflation", "tariff*", "trade", "central bank", "gdp", "currency", "debt"],
+    "Political": ["cabinet", "corruption", "court", "policy", "diplomat*", "summit", "election*", "protest*", "parliament", "president", "coalition*", "government", "minister*"],
 }
 
 
