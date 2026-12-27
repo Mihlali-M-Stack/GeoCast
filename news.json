@@ -2,7 +2,7 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-27T18:56:51.692121+00:00",
+      "updated": "2026-12-27T19:48:36.438520+00:00",
       "articles": [
         {
           "country": "Brazil",
@@ -39,15 +39,135 @@
       ]
     },
     "Russia": {
-      "updated": "2026-12-27T18:56:51.692121+00:00",
+      "updated": "2026-12-27T19:48:36.438520+00:00",
       "articles": [
         {
           "country": "Russia",
           "topic": "Conflict",
+          "title": "Russian attacks kill 12 in Ukraine as drone crashes, incursions reported in neighbouring countries",
+          "url": "https://www.cinaradio.com/2026/12/27/russian-attacks-kill-12-in-ukraine-as-drone-crashes-incursions-reported-in-neighbouring-countries/",
+          "source": "cinaradio.com",
+          "published": "2026-12-27T19:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia-Ukraine war: 154 clashes reported as strikes target key infrastructure",
+          "url": "https://sana.sy/en/international/2371983/",
+          "source": "sana.sy",
+          "published": "2026-12-27T19:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian attacks kill 10 in Ukraine as European countries report drone crashes",
+          "url": "https://www.irishtimes.com/world/europe/2026/12/27/russian-attacks-kill-10-in-ukraine-as-european-countries-report-drone-crashes/",
+          "source": "irishtimes.com",
+          "published": "2026-12-27T19:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "DEADLY DAY: Russian Attacks Kill At Least 10 Across Ukraine As Drones Cross Into Poland And Moldova",
+          "url": "https://www.theyeshivaworld.com/news/israel-news/2641895/deadly-day-russian-attacks-kill-at-least-10-across-ukraine-as-drones-cross-into-poland-and-moldova.html",
+          "source": "theyeshivaworld.com",
+          "published": "2026-12-27T19:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
+          "url": "https://www.news8000.com/news/national-world/ukraine-strikes-inside-russia-using-its-own-ballistic-missile-for-first-time-zelensky-says/article_c32d1c86-a5de-57bc-a280-cd6ec9bb11ca.html",
+          "source": "news8000.com",
+          "published": "2026-12-27T19:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
           "title": "Kyiv hit by Russian missiles as ceasefire ends",
-          "url": "http://www.pakistantelegraph.com/news/279526571/kyiv-hit-by-russian-missiles-as-ceasefire-ends",
-          "source": "pakistantelegraph.com",
-          "published": "2026-12-27T18:15:00+00:00"
+          "url": "http://www.coloradostar.com/news/279526571/kyiv-hit-by-russian-missiles-as-ceasefire-ends",
+          "source": "coloradostar.com",
+          "published": "2026-12-27T19:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Zelensky Criticizes Kyiv's Transportation Crisis Response Amid Russian Attacks",
+          "url": "https://www.kyivpost.com/post/94067",
+          "source": "kyivpost.com",
+          "published": "2026-12-27T19:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine says Russian factory hit with domestic ballistic missile",
+          "url": "https://www.channelnewsasia.com/world/ukraine-hit-russian-factoryy-ballistic-missile-6738451",
+          "source": "channelnewsasia.com",
+          "published": "2026-12-27T19:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine claims Russia 'significantly' intensified military activities against Europe in 2026",
+          "url": "https://aa.com.tr/en/eurasia/ukraine-claims-russia-significantly-intensified-military-activities-against-europe-in-2026/4172615",
+          "source": "aa.com.tr",
+          "published": "2026-12-27T19:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine strikes Russia with domestic ballistic missiles",
+          "url": "https://www.dw.com/en/ukraine-domestic-ballistic-missile-strike-russia/a-80301714",
+          "source": "dw.com",
+          "published": "2026-12-27T19:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian attacks in Ukraine kill 10",
+          "url": "https://www.wsbradio.com/news/world/drone-that-crashed/LMSY5D33CM72HPAL7X26GFLKVQ/",
+          "source": "wsbradio.com",
+          "published": "2026-12-27T18:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties",
+          "url": "https://www.aol.com/articles/russian-soldier-defected-ukraine-reveals-130025000.html",
+          "source": "aol.com",
+          "published": "2026-12-27T18:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+          "url": "https://www.nbcnews.com/world/ukraine/russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes-rcna616582",
+          "source": "nbcnews.com",
+          "published": "2026-12-27T18:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia and Ukraine exchange strikes as ceasefire ends",
+          "url": "https://www.bendigoadvertiser.com.au/story/9414336/russia-and-ukraine-exchange-strikes-as-ceasefire-ends/",
+          "source": "bendigoadvertiser.com.au",
+          "published": "2026-12-27T18:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "12 killed in Russian attacks on Ukraine, drone crashes reported",
+          "url": "https://www.siasat.com/12-killed-in-russian-attacks-on-ukraine-drone-crashes-reported-3609284/",
+          "source": "siasat.com",
+          "published": "2026-12-27T18:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine warns of 'massive' Russian strikes ahead of New Year truce",
+          "url": "https://www.aol.co.uk/articles/ukraine-warns-massive-russian-strikes-175256000.html",
+          "source": "aol.co.uk",
+          "published": "2026-12-27T18:30:00+00:00"
         },
         {
           "country": "Russia",
@@ -68,34 +188,10 @@
         {
           "country": "Russia",
           "topic": "Conflict",
-          "title": "Russia and Ukraine exchange strikes as ceasefire ends",
-          "url": "https://www.newcastleherald.com.au/story/9414336/russia-and-ukraine-exchange-strikes-as-ceasefire-ends/",
-          "source": "newcastleherald.com.au",
-          "published": "2026-12-27T18:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
           "title": "Russian strikes in Ukraine kill 12 as drone crashes in Moldova - Jowhar News Leader",
           "url": "https://jowhar.com/russian-strikes-in-ukraine-kill-12-as-drone-crashes-in-moldova-2/",
           "source": "jowhar.com",
           "published": "2026-12-27T18:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
-          "url": "https://www.pilotonline.com/2026/12/27/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/",
-          "source": "pilotonline.com",
-          "published": "2026-12-27T18:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian attacks in Ukraine kill 10",
-          "url": "https://www.wgauradio.com/news/world/drone-that-crashed/LMSY5D33CM72HPAL7X26GFLKVQ/",
-          "source": "wgauradio.com",
-          "published": "2026-12-27T18:00:00+00:00"
         },
         {
           "country": "Russia",
@@ -151,14 +247,6 @@
           "title": "Ukraine launches missile strike on plant producing Iskander and Kinzhal missile components in Russia",
           "url": "https://en.apa.az/cis-countries/ukraine-launches-missile-strike-on-plant-producing-iskander-and-kinzhal-missile-components-in-russia-544751",
           "source": "en.apa.az",
-          "published": "2026-12-27T17:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
-          "url": "https://cyprusnews.eu/cnn-kosmos/ukraine-strikes-inside-russia-using-its-own-ballistic-missile-for-first-time-zelensky-says/",
-          "source": "cyprusnews.eu",
           "published": "2026-12-27T17:45:00+00:00"
         },
         {
@@ -256,14 +344,6 @@
           "url": "https://www.moneycontrol.com/world/russian-strikes-kill-10-across-ukraine-as-moldova-poland-report-drone-incursions-article-14112003.html",
           "source": "moneycontrol.com",
           "published": "2026-12-27T16:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian attacks kill 10 in Ukraine as European countries report drone crashes",
-          "url": "https://www.breakingnews.ie/world/russian-attacks-kill-10-in-ukraine-as-european-countries-report-drone-crashes-1580530404.html",
-          "source": "breakingnews.ie",
-          "published": "2026-12-27T16:15:00+00:00"
         },
         {
           "country": "Russia",
@@ -684,15 +764,63 @@
       ]
     },
     "India": {
-      "updated": "2026-12-27T18:56:51.692121+00:00",
+      "updated": "2026-12-27T19:48:36.438520+00:00",
       "articles": [
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Anti-Trump Activist Who Ran for US President Claims He Was 'Kidnapped' and Tortured in India After Recapture",
+          "url": "https://www.ibtimes.co.uk/american-activist-alleges-torture-after-recapture-india-1841143",
+          "source": "ibtimes.co.uk",
+          "published": "2026-12-27T19:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Hasina, other convicts in India must return to Bangladesh through extradition treaty: Minister",
+          "url": "https://neindia.com/hasina-other-convicts-in-india-must-return-to-bangladesh-through-extradition-treaty-minister/",
+          "source": "neindia.com",
+          "published": "2026-12-27T19:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Excessive hero worship in India needs to be addressed: K'taka minister Priyank Kharge on Virat Kohli's Kabini visit",
+          "url": "https://www.prokerala.com/news/articles/a1854271.html",
+          "source": "prokerala.com",
+          "published": "2026-12-27T19:00:00+00:00"
+        },
         {
           "country": "India",
           "topic": "Economic",
           "title": "FTA deals: India's big opportunity to turn trade networks into diversified manufacturing and investment platform",
-          "url": "https://ianslive.in/indias-fta-deals-indias-big-opportunity-to-turn-trade-networks-into-diversified-manufacturing-and-investment-platform--20261227182102",
-          "source": "ianslive.in",
-          "published": "2026-12-27T18:15:00+00:00"
+          "url": "https://www.prokerala.com/news/articles/a1854266.html",
+          "source": "prokerala.com",
+          "published": "2026-12-27T19:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "M3.5 earthquake strikes near Williamnagar, India",
+          "url": "https://cedarnews.net/newstasks/1353616/m3-5-earthquake-strikes-near-williamnagar-india/",
+          "source": "cedarnews.net",
+          "published": "2026-12-27T18:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Axis Bank reports cyber incident amid spate of attacks on Indian lenders",
+          "url": "https://www.business-standard.com/companies/news/axis-bank-reports-cyber-incident-amid-spate-of-attacks-on-indian-lenders-126122700798_1.html",
+          "source": "business-standard.com",
+          "published": "2026-12-27T18:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Bangladesh's chief prosecutor Aminul Islam (C) arrives to inspect security arrangements ahead of ousted prime minister Sheikh Hasina's avowed return, at the Benapole-Petrapole border crossing between Bangladesh and India",
+          "url": "https://www.wfmz.com/partners/afp/bangladeshs-chief-prosecutor-aminul-islam-c-arrives-to-inspect-security-arrangements-ahead-of-ousted-prime/image_78bedcc6-e99a-51bb-aec7-21cc1427d984.html",
+          "source": "wfmz.com",
+          "published": "2026-12-27T18:30:00+00:00"
         },
         {
           "country": "India",
@@ -1073,23 +1201,31 @@
       ]
     },
     "China": {
-      "updated": "2026-12-27T18:56:51.692121+00:00",
+      "updated": "2026-12-27T19:48:36.438520+00:00",
       "articles": [
-        {
-          "country": "China",
-          "topic": "Economic",
-          "title": "US markets rise on hopes of Santa Claus rally, optimism over US-China trade truce extension",
-          "url": "http://www.oklahomastar.com/news/279523470/us-markets-rise-on-hopes-of-santa-claus-rally-optimism-over-us-china-trade-truce-extension",
-          "source": "oklahomastar.com",
-          "published": "2026-12-27T18:15:00+00:00"
-        },
         {
           "country": "China",
           "topic": "Conflict",
           "title": "Report: Secret study says Air Force wasn't ready for Iran war, risks China conflict",
-          "url": "https://bakersfieldnow.com/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
-          "source": "bakersfieldnow.com",
-          "published": "2026-12-27T18:15:00+00:00"
+          "url": "https://fox11online.com/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
+          "source": "fox11online.com",
+          "published": "2026-12-27T19:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China completes US trade barrier probes, holds back findings",
+          "url": "https://nypost.com/2026/12/27/business/china-completes-us-trade-barrier-probes-holds-back-findings/",
+          "source": "nypost.com",
+          "published": "2026-12-27T18:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "US markets rise on hopes of Santa Claus rally, optimism over US-China trade truce extension",
+          "url": "http://www.europesun.com/news/279523470/us-markets-rise-on-hopes-of-santa-claus-rally-optimism-over-us-china-trade-truce-extension",
+          "source": "europesun.com",
+          "published": "2026-12-27T18:45:00+00:00"
         },
         {
           "country": "China",
@@ -1106,14 +1242,6 @@
           "url": "https://www.thehindu.com/news/international/china-completes-us-trade-barrier-probes-holds-back-findings/article71862736.ece",
           "source": "thehindu.com",
           "published": "2026-12-27T17:30:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Economic",
-          "title": "China completes US trade barrier probes, holds back findings",
-          "url": "https://www.mvariety.com/business/business_news/china-completes-us-trade-barrier-probes-holds-back-findings/article_87f50bac-772b-4178-bbe4-12760180ec89.html",
-          "source": "mvariety.com",
-          "published": "2026-12-27T17:15:00+00:00"
         },
         {
           "country": "China",
@@ -1478,7 +1606,7 @@
       ]
     },
     "South Africa": {
-      "updated": "2026-12-27T18:56:51.692121+00:00",
+      "updated": "2026-12-27T19:48:36.438520+00:00",
       "articles": [
         {
           "country": "South Africa",
@@ -1515,7 +1643,7 @@
       ]
     },
     "Egypt": {
-      "updated": "2026-12-27T18:56:51.692121+00:00",
+      "updated": "2026-12-27T19:48:36.438520+00:00",
       "articles": [
         {
           "country": "Egypt",
@@ -1544,7 +1672,7 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-27T18:56:51.692121+00:00",
+      "updated": "2026-12-27T19:48:36.438520+00:00",
       "articles": [
         {
           "country": "Ethiopia",
@@ -1601,20 +1729,20 @@
           "url": "https://capitalethiopia.com/2026/12/27/the-trouble-with-ethiopias-urgent-quest-for-elevated-tax-gdp-ratio/",
           "source": "capitalethiopia.com",
           "published": "2026-12-27T03:30:00+00:00"
-        },
-        {
-          "country": "Ethiopia",
-          "topic": "Conflict",
-          "title": "Ethiopia rejects allegations of involvement in attacks by Sudan's RSF",
-          "url": "https://aa.com.tr/en/africa/ethiopia-rejects-allegations-of-involvement-in-attacks-by-sudans-rsf/4171899",
-          "source": "aa.com.tr",
-          "published": "2026-12-26T19:00:00+00:00"
         }
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-27T18:56:51.692121+00:00",
+      "updated": "2026-12-27T19:48:36.438520+00:00",
       "articles": [
+        {
+          "country": "Indonesia",
+          "topic": "Conflict",
+          "title": "M4.1 earthquake strikes near KEPULAUAN BABAR, Indonesia",
+          "url": "https://cedarnews.net/newstasks/1353675/m4-1-earthquake-strikes-near-kepulauan-babar-indonesia-2/",
+          "source": "cedarnews.net",
+          "published": "2026-12-27T18:45:00+00:00"
+        },
         {
           "country": "Indonesia",
           "topic": "Conflict",
@@ -1766,27 +1894,123 @@
           "url": "https://cedarnews.net/newstasks/1348153/m3-3-earthquake-strikes-near-ternate-indonesia/",
           "source": "cedarnews.net",
           "published": "2026-12-26T20:15:00+00:00"
-        },
-        {
-          "country": "Indonesia",
-          "topic": "Conflict",
-          "title": "M4.0 earthquake strikes near Bima, Indonesia",
-          "url": "https://cedarnews.net/newstasks/1347816/m4-0-earthquake-strikes-near-bima-indonesia/",
-          "source": "cedarnews.net",
-          "published": "2026-12-26T19:00:00+00:00"
         }
       ]
     },
     "Iran": {
-      "updated": "2026-12-27T18:56:51.692121+00:00",
+      "updated": "2026-12-27T19:48:36.438520+00:00",
       "articles": [
         {
           "country": "Iran",
           "topic": "Conflict",
           "title": "Report: Secret study says Air Force wasn't ready for Iran war, risks China conflict",
-          "url": "https://bakersfieldnow.com/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
-          "source": "bakersfieldnow.com",
-          "published": "2026-12-27T18:15:00+00:00"
+          "url": "https://fox11online.com/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
+          "source": "fox11online.com",
+          "published": "2026-12-27T19:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "LAST-DITCH EFFORT: Trump Administration Urged Iran To Enter Direct Talks To Avoid Renewed War",
+          "url": "https://www.theyeshivaworld.com/news/israel-news/2642034/last-ditch-effort-trump-administration-urged-iran-to-enter-direct-talks-to-avoid-renewed-war.html",
+          "source": "theyeshivaworld.com",
+          "published": "2026-12-27T19:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Political",
+          "title": "TOP TARGET: Netanyahu Says Iranian Assassination Threats Are Keeping Him Away From Protests",
+          "url": "https://www.theyeshivaworld.com/news/israel-news/2641899/top-target-netanyahu-says-iranian-assassination-threats-are-keeping-him-away-from-protests.html",
+          "source": "theyeshivaworld.com",
+          "published": "2026-12-27T19:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Report: US sent Iran a letter urging direct talks 'within days' to avert war",
+          "url": "https://www.israelnationalnews.com/news/439706",
+          "source": "israelnationalnews.com",
+          "published": "2026-12-27T19:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Secret report found Air Force was unprepared for Iran war",
+          "url": "https://www.inquirer.com/news/nation-world/iran-war-air-force-secret-report-unprepared-response-munitions-us-israel-trump-netanyahu-china-20261227.html",
+          "source": "inquirer.com",
+          "published": "2026-12-27T19:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Secret report finds flaws in US war planning for Iran",
+          "url": "https://www.israelnationalnews.com/news/439705",
+          "source": "israelnationalnews.com",
+          "published": "2026-12-27T19:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Economic",
+          "title": "\"US Debt Secretary\": Iran's Abbas Pazouki mocks Bessent over oil reserves, questions American \"superpower\" status",
+          "url": "http://www.haitisun.com/news/279524327/us-debt-secretary-iran-abbas-pazouki-mocks-bessent-over-oil-reserves-questions-american-superpower-status",
+          "source": "haitisun.com",
+          "published": "2026-12-27T19:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Secret report on war with Iran: US could need up to 10 years to replenish weapons stockpiles",
+          "url": "https://albeu.com/english/secret-report-on-war-with-iran-us-could-need-up-to-10-years-to-replenish-weapons-stockpiles/1156730/",
+          "source": "albeu.com",
+          "published": "2026-12-27T19:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Political",
+          "title": "Shin Bet fears Iran involvement, Jewish terror at right wing anti-gov't protests",
+          "url": "https://www.jpost.com:443/israel-news/defense-news/article-919517",
+          "source": "jpost.com",
+          "published": "2026-12-27T19:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US commanders kept in dark ahead of Donald Trump, Netanyahu's Iran war",
+          "url": "https://www.jpost.com:443/middle-east/iran-news/article-919510",
+          "source": "jpost.com",
+          "published": "2026-12-27T19:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran War Day 303: IDF Kills Top Hezbollah Commander",
+          "url": "https://www.theamericanconservative.com/iran-war-day-303-idf-kills-top-hezbollah-commander/",
+          "source": "theamericanconservative.com",
+          "published": "2026-12-27T18:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Israeli Air Force Major Charged With Using Classified Intel to Cash in on Iran Strikes in Polymarket Bets",
+          "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-27/ty-article/.premium/israeli-air-force-officer-acused-of-using-classified-intel-to-bet-on-polymarket/000001a2-b801-de81-a5e2-b90940c70000",
+          "source": "haaretz.com",
+          "published": "2026-12-27T18:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran Claims 4 Oil Tankers Exploded After Hitting Naval Mines In Strait Of Hormuz; Vows Round-The-Clock Missile, Drone Production",
+          "url": "https://www.freepressjournal.in/world/iran-claims-4-oil-tankers-exploded-after-hitting-naval-mines-in-strait-of-hormuz-vows-round-the-clock-missile-drone-production",
+          "source": "freepressjournal.in",
+          "published": "2026-12-27T18:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US popularity among Japanese falls to record low amid Iran war",
+          "url": "https://asia.nikkei.com/politics/international-relations/us-popularity-among-japanese-falls-to-record-low-amid-iran-war",
+          "source": "nikkei.com",
+          "published": "2026-12-27T18:30:00+00:00"
         },
         {
           "country": "Iran",
@@ -1810,14 +2034,6 @@
           "title": "Iran to spend nearly 13% of public budget on defence amid war with US",
           "url": "https://www.moneycontrol.com/world/iran-to-spend-nearly-13-of-public-budget-on-defence-amid-war-with-us-article-14112022.html",
           "source": "moneycontrol.com",
-          "published": "2026-12-27T18:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US commanders kept in dark ahead of Donald Trump, Netanyahu's Iran war",
-          "url": "https://www.jpost.com/middle-east/iran-news/article-919510",
-          "source": "jpost.com",
           "published": "2026-12-27T18:00:00+00:00"
         },
         {
@@ -2215,8 +2431,48 @@
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-27T18:56:51.692121+00:00",
+      "updated": "2026-12-27T19:48:36.438520+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Saudi-led coalition says it destroyed 'vital resources' supporting Houthi military operations",
+          "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-vital-resources-supporting-houthi-military-operations/4172653",
+          "source": "aa.com.tr",
+          "published": "2026-12-27T19:00:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
+          "url": "https://www.jpost.com:443/middle-east/article-919508",
+          "source": "jpost.com",
+          "published": "2026-12-27T19:00:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Political",
+          "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
+          "url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/",
+          "source": "gcaptain.com",
+          "published": "2026-12-27T19:00:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Saudi coalition says Houthis attacked power station in Jeddah",
+          "url": "https://www.siasat.com/saudi-coalition-says-houthis-attacked-power-station-in-jeddah-3609248/",
+          "source": "siasat.com",
+          "published": "2026-12-27T18:45:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Saudi Arabia Pledges Strong Action After Houthi Attack on Jeddah Power Station",
+          "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-vows-firm-response-after-houthi-attack-on-jeddah-power-station-1.500797487",
+          "source": "gulfnews.com",
+          "published": "2026-12-27T18:30:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Conflict",
@@ -2492,7 +2748,7 @@
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-27T18:56:51.692121+00:00",
+      "updated": "2026-12-27T19:48:36.438520+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
