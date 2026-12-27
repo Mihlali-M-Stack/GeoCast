@@ -2,15 +2,23 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-27T02:59:45.726862+00:00",
+      "updated": "2026-12-27T04:02:03.352405+00:00",
       "articles": [
         {
           "country": "Brazil",
           "topic": "Political",
           "title": "Brazilian President Lula aspires to outsize India, China in",
-          "url": "http://www.chinanationalnews.com/news/279527129/brazilian-president-lula-aspires-to-outsize-india-china-in-army-support-frames-it-as-democratic-force",
-          "source": "chinanationalnews.com",
-          "published": "2026-12-27T02:30:00+00:00"
+          "url": "http://www.nepalnational.com/news/279527129/brazilian-president-lula-aspires-to-outsize-india-china-in-army-support-frames-it-as-democratic-force",
+          "source": "nepalnational.com",
+          "published": "2026-12-27T03:45:00+00:00"
+        },
+        {
+          "country": "Brazil",
+          "topic": "Political",
+          "title": "Brazil's Lula da Silva declines to announce full composition of new government",
+          "url": "https://en.apa.az/america/brazils-lula-da-silva-declines-to-announce-full-composition-of-new-government-544709",
+          "source": "en.apa.az",
+          "published": "2026-12-27T03:30:00+00:00"
         },
         {
           "country": "Brazil",
@@ -31,15 +39,103 @@
       ]
     },
     "Russia": {
-      "updated": "2026-12-27T02:59:45.726862+00:00",
+      "updated": "2026-12-27T04:02:03.352405+00:00",
       "articles": [
+        {
+          "country": "Russia",
+          "topic": "Political",
+          "title": "Russian FSB Seizes Bibles From Murmansk Protestant Churches Over \"Undesirable\" Publisher - OpEd",
+          "url": "https://www.eurasiareview.com/27122026-russian-fsb-seizes-bibles-from-murmansk-protestant-churches-over-undesirable-publisher-oped/",
+          "source": "eurasiareview.com",
+          "published": "2026-12-27T04:00:00+00:00"
+        },
         {
           "country": "Russia",
           "topic": "Conflict",
           "title": "Zelenskyy accuses Russia of using ceasefire to inflict pain, warns of possible massive strikes ahead of new year",
-          "url": "http://www.batonrougepost.com/news/279527120/zelenskyy-accuses-russia-of-using-ceasefire-to-inflict-pain-warns-of-possible-massive-strikes-ahead-of-new-year",
-          "source": "batonrougepost.com",
-          "published": "2026-12-27T02:30:00+00:00"
+          "url": "http://www.northkoreatimes.com/news/279527120/zelenskyy-accuses-russia-of-using-ceasefire-to-inflict-pain-warns-of-possible-massive-strikes-ahead-of-new-year",
+          "source": "northkoreatimes.com",
+          "published": "2026-12-27T04:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian drone crashes in Poland, raising fears of Ukraine war spilling into Nato",
+          "url": "https://article.wn.com/view/2026/12/27/Russian_drone_crashes_in_Poland_raising_fears_of_Ukraine_war/",
+          "source": "wn.com",
+          "published": "2026-12-27T03:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia resumes attacks on Ukraine as Christmas truce expires",
+          "url": "https://www.thenews.com.pk/latest/1429253-russia-resumes-attacks-on-ukraine-as-christmas-truce-expires",
+          "source": "thenews.com.pk",
+          "published": "2026-12-27T03:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends \u2013 Ghanamma.com",
+          "url": "https://www.ghanamma.com/2026/12/27/russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends-5/",
+          "source": "ghanamma.com",
+          "published": "2026-12-27T03:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Kaliningrad: Russia's plan for military buildup needs to be taken with a pinch of salt",
+          "url": "https://cyprus-mail.com/2026/12/27/kaliningrad-russias-plan-for-military-buildup-needs-to-be-taken-with-a-pinch-of-salt",
+          "source": "cyprus-mail.com",
+          "published": "2026-12-27T03:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Finland says it shot down a Russian cruise missile that violated its airspace",
+          "url": "https://www.kake.com/news/national/finland-says-it-shot-down-a-russian-cruise-missile-that-violated-its-airspace/article_e45e0f57-cffd-5bd2-93f0-d4912da89b0d.html",
+          "source": "kake.com",
+          "published": "2026-12-27T03:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Political",
+          "title": "1st LD Writethru: Suspected Russian drone crashes in Poland: defense minister",
+          "url": "http://www.russiaherald.com/news/279526870/1st-ld-writethru-suspected-russian-drone-crashes-in-poland-defense-minister",
+          "source": "russiaherald.com",
+          "published": "2026-12-27T02:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Unmanned object shot down over Finland likely a Russian cruise missile: Finiland President Stubb",
+          "url": "https://www.newdelhitimes.com/unmanned-object-shot-down-over-finland-likely-a-russian-cruise-missile-finiland-president-stubb/",
+          "source": "newdelhitimes.com",
+          "published": "2026-12-27T02:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "NATO 'running' toward war with Russia - retired US Army officer",
+          "url": "http://www.russiaherald.com/news/279527101/nato-running-toward-war-with-russia-retired-us-army-officer",
+          "source": "russiaherald.com",
+          "published": "2026-12-27T02:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine\u2026Russia War\u2026 Morning\u2026Day Number 1,768\u2026Merry Christmas?\u2026Let the Civilian Bombing Resume\u2026",
+          "url": "https://politicaldog101.com/2026/12/ukrainerussia-war-morning-day-number-1768-merry-christmas-let-the-civilian-bombing-resume/comment-page-1/",
+          "source": "politicaldog101.com",
+          "published": "2026-12-27T02:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian drone enters Polish airspace: military",
+          "url": "http://www.russiaherald.com/news/279526824/russian-drone-enters-polish-airspace-military",
+          "source": "russiaherald.com",
+          "published": "2026-12-27T02:45:00+00:00"
         },
         {
           "country": "Russia",
@@ -62,14 +158,6 @@
           "topic": "Conflict",
           "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends \u2013 Ghanamma.com",
           "url": "https://www.ghanamma.com/2026/12/27/russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends-2/",
-          "source": "ghanamma.com",
-          "published": "2026-12-27T02:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends \u2013 Ghanamma.com",
-          "url": "https://www.ghanamma.com/2026/12/27/russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends/",
           "source": "ghanamma.com",
           "published": "2026-12-27T02:15:00+00:00"
         },
@@ -112,107 +200,67 @@
           "url": "http://www.russiaherald.com/news/279526841/legendary-russian-military-commander-canonized",
           "source": "russiaherald.com",
           "published": "2026-12-27T01:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Cyber",
-          "title": "'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights' \u2014 Newspaper headlines",
-          "url": "https://cedarnews.net/newstasks/1349196/pope-leo-plans-historic-visit-russia-hacks/",
-          "source": "cedarnews.net",
-          "published": "2026-12-27T01:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Aftermath of Russian attack on Ukraine after Christmas truce ends",
-          "url": "https://www.theage.com.au/world/aftermath-of-russian-attack-on-ukraine-after-christmas-truce-ends-20261227-p61ovx.html",
-          "source": "theage.com.au",
-          "published": "2026-12-27T01:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Fresh Attacks Reported As Ukraine-Russia Christmas Ceasefire Expires",
-          "url": "https://ksevradio.com/fresh-attacks-reported-as-ukraine-russia-christmas-ceasefire-expires/",
-          "source": "ksevradio.com",
-          "published": "2026-12-27T01:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Zelensky condemns those 'standing on sidelines' during Russian strikes",
-          "url": "https://www.watoday.com.au/world/europe/zelensky-condemns-those-standing-on-sidelines-during-russian-strikes-20261227-p61ovs.html",
-          "source": "watoday.com.au",
-          "published": "2026-12-27T01:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Ukraine, Zelensky: \"Russia is preparing a massive attack.\" Suspicious drone in Polish airspace \u2022 Vivere San Benedetto",
-          "url": "https://www.viveresanbenedetto.it/altrigiornali/7/239281-2026",
-          "source": "viveresanbenedetto.it",
-          "published": "2026-12-27T01:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Zelensky warns of more Russian attacks after strikes on Kyiv leave large swathes without water, power",
-          "url": "https://www.rnz.co.nz/news/world/3371054/zelensky-warns-of-more-russian-attacks-after-strikes-on-kyiv-leave-large-swathes-without-water-power",
-          "source": "rnz.co.nz",
-          "published": "2026-12-27T01:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian strikes knock out heat, water, and power in Kyiv as Christmas truce ends",
-          "url": "http://www.jpost.com/international/internationalrussia-ukraine-war/article-919423",
-          "source": "jpost.com",
-          "published": "2026-12-27T00:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
-          "url": "https://article.wn.com/view/2026/12/26/EU_NATO_leaders_stand_behind_Finland_after_shooting_down_Rus/",
-          "source": "wn.com",
-          "published": "2026-12-27T00:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "UK PM wants to release frozen Russian assets to fund Ukraine war effort",
-          "url": "https://www.nzherald.co.nz/world/uk-pm-wants-to-release-frozen-russian-assets-to-fund-ukraine-war-effort/UEJ6IUTPJNCHFOWSGXEVXMLKSM/",
-          "source": "nzherald.co.nz",
-          "published": "2026-12-27T00:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia strikes Ukraine as ceasefire ends | ABC News Top Stories",
-          "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/latest-news-ukraine-russia-pilot-strike-mary-fowler-cleary/107538784",
-          "source": "abc.net.au",
-          "published": "2026-12-27T00:30:00+00:00"
         }
       ]
     },
     "India": {
-      "updated": "2026-12-27T02:59:45.726862+00:00",
+      "updated": "2026-12-27T04:02:03.352405+00:00",
       "articles": [
         {
           "country": "India",
-          "topic": "Conflict",
-          "title": "Mobs Attack Christians Celebrating Christmas in India's West Bengal",
-          "url": "https://www.ncregister.com/cna/ewtn-news-west-bengal-christmas-mob-attack-xxvi",
-          "source": "ncregister.com",
-          "published": "2026-12-27T02:30:00+00:00"
+          "topic": "Economic",
+          "title": "Sheikh Hasina's planned return: Trade normal on Indian side, two-day halt announced at Bangladesh's Benapole",
+          "url": "https://www.moneycontrol.com/news/india/sheikh-hasina-s-planned-return-trade-normal-on-indian-side-two-day-halt-announced-at-bangladesh-s-benapole-14111766.html",
+          "source": "moneycontrol.com",
+          "published": "2026-12-27T04:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Professor-Cum-Dean And Assistant Professor, The India International Institute Of Democracy And Election Management (IIIDEM), Job",
+          "url": "https://www.livelaw.in/job-updates/professor-cum-dean-and-assistant-professor-vacancy-at-the-india-international-institute-of-democracy-and-election-management-iiidem-564154",
+          "source": "livelaw.in",
+          "published": "2026-12-27T04:00:00+00:00"
         },
         {
           "country": "India",
           "topic": "Political",
           "title": "Brazilian President Lula aspires to outsize India, China in",
-          "url": "http://www.chinanationalnews.com/news/279527129/brazilian-president-lula-aspires-to-outsize-india-china-in-army-support-frames-it-as-democratic-force",
-          "source": "chinanationalnews.com",
-          "published": "2026-12-27T02:30:00+00:00"
+          "url": "http://www.nepalnational.com/news/279527129/brazilian-president-lula-aspires-to-outsize-india-china-in-army-support-frames-it-as-democratic-force",
+          "source": "nepalnational.com",
+          "published": "2026-12-27T03:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India's fiscal deficit seen narrowing to 4-4.1% in FY28, debt ratio to fall",
+          "url": "https://timesofoman.com/article/180859-indias-fiscal-deficit-seen-narrowing-to-4-41-in-fy28-debt-ratio-to-fall",
+          "source": "timesofoman.com",
+          "published": "2026-12-27T03:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Mobs attack Christians celebrating Christmas in India's West Bengal",
+          "url": "https://www.myspiritfm.com/News?view=post&blogid=Catholic%2DNews&articleid=310105",
+          "source": "myspiritfm.com",
+          "published": "2026-12-27T03:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "M3.5 earthquake strikes near Num\u0101ligarh, India",
+          "url": "https://cedarnews.net/newstasks/1349604/m3-5-earthquake-strikes-near-numaligarh-india/",
+          "source": "cedarnews.net",
+          "published": "2026-12-27T03:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "M4.1 earthquake strikes near Is\u0101garh, India",
+          "url": "https://cedarnews.net/newstasks/1349544/m4-1-earthquake-strikes-near-isagarh-india/",
+          "source": "cedarnews.net",
+          "published": "2026-12-27T03:00:00+00:00"
         },
         {
           "country": "India",
@@ -317,59 +365,35 @@
           "url": "https://www.tamilguardian.com/content/weerawansa-uses-india-trade-deal-attack-malaiyaha-tamils",
           "source": "tamilguardian.com",
           "published": "2026-12-26T18:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "Indian Vice President tells Tamil diaspora their culture is 'foundation' of Hinduism",
-          "url": "https://www.tamilguardian.com/content/indian-vice-president-tells-tamil-diaspora-their-culture-foundation-hinduism",
-          "source": "tamilguardian.com",
-          "published": "2026-12-26T18:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "Two killed, 24 others, including Indians, injured by debris of intercepted missile in Saudi Arabia",
-          "url": "https://www.orissapost.com/two-killed-24-others-including-indians-injured-by-debris-of-intercepted-missile-in-saudi-arabia/",
-          "source": "orissapost.com",
-          "published": "2026-12-26T18:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Climate",
-          "title": "Is Climate Change Rewriting the Future of Indian Wine?",
-          "url": "https://sips.sommelierindia.com/is-climate-change-rewriting-the-future-of-indian-wine/",
-          "source": "sommelierindia.com",
-          "published": "2026-12-26T17:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "Navy orders eight war corvettes, with missiles and systems to counter air and submarine threats in India",
-          "url": "https://www.cronista.com/en/today/navy-orders-eight-war-corvettes-with-missiles-and-systems-to-counter-air-and-submarine-threats-in-india/",
-          "source": "cronista.com",
-          "published": "2026-12-26T17:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "Two killed, 24 injured, including Indian, in Riyadh missile incident",
-          "url": "https://www.siasat.com/two-killed-24-injured-including-indian-in-riyadh-missile-incident-3608613/",
-          "source": "siasat.com",
-          "published": "2026-12-26T17:15:00+00:00"
         }
       ]
     },
     "China": {
-      "updated": "2026-12-27T02:59:45.726862+00:00",
+      "updated": "2026-12-27T04:02:03.352405+00:00",
       "articles": [
         {
           "country": "China",
           "topic": "Political",
+          "title": "Cambodian Prime Minister Leaves for 5th MLC Leaders' Meeting in China",
+          "url": "https://www.akp.gov.kh/post/detail/390648",
+          "source": "akp.gov.kh",
+          "published": "2026-12-27T04:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Political",
           "title": "Brazilian President Lula aspires to outsize India, China in",
-          "url": "http://www.chinanationalnews.com/news/279527129/brazilian-president-lula-aspires-to-outsize-india-china-in-army-support-frames-it-as-democratic-force",
-          "source": "chinanationalnews.com",
-          "published": "2026-12-27T02:30:00+00:00"
+          "url": "http://www.nepalnational.com/news/279527129/brazilian-president-lula-aspires-to-outsize-india-china-in-army-support-frames-it-as-democratic-force",
+          "source": "nepalnational.com",
+          "published": "2026-12-27T03:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "M3.3 earthquake strikes near YUNNAN, CHINA",
+          "url": "https://cedarnews.net/newstasks/1349577/m3-3-earthquake-strikes-near-yunnan-china/",
+          "source": "cedarnews.net",
+          "published": "2026-12-27T03:00:00+00:00"
         },
         {
           "country": "China",
@@ -506,27 +530,11 @@
           "url": "http://www.beijingbulletin.com/news/279526049/taiwan-to-remove-chinese-drones-and-components-from-government-supply-chains-by-2028",
           "source": "beijingbulletin.com",
           "published": "2026-12-26T15:15:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Economic",
-          "title": "China's lab-grown diamond boom hits global trade",
-          "url": "https://www.straitstimes.com/asia/east-asia/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry",
-          "source": "straitstimes.com",
-          "published": "2026-12-26T14:00:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Economic",
-          "title": "China's Central Bank Flags Bond Market Risks As 10-Year Govt Bond Yield Hits Record Low, Signals Further Monetary Easing",
-          "url": "https://www.freepressjournal.in/business/chinas-central-bank-flags-bond-market-risks-as-10-year-govt-bond-yield-hits-record-low-signals-further-monetary-easing",
-          "source": "freepressjournal.in",
-          "published": "2026-12-26T13:45:00+00:00"
         }
       ]
     },
     "South Africa": {
-      "updated": "2026-12-27T02:59:45.726862+00:00",
+      "updated": "2026-12-27T04:02:03.352405+00:00",
       "articles": [
         {
           "country": "South Africa",
@@ -539,7 +547,7 @@
       ]
     },
     "Egypt": {
-      "updated": "2026-12-27T02:59:45.726862+00:00",
+      "updated": "2026-12-27T04:02:03.352405+00:00",
       "articles": [
         {
           "country": "Egypt",
@@ -560,8 +568,24 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-27T02:59:45.726862+00:00",
+      "updated": "2026-12-27T04:02:03.352405+00:00",
       "articles": [
+        {
+          "country": "Ethiopia",
+          "topic": "Political",
+          "title": "Put food systems at centre of COP32, former Costa Rican president urges Ethiopia",
+          "url": "https://capitalethiopia.com/2026/12/27/put-food-systems-at-centre-of-cop32-former-costa-rican-president-urges-ethiopia/",
+          "source": "capitalethiopia.com",
+          "published": "2026-12-27T03:30:00+00:00"
+        },
+        {
+          "country": "Ethiopia",
+          "topic": "Economic",
+          "title": "The trouble with Ethiopia's urgent quest for elevated tax/GDP ratio",
+          "url": "https://capitalethiopia.com/2026/12/27/the-trouble-with-ethiopias-urgent-quest-for-elevated-tax-gdp-ratio/",
+          "source": "capitalethiopia.com",
+          "published": "2026-12-27T03:30:00+00:00"
+        },
         {
           "country": "Ethiopia",
           "topic": "Conflict",
@@ -709,7 +733,7 @@
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-27T02:59:45.726862+00:00",
+      "updated": "2026-12-27T04:02:03.352405+00:00",
       "articles": [
         {
           "country": "Indonesia",
@@ -850,7 +874,7 @@
       ]
     },
     "Iran": {
-      "updated": "2026-12-27T02:59:45.726862+00:00",
+      "updated": "2026-12-27T04:02:03.352405+00:00",
       "articles": [
         {
           "country": "Iran",
@@ -1015,15 +1039,31 @@
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-27T02:59:45.726862+00:00",
+      "updated": "2026-12-27T04:02:03.352405+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Political",
+          "title": "Houthis say Saudi-led coalition carried out 197 air raids in Sanaa, 11 governorates",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-carried-out-197-air-raids-sanaa-11",
+          "source": "middleeasteye.net",
+          "published": "2026-12-27T03:45:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Conflict",
           "title": "Two killed, 24 injured in Riyadh after Houthi missile attack, says Saudi's DCD",
-          "url": "http://www.batonrougepost.com/news/279527131/two-killed-24-injured-in-riyadh-after-houthi-missile-attack-says-saudi-dcd",
-          "source": "batonrougepost.com",
-          "published": "2026-12-27T02:30:00+00:00"
+          "url": "http://www.austinglobe.com/news/279527131/two-killed-24-injured-in-riyadh-after-houthi-missile-attack-says-saudi-dcd",
+          "source": "austinglobe.com",
+          "published": "2026-12-27T03:45:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Deadly Riyadh strike prompts Islamabad to demand halt to Houthi attacks on Saudi Arabia",
+          "url": "https://www.geo.tv/latest/696659-pakistan-warns-houthis-against-attacks-on-saudi-arabia-after-deadly-riyadh-strike",
+          "source": "geo.tv",
+          "published": "2026-12-27T03:30:00+00:00"
         },
         {
           "country": "Saudi Arabia",
@@ -1160,27 +1200,11 @@
           "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-dealt-with-4-ships-smuggling-supplies-to-houthis-in-yemen/4171943",
           "source": "aa.com.tr",
           "published": "2026-12-26T19:00:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Two killed, 24 others, including Indians, injured by debris of intercepted missile in Saudi Arabia",
-          "url": "https://www.orissapost.com/two-killed-24-others-including-indians-injured-by-debris-of-intercepted-missile-in-saudi-arabia/",
-          "source": "orissapost.com",
-          "published": "2026-12-26T18:45:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Qatar condemns Houthi attack on Saudi Arabia's Riyadh region",
-          "url": "https://www.qatar-tribune.com/article/271477/latest-news/qatar-condemns-houthi-attack-on-saudi-arabias-riyadh-region",
-          "source": "qatar-tribune.com",
-          "published": "2026-12-26T18:15:00+00:00"
         }
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-27T02:59:45.726862+00:00",
+      "updated": "2026-12-27T04:02:03.352405+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
