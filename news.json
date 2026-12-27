@@ -2,7 +2,7 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-27T11:50:22.147055+00:00",
+      "updated": "2026-12-27T13:03:38.100353+00:00",
       "articles": [
         {
           "country": "Brazil",
@@ -47,15 +47,23 @@
       ]
     },
     "Russia": {
-      "updated": "2026-12-27T11:50:22.147055+00:00",
+      "updated": "2026-12-27T13:03:38.100353+00:00",
       "articles": [
         {
           "country": "Russia",
           "topic": "Political",
           "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
-          "url": "https://www.wjcl.com/article/russia-drone-crash-southeastern-poland/74797767",
-          "source": "wjcl.com",
-          "published": "2026-12-27T12:00:00+00:00"
+          "url": "https://www.asiaone.com/world/drone-crashed-southeastern-poland-was-likely-russian-polish-minister-says",
+          "source": "asiaone.com",
+          "published": "2026-12-27T12:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+          "url": "http://www.goskagit.com/news/world/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article_a2c637ee-9975-51b0-9ebd-90c3f826eee0.html",
+          "source": "goskagit.com",
+          "published": "2026-12-27T12:15:00+00:00"
         },
         {
           "country": "Russia",
@@ -276,8 +284,48 @@
       ]
     },
     "India": {
-      "updated": "2026-12-27T11:50:22.147055+00:00",
+      "updated": "2026-12-27T13:03:38.100353+00:00",
       "articles": [
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "M3.2 earthquake strikes near Lido Town, India",
+          "url": "https://cedarnews.net/newstasks/1351631/m3-2-earthquake-strikes-near-lido-town-india/",
+          "source": "cedarnews.net",
+          "published": "2026-12-27T12:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "Polymer currency push in India offers opportunity to boost self-reliance: Report",
+          "url": "https://www.prokerala.com/news/articles/a1854146.html",
+          "source": "prokerala.com",
+          "published": "2026-12-27T12:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "The Jackfruit Economy: An Underexplored Opportunity for India and Sri Lanka \u2013 Lanka Business Online",
+          "url": "https://www.lankabusinessonline.com/2026/12/27/the-jackfruit-economy-an-underexplored-opportunity-for-india-and-sri-lanka/",
+          "source": "lankabusinessonline.com",
+          "published": "2026-12-27T12:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India's economy grew nearly 8% despite global challenges: PM Modi",
+          "url": "http://www.asiabulletin.com/news/279527723/india-economy-grew-nearly-8-despite-global-challenges-pm-modi",
+          "source": "asiabulletin.com",
+          "published": "2026-12-27T12:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "2027: Themes That Are Critical For The Indian Economy In The Coming Year",
+          "url": "https://www.freepressjournal.in/analysis/2027-themes-that-are-critical-for-the-indian-economy-in-the-coming-year",
+          "source": "freepressjournal.in",
+          "published": "2026-12-27T12:15:00+00:00"
+        },
         {
           "country": "India",
           "topic": "Economic",
@@ -457,7 +505,7 @@
       ]
     },
     "China": {
-      "updated": "2026-12-27T11:50:22.147055+00:00",
+      "updated": "2026-12-27T13:03:38.100353+00:00",
       "articles": [
         {
           "country": "China",
@@ -694,7 +742,7 @@
       ]
     },
     "South Africa": {
-      "updated": "2026-12-27T11:50:22.147055+00:00",
+      "updated": "2026-12-27T13:03:38.100353+00:00",
       "articles": [
         {
           "country": "South Africa",
@@ -723,7 +771,7 @@
       ]
     },
     "Egypt": {
-      "updated": "2026-12-27T11:50:22.147055+00:00",
+      "updated": "2026-12-27T13:03:38.100353+00:00",
       "articles": [
         {
           "country": "Egypt",
@@ -752,7 +800,7 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-27T11:50:22.147055+00:00",
+      "updated": "2026-12-27T13:03:38.100353+00:00",
       "articles": [
         {
           "country": "Ethiopia",
@@ -881,35 +929,11 @@
           "url": "https://www.thehindu.com/news/international/ethiopia-rejects-sudans-accusations-of-supporting-rsf-attacks/article71859110.ece",
           "source": "thehindu.com",
           "published": "2026-12-26T13:15:00+00:00"
-        },
-        {
-          "country": "Ethiopia",
-          "topic": "Conflict",
-          "title": "Tension surges between Ethiopia and Sudan's army-backed government over 'act of war'",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/26/tensions-between-ethiopia-and-sudans-military-backed-government-spike/",
-          "source": "thenationalnews.com",
-          "published": "2026-12-26T13:00:00+00:00"
-        },
-        {
-          "country": "Ethiopia",
-          "topic": "Conflict",
-          "title": "Three Dead as Sudan Army Says RSF Attacked from Ethiopia",
-          "url": "https://english.aawsat.com/arab-world/5356723-three-dead-sudan-army-says-rsf-attacked-ethiopia",
-          "source": "aawsat.com",
-          "published": "2026-12-26T12:30:00+00:00"
-        },
-        {
-          "country": "Ethiopia",
-          "topic": "Conflict",
-          "title": "Ethiopia rejects Sudan's border attack allegations, calls for ceasefire \u2013 Ghanamma.com",
-          "url": "https://www.ghanamma.com/2026/12/26/ethiopia-rejects-sudans-border-attack-allegations-calls-for-ceasefire-4/",
-          "source": "ghanamma.com",
-          "published": "2026-12-26T12:00:00+00:00"
         }
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-27T11:50:22.147055+00:00",
+      "updated": "2026-12-27T13:03:38.100353+00:00",
       "articles": [
         {
           "country": "Indonesia",
@@ -1074,7 +1098,7 @@
       ]
     },
     "Iran": {
-      "updated": "2026-12-27T11:50:22.147055+00:00",
+      "updated": "2026-12-27T13:03:38.100353+00:00",
       "articles": [
         {
           "country": "Iran",
@@ -1303,7 +1327,7 @@
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-27T11:50:22.147055+00:00",
+      "updated": "2026-12-27T13:03:38.100353+00:00",
       "articles": [
         {
           "country": "Saudi Arabia",
@@ -1508,7 +1532,7 @@
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-27T11:50:22.147055+00:00",
+      "updated": "2026-12-27T13:03:38.100353+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
@@ -1557,22 +1581,6 @@
           "url": "https://www.bankingnews.gr/diethni/articles/919297/qatar-takes-iran-lng-tanker-strike-to-un-as-irgc-threatens-uae",
           "source": "bankingnews.gr",
           "published": "2026-12-26T13:45:00+00:00"
-        },
-        {
-          "country": "United Arab Emirates",
-          "topic": "Cyber",
-          "title": "UAE urges heightened cybersecurity measures across vital sectors",
-          "url": "http://thepeninsulaqatar.com/article/26/12/2026/uae-urges-heightened-cybersecurity-measures-across-vital-sectors",
-          "source": "thepeninsulaqatar.com",
-          "published": "2026-12-26T12:30:00+00:00"
-        },
-        {
-          "country": "United Arab Emirates",
-          "topic": "Political",
-          "title": "The Supervisory Committee For Initiatives Under The 'Sheikha Hind Bint Maktoum Family Programme' Discusses Strengthening Government Integration And Enhancing Services For Emirati Families #Dubai",
-          "url": "https://www.dubaicityguide.com/site/news/news-details.asp?newsid=80250",
-          "source": "dubaicityguide.com",
-          "published": "2026-12-26T12:00:00+00:00"
         }
       ]
     }
