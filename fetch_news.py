@@ -6,6 +6,7 @@ import json
 import re
 import urllib.request
 import zipfile
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -39,8 +40,11 @@ csv.field_size_limit(10_000_000)
 # Words in a headline that link it to a country.
 NAMES = {
     "Brazil": ["brazil*"], "Russia": ["russia*"], "India": ["india", "indian", "indians"],
-    "China": ["china", "chinese"], "South Africa": ["south africa*"],
-    "Egypt": ["egypt*"], "Ethiopia": ["ethiopia*"], "Indonesia": ["indonesia*"],
+    "China": ["china", "chinese"], "South Africa": ["south africa*", "eskom", "transnet", "ramaphosa", "anc", "johannesburg",
+                     "cape town", "durban", "pretoria", "gauteng", "kwazulu*"],
+    "Egypt": ["egypt*", "cairo", "suez"],
+    "Ethiopia": ["ethiopia*", "addis ababa", "tigray", "amhara", "oromia"],
+    "Indonesia": ["indonesia*", "jakarta"],
     "Iran": ["iran", "iranian*"], "Saudi Arabia": ["saudi*"],
     "United Arab Emirates": ["united arab emirates", "uae", "emirati*"],
 }
@@ -89,6 +93,20 @@ def read_articles(data):
                         }
 
 
+def read_allafrica(country, data):
+    """Yield articles from an AllAfrica country headline feed."""
+    now = datetime.now(timezone.utc).isoformat()
+    for item in ET.fromstring(data).iter():
+        if item.tag.split("}")[-1] != "item":
+            continue
+        fields = {child.tag.split("}")[-1]: (child.text or "").strip() for child in item}
+        title, link = fields.get("title", ""), fields.get("link", "")
+        topic = next((t for t, p in PATTERNS.items() if p.search(title)), None)
+        if topic and link:
+            yield {"country": country, "topic": topic, "title": title,
+                   "url": link, "source": "allAfrica.com", "published": now}
+
+
 def main():
     old = json.loads(OUTPUT.read_text()) if OUTPUT.exists() else {}
     found, succeeded = [], 0
@@ -103,6 +121,21 @@ def main():
     if not succeeded:
         raise SystemExit("No news files could be read.")
     print(f"Read {succeeded} of {FILES} files")
+
+    # AllAfrica headlines keep the time they were first collected.
+    seen = {a["url"]: a["published"]
+            for c in old.get("countries", {}).values() for a in c.get("articles", [])}
+    for country, slug in [("South Africa", "southafrica"), ("Egypt", "egypt"),
+                          ("Ethiopia", "ethiopia")]:
+        url = f"https://allafrica.com/tools/headlines/rdf/{slug}/headlines.rdf"
+        try:
+            items = list(read_allafrica(country, download(url)))
+            for article in items:
+                article["published"] = seen.get(article["url"], article["published"])
+            found.extend(items)
+            print(f"AllAfrica {country}: {len(items)} matching headlines")
+        except Exception as error:
+            print(f"AllAfrica {country}: failed ({error})")
 
     now = datetime.now(timezone.utc)
     cutoff = (now - timedelta(hours=24)).isoformat()
