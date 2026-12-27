@@ -72,12 +72,21 @@ function render() {
   ).sort((a, b) => b.published.localeCompare(a.published));
 
   const updated = Object.values(data.countries).map(c => c.updated).sort().pop();
-  $("status").textContent = shown.length + " headlines · Last updated " + when(updated);
+  // One card per headline, listing every country it mentions.
+  const cards = new Map();
+  for (const a of shown) {
+    const key = a.title.toLowerCase();
+    if (!cards.has(key)) cards.set(key, { ...a, countries: new Set() });
+    cards.get(key).countries.add(a.country);
+  }
+  const unique = [...cards.values()];
 
-  $("feed").replaceChildren(...shown.map(a => {
+  $("status").textContent = unique.length + " headlines · Last updated " + when(updated);
+
+  $("feed").replaceChildren(...unique.map(a => {
     const card = make("article");
     const meta = make("div", "", "muted");
-    meta.append(make("span", a.topic, "tag"), " · " + a.country + " · " + a.source + " · " + when(a.published));
+    meta.append(make("span", a.topic, "tag"), " · " + [...a.countries].join(", ") + " · " + a.source + " · " + when(a.published));
     const link = make("a", a.title);
     if (/^https?:\/\//i.test(a.url)) { link.href = a.url; link.target = "_blank"; link.rel = "noopener"; }
     card.append(meta, link);
