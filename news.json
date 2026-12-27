@@ -2,7 +2,7 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-27T20:40:11.078039+00:00",
+      "updated": "2026-12-27T20:48:36.337141+00:00",
       "articles": [
         {
           "country": "Brazil",
@@ -39,8 +39,32 @@
       ]
     },
     "Russia": {
-      "updated": "2026-12-27T20:40:11.078039+00:00",
+      "updated": "2026-12-27T20:48:36.337141+00:00",
       "articles": [
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Zelensky: Russia Struck \"Less Than an Hour\" After Christmas Ceasefire Ended \u2014 Warns of \"Massive Attack\" Before New Year",
+          "url": "https://2paragraphs.com/2026/12/zelensky-russia-struck-less-than-an-hour-after-christmas-ceasefire-ended-warns-of-massive-attack-before-new-year/",
+          "source": "2paragraphs.com",
+          "published": "2026-12-27T20:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "NATO 2026 and 2027: From proxy conflict to open war with Russia?",
+          "url": "http://www.russiaherald.com/news/279528374/nato-2026-and-2027-from-proxy-conflict-to-open-war-with-russia",
+          "source": "russiaherald.com",
+          "published": "2026-12-27T20:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian attacks kill 12 in Ukraine as European nations report drone incursions",
+          "url": "https://thefrontierpost.com/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-incursions/",
+          "source": "thefrontierpost.com",
+          "published": "2026-12-27T20:45:00+00:00"
+        },
         {
           "country": "Russia",
           "topic": "Conflict",
@@ -820,8 +844,16 @@
       ]
     },
     "India": {
-      "updated": "2026-12-27T20:40:11.078039+00:00",
+      "updated": "2026-12-27T20:48:36.337141+00:00",
       "articles": [
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "How China's lab-grown gems boom is putting pressure on Surat: What lies ahead for India's natural diamond trade?",
+          "url": "https://www.livemint.com/news/world/how-chinas-lab-grown-gems-boom-is-putting-pressure-on-surat-what-lies-ahead-for-indias-natural-diamond-trade-11798393526814.html",
+          "source": "livemint.com",
+          "published": "2026-12-27T20:45:00+00:00"
+        },
         {
           "country": "India",
           "topic": "Political",
@@ -1273,15 +1305,31 @@
       ]
     },
     "China": {
-      "updated": "2026-12-27T20:40:11.078039+00:00",
+      "updated": "2026-12-27T20:48:36.337141+00:00",
       "articles": [
         {
           "country": "China",
           "topic": "Conflict",
+          "title": "White House Warns Chip Export Bill Makes Chinese Attack on Taiwan \"Inevitable\" - White House Warns Chip Export Bill Makes Chinese Attack on Taiwan \"Inevitable\"",
+          "url": "https://www.inewsgr.com/330/White-House-Warns-Chip-Export-Bill-Makes-Chinese-Attack-on-Taiwan-Inevitable.htm",
+          "source": "inewsgr.com",
+          "published": "2026-12-27T20:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "How China's lab-grown gems boom is putting pressure on Surat: What lies ahead for India's natural diamond trade?",
+          "url": "https://www.livemint.com/news/world/how-chinas-lab-grown-gems-boom-is-putting-pressure-on-surat-what-lies-ahead-for-indias-natural-diamond-trade-11798393526814.html",
+          "source": "livemint.com",
+          "published": "2026-12-27T20:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
           "title": "Report: Secret study says Air Force wasn't ready for Iran war, risks China conflict",
-          "url": "https://wgxa.tv/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
-          "source": "wgxa.tv",
-          "published": "2026-12-27T20:30:00+00:00"
+          "url": "https://fox23maine.com/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
+          "source": "fox23maine.com",
+          "published": "2026-12-27T20:45:00+00:00"
         },
         {
           "country": "China",
@@ -1710,7 +1758,7 @@
       ]
     },
     "South Africa": {
-      "updated": "2026-12-27T20:40:11.078039+00:00",
+      "updated": "2026-12-27T20:48:36.337141+00:00",
       "articles": [
         {
           "country": "South Africa",
@@ -1771,7 +1819,7 @@
       ]
     },
     "Egypt": {
-      "updated": "2026-12-27T20:40:11.078039+00:00",
+      "updated": "2026-12-27T20:48:36.337141+00:00",
       "articles": [
         {
           "country": "Egypt",
@@ -1832,7 +1880,7 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-27T20:40:11.078039+00:00",
+      "updated": "2026-12-27T20:48:36.337141+00:00",
       "articles": [
         {
           "country": "Ethiopia",
@@ -1949,7 +1997,7 @@
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-27T20:40:11.078039+00:00",
+      "updated": "2026-12-27T20:48:36.337141+00:00",
       "articles": [
         {
           "country": "Indonesia",
@@ -2106,15 +2154,23 @@
       ]
     },
     "Iran": {
-      "updated": "2026-12-27T20:40:11.078039+00:00",
+      "updated": "2026-12-27T20:48:36.337141+00:00",
       "articles": [
         {
           "country": "Iran",
           "topic": "Conflict",
+          "title": "Drone attack in Iraqi Kurdistan raises fears of renewed Iranian aggression",
+          "url": "https://www.jpost.com/middle-east/article-919523",
+          "source": "jpost.com",
+          "published": "2026-12-27T20:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
           "title": "Report: Secret study says Air Force wasn't ready for Iran war, risks China conflict",
-          "url": "https://wgxa.tv/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
-          "source": "wgxa.tv",
-          "published": "2026-12-27T20:30:00+00:00"
+          "url": "https://fox23maine.com/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
+          "source": "fox23maine.com",
+          "published": "2026-12-27T20:45:00+00:00"
         },
         {
           "country": "Iran",
@@ -2663,8 +2719,16 @@
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-27T20:40:11.078039+00:00",
+      "updated": "2026-12-27T20:48:36.337141+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
+          "url": "https://www.jpost.com/middle-east/article-919508",
+          "source": "jpost.com",
+          "published": "2026-12-27T20:45:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Economic",
@@ -2679,14 +2743,6 @@
           "title": "Projectile strikes tanker off Saudi Arabia's Al Jubail, UKMTO says | Hellenic Shipping News Worldwide",
           "url": "https://www.hellenicshippingnews.com/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says/",
           "source": "hellenicshippingnews.com",
-          "published": "2026-12-27T20:00:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports",
-          "source": "middleeasteye.net",
           "published": "2026-12-27T20:00:00+00:00"
         },
         {
@@ -2996,7 +3052,7 @@
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-27T20:40:11.078039+00:00",
+      "updated": "2026-12-27T20:48:36.337141+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
