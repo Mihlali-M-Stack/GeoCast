@@ -2,7 +2,7 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-27T19:48:36.438520+00:00",
+      "updated": "2026-12-27T20:40:11.078039+00:00",
       "articles": [
         {
           "country": "Brazil",
@@ -39,8 +39,72 @@
       ]
     },
     "Russia": {
-      "updated": "2026-12-27T19:48:36.438520+00:00",
+      "updated": "2026-12-27T20:40:11.078039+00:00",
       "articles": [
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Finland Shoots Down Suspected Russian Missile as NATO and EU Condemn Airspace Violation",
+          "url": "https://voiceofvienna.org/finland-shoots-down-suspected-russian-missile-as-nato-and-eu-condemn-airspace-violation/",
+          "source": "voiceofvienna.org",
+          "published": "2026-12-27T20:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia and Ukraine exchange strikes as ceasefire ends",
+          "url": "https://www.sbs.com.au/news/article/russia-and-ukraine-exchange-strikes-as-ceasefire-ends/2yhya977u",
+          "source": "sbs.com.au",
+          "published": "2026-12-27T20:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Military Book Review Russia's War in Ukraine and Modern Warfare. Strategy, Tactics, and Technology,",
+          "url": "http://www.strategypage.com/bookreviews/2924",
+          "source": "strategypage.com",
+          "published": "2026-12-27T20:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia-Ukraine war: Russian attacks kill 10 as Moldova, Poland report drone incidents",
+          "url": "https://www.mid-day.com/news/world-news/article/russia-ukraine-war-russian-attacks-kill-10-as-moldova-poland-report-drone-incidents-23665776",
+          "source": "mid-day.com",
+          "published": "2026-12-27T20:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says - WSVN 7News | Miami News, Weather, Sports",
+          "url": "https://wsvn.com/news/us-world/ukraine-strikes-russia-ballistic-missile/",
+          "source": "wsvn.com",
+          "published": "2026-12-27T20:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Zelensky warns of more Russian attacks after strikes on Kyiv",
+          "url": "https://www.cbc.bb/news/international-news/zelensky-warns-of-more-russian-attacks-after-strikes-on-kyiv/",
+          "source": "cbc.bb",
+          "published": "2026-12-27T20:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions",
+          "url": "https://www.hindustantimes.com/world-news/us-news/russian-drone-strikes-on-ukraine-s-kyiv-kill-one-three-dead-in-other-regions-101798399720658.html",
+          "source": "hindustantimes.com",
+          "published": "2026-12-27T20:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine war news: Russian attacks kill 12",
+          "url": "https://www.cp24.com/news/world/2026/12/27/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/",
+          "source": "cp24.com",
+          "published": "2026-12-27T20:00:00+00:00"
+        },
         {
           "country": "Russia",
           "topic": "Conflict",
@@ -143,14 +207,6 @@
           "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
           "url": "https://www.nbcnews.com/world/ukraine/russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes-rcna616582",
           "source": "nbcnews.com",
-          "published": "2026-12-27T18:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia and Ukraine exchange strikes as ceasefire ends",
-          "url": "https://www.bendigoadvertiser.com.au/story/9414336/russia-and-ukraine-exchange-strikes-as-ceasefire-ends/",
-          "source": "bendigoadvertiser.com.au",
           "published": "2026-12-27T18:45:00+00:00"
         },
         {
@@ -764,8 +820,24 @@
       ]
     },
     "India": {
-      "updated": "2026-12-27T19:48:36.438520+00:00",
+      "updated": "2026-12-27T20:40:11.078039+00:00",
       "articles": [
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Coal Minister G Kishan Reddy holds high-level meeting on Chinakuri mine rescue operation \u2013 The Indian Awaaz",
+          "url": "https://theindianawaaz.com/coal-minister-g-kishan-reddy-holds-high-level-meeting-on-chinakuri-mine-rescue-operation/",
+          "source": "theindianawaaz.com",
+          "published": "2026-12-27T20:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Bangladesh on Edge as Awami League Protests Trigger Road Blockades, Clashes and Bomb Blasts \u2013 The Indian Awaaz",
+          "url": "https://theindianawaaz.com/bangladesh-on-edge-as-awami-league-protests-trigger-road-blockades-clashes-and-bomb-blasts/",
+          "source": "theindianawaaz.com",
+          "published": "2026-12-27T20:15:00+00:00"
+        },
         {
           "country": "India",
           "topic": "Political",
@@ -1201,15 +1273,47 @@
       ]
     },
     "China": {
-      "updated": "2026-12-27T19:48:36.438520+00:00",
+      "updated": "2026-12-27T20:40:11.078039+00:00",
       "articles": [
         {
           "country": "China",
           "topic": "Conflict",
           "title": "Report: Secret study says Air Force wasn't ready for Iran war, risks China conflict",
-          "url": "https://fox11online.com/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
-          "source": "fox11online.com",
-          "published": "2026-12-27T19:45:00+00:00"
+          "url": "https://wgxa.tv/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
+          "source": "wgxa.tv",
+          "published": "2026-12-27T20:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "China warns US against attacking Cuba \u2014 despite balking at backward, struggling island",
+          "url": "https://nypost.com/2026/12/27/world-news/china-warns-us-against-attacking-cuba-despite-balking-at-backward-struggling-island/",
+          "source": "nypost.com",
+          "published": "2026-12-27T20:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Political",
+          "title": "Protest movements in China",
+          "url": "https://internationalviewpoint.org/Protest-movements-in-China",
+          "source": "internationalviewpoint.org",
+          "published": "2026-12-27T20:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China's trade built on mutual benefits, not zero-sum games | Hellenic Shipping News Worldwide",
+          "url": "https://www.hellenicshippingnews.com/chinas-trade-built-on-mutual-benefits-not-zero-sum-games/",
+          "source": "hellenicshippingnews.com",
+          "published": "2026-12-27T20:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China Slams US Trade Restrictions in WTO Report | Hellenic Shipping News Worldwide",
+          "url": "https://www.hellenicshippingnews.com/china-slams-us-trade-restrictions-in-wto-report/",
+          "source": "hellenicshippingnews.com",
+          "published": "2026-12-27T20:00:00+00:00"
         },
         {
           "country": "China",
@@ -1606,8 +1710,32 @@
       ]
     },
     "South Africa": {
-      "updated": "2026-12-27T19:48:36.438520+00:00",
+      "updated": "2026-12-27T20:40:11.078039+00:00",
       "articles": [
+        {
+          "country": "South Africa",
+          "topic": "Political",
+          "title": "Joburg Mayor Holds Fruitful Meeting With Electricity Minister and Eskom",
+          "url": "https://allafrica.com/stories/202612240137.html",
+          "source": "allAfrica.com",
+          "published": "2026-12-27T20:40:10.914337+00:00"
+        },
+        {
+          "country": "South Africa",
+          "topic": "Political",
+          "title": "Government Concerned Over Multiple Road Crashes",
+          "url": "https://allafrica.com/stories/202612230317.html",
+          "source": "allAfrica.com",
+          "published": "2026-12-27T20:40:10.914337+00:00"
+        },
+        {
+          "country": "South Africa",
+          "topic": "Economic",
+          "title": "South Africa Cuts Power, Water to Nigerian Consulate Over 8m Rand Debt",
+          "url": "https://allafrica.com/stories/202612230018.html",
+          "source": "allAfrica.com",
+          "published": "2026-12-27T20:40:10.914337+00:00"
+        },
         {
           "country": "South Africa",
           "topic": "Conflict",
@@ -1643,8 +1771,40 @@
       ]
     },
     "Egypt": {
-      "updated": "2026-12-27T19:48:36.438520+00:00",
+      "updated": "2026-12-27T20:40:11.078039+00:00",
       "articles": [
+        {
+          "country": "Egypt",
+          "topic": "Conflict",
+          "title": "Rwanda, Egypt Hold Joint Military Cooperation Meeting",
+          "url": "https://allafrica.com/stories/202612230612.html",
+          "source": "allAfrica.com",
+          "published": "2026-12-27T20:40:10.986049+00:00"
+        },
+        {
+          "country": "Egypt",
+          "topic": "Conflict",
+          "title": "Egypt Warns Against Expansion of War Into Eastern Sudan and Reaffirms Rejection of Country's Partition",
+          "url": "https://allafrica.com/stories/202612230087.html",
+          "source": "allAfrica.com",
+          "published": "2026-12-27T20:40:10.986049+00:00"
+        },
+        {
+          "country": "Egypt",
+          "topic": "Conflict",
+          "title": "Whose Interests Does Sudan's War Serve? Egypt's Strategic Calculations",
+          "url": "https://allafrica.com/stories/202612180077.html",
+          "source": "allAfrica.com",
+          "published": "2026-12-27T20:40:10.986049+00:00"
+        },
+        {
+          "country": "Egypt",
+          "topic": "Political",
+          "title": "Prime Minister Meets Egyptian Ambassador",
+          "url": "https://allafrica.com/stories/202612110729.html",
+          "source": "allAfrica.com",
+          "published": "2026-12-27T20:40:10.986049+00:00"
+        },
         {
           "country": "Egypt",
           "topic": "Conflict",
@@ -1672,8 +1832,64 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-27T19:48:36.438520+00:00",
+      "updated": "2026-12-27T20:40:11.078039+00:00",
       "articles": [
+        {
+          "country": "Ethiopia",
+          "topic": "Economic",
+          "title": "Ethiopia, China Explore Ways to Expand Trade and Investment",
+          "url": "https://allafrica.com/stories/202612240044.html",
+          "source": "allAfrica.com",
+          "published": "2026-12-27T20:40:11.077558+00:00"
+        },
+        {
+          "country": "Ethiopia",
+          "topic": "Climate",
+          "title": "News - Exceptional El Ni&#xF1;o to Prolong Ethiopia's Drought, Flood Risks Into 2027, Wmo Warns",
+          "url": "https://allafrica.com/stories/202612230617.html",
+          "source": "allAfrica.com",
+          "published": "2026-12-27T20:40:11.077558+00:00"
+        },
+        {
+          "country": "Ethiopia",
+          "topic": "Climate",
+          "title": "IMF Reaches Financing Agreements With Ethiopia, Including New Climate Facility",
+          "url": "https://allafrica.com/stories/202612220221.html",
+          "source": "allAfrica.com",
+          "published": "2026-12-27T20:40:11.077558+00:00"
+        },
+        {
+          "country": "Ethiopia",
+          "topic": "Climate",
+          "title": "Ethiopia Secures IMF Sixth Review Deal, Seeks Climate Facility Worth 150% of Quota",
+          "url": "https://allafrica.com/stories/202612220079.html",
+          "source": "allAfrica.com",
+          "published": "2026-12-27T20:40:11.077558+00:00"
+        },
+        {
+          "country": "Ethiopia",
+          "topic": "Political",
+          "title": "PM Abiy Ahmed Holds Bilateral Talks With Somali President Hassan Sheikh Mohamud",
+          "url": "https://allafrica.com/stories/202612220040.html",
+          "source": "allAfrica.com",
+          "published": "2026-12-27T20:40:11.077558+00:00"
+        },
+        {
+          "country": "Ethiopia",
+          "topic": "Conflict",
+          "title": "Latest Killings Expose Gambella's Deepening Security Crisis - Civilians Fear Targeted Attacks",
+          "url": "https://allafrica.com/stories/202612220037.html",
+          "source": "allAfrica.com",
+          "published": "2026-12-27T20:40:11.077558+00:00"
+        },
+        {
+          "country": "Ethiopia",
+          "topic": "Economic",
+          "title": "Ethiopia Plays Pivotal Role in Advancing Intra-African Trade, Economic Integration - PACCI President",
+          "url": "https://allafrica.com/stories/202612220032.html",
+          "source": "allAfrica.com",
+          "published": "2026-12-27T20:40:11.077558+00:00"
+        },
         {
           "country": "Ethiopia",
           "topic": "Conflict",
@@ -1733,7 +1949,7 @@
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-27T19:48:36.438520+00:00",
+      "updated": "2026-12-27T20:40:11.078039+00:00",
       "articles": [
         {
           "country": "Indonesia",
@@ -1886,27 +2102,51 @@
           "url": "https://cedarnews.net/newstasks/1348416/m3-9-earthquake-strikes-near-padang-indonesia/",
           "source": "cedarnews.net",
           "published": "2026-12-26T21:00:00+00:00"
-        },
-        {
-          "country": "Indonesia",
-          "topic": "Conflict",
-          "title": "M3.3 earthquake strikes near Ternate, Indonesia",
-          "url": "https://cedarnews.net/newstasks/1348153/m3-3-earthquake-strikes-near-ternate-indonesia/",
-          "source": "cedarnews.net",
-          "published": "2026-12-26T20:15:00+00:00"
         }
       ]
     },
     "Iran": {
-      "updated": "2026-12-27T19:48:36.438520+00:00",
+      "updated": "2026-12-27T20:40:11.078039+00:00",
       "articles": [
         {
           "country": "Iran",
           "topic": "Conflict",
           "title": "Report: Secret study says Air Force wasn't ready for Iran war, risks China conflict",
-          "url": "https://fox11online.com/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
-          "source": "fox11online.com",
-          "published": "2026-12-27T19:45:00+00:00"
+          "url": "https://wgxa.tv/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
+          "source": "wgxa.tv",
+          "published": "2026-12-27T20:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran's military chief: 'Strategic' unity of resistance front will ensure 'ultimate victory' over Israel",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/27/784212/irans-military-chief-strategic-unity-of-resistance-front-will-ensure-ultimate-victory-over-israel",
+          "source": "presstv.co.uk",
+          "published": "2026-12-27T20:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US munitions depleted in war on Iran could take 10 years to replace: Report",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/27/784226/us-munitions-depleted-in-iran-war-could-take-10-years-to-replace-ny-times",
+          "source": "presstv.co.uk",
+          "published": "2026-12-27T20:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Secret report found Air Force was unprepared for Iran war",
+          "url": "https://www.bostonglobe.com/2026/12/27/nation/secret-report-air-force-unprepared-iran-war/",
+          "source": "bostonglobe.com",
+          "published": "2026-12-27T20:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Drone strike hits Iranian Kurdish opposition group camp in Iraq, sources say",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosive-laden-drone-hits-iranian-kurdish-opposition-group-camp-iraq",
+          "source": "middleeasteye.net",
+          "published": "2026-12-27T20:00:00+00:00"
         },
         {
           "country": "Iran",
@@ -1930,14 +2170,6 @@
           "title": "Report: US sent Iran a letter urging direct talks 'within days' to avert war",
           "url": "https://www.israelnationalnews.com/news/439706",
           "source": "israelnationalnews.com",
-          "published": "2026-12-27T19:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Secret report found Air Force was unprepared for Iran war",
-          "url": "https://www.inquirer.com/news/nation-world/iran-war-air-force-secret-report-unprepared-response-munitions-us-israel-trump-netanyahu-china-20261227.html",
-          "source": "inquirer.com",
           "published": "2026-12-27T19:15:00+00:00"
         },
         {
@@ -2431,22 +2663,38 @@
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-27T19:48:36.438520+00:00",
+      "updated": "2026-12-27T20:40:11.078039+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Economic",
+          "title": "Oman-Saudi Arabia trade exchange hits RO 2.47 billion",
+          "url": "https://www.omanobserver.om/article/1201723/oman/oman-saudi-arabia-trade-exchange-hits-ro-247-billion",
+          "source": "omanobserver.om",
+          "published": "2026-12-27T20:15:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Projectile strikes tanker off Saudi Arabia's Al Jubail, UKMTO says | Hellenic Shipping News Worldwide",
+          "url": "https://www.hellenicshippingnews.com/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says/",
+          "source": "hellenicshippingnews.com",
+          "published": "2026-12-27T20:00:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports",
+          "source": "middleeasteye.net",
+          "published": "2026-12-27T20:00:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Conflict",
           "title": "Saudi-led coalition says it destroyed 'vital resources' supporting Houthi military operations",
           "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-vital-resources-supporting-houthi-military-operations/4172653",
           "source": "aa.com.tr",
-          "published": "2026-12-27T19:00:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
-          "url": "https://www.jpost.com:443/middle-east/article-919508",
-          "source": "jpost.com",
           "published": "2026-12-27T19:00:00+00:00"
         },
         {
@@ -2748,7 +2996,7 @@
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-27T19:48:36.438520+00:00",
+      "updated": "2026-12-27T20:40:11.078039+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
