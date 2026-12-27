@@ -2,15 +2,23 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-27T04:02:03.352405+00:00",
+      "updated": "2026-12-27T05:00:29.175973+00:00",
       "articles": [
         {
           "country": "Brazil",
           "topic": "Political",
           "title": "Brazilian President Lula aspires to outsize India, China in",
-          "url": "http://www.nepalnational.com/news/279527129/brazilian-president-lula-aspires-to-outsize-india-china-in-army-support-frames-it-as-democratic-force",
-          "source": "nepalnational.com",
-          "published": "2026-12-27T03:45:00+00:00"
+          "url": "http://www.calcuttanews.net/news/279527129/brazilian-president-lula-aspires-to-outsize-india-china-in-army-support-frames-it-as-democratic-force",
+          "source": "calcuttanews.net",
+          "published": "2026-12-27T04:45:00+00:00"
+        },
+        {
+          "country": "Brazil",
+          "topic": "Political",
+          "title": "Brazilian President crowns Neymar Nation's Last Superstar",
+          "url": "https://dailytrust.com/brazilian-president-crowns-neymar-nations-last-superstar/",
+          "source": "dailytrust.com",
+          "published": "2026-12-27T04:15:00+00:00"
         },
         {
           "country": "Brazil",
@@ -39,22 +47,38 @@
       ]
     },
     "Russia": {
-      "updated": "2026-12-27T04:02:03.352405+00:00",
+      "updated": "2026-12-27T05:00:29.175973+00:00",
       "articles": [
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Zelenskyy accuses Russia of using ceasefire to inflict pain, warns of possible massive strikes ahead of new year",
+          "url": "http://www.europesun.com/news/279527120/zelenskyy-accuses-russia-of-using-ceasefire-to-inflict-pain-warns-of-possible-massive-strikes-ahead-of-new-year",
+          "source": "europesun.com",
+          "published": "2026-12-27T04:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends \u2013 Ghanamma.com",
+          "url": "https://www.ghanamma.com/2026/12/27/russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends-8/",
+          "source": "ghanamma.com",
+          "published": "2026-12-27T04:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia hits Kyiv with missiles after Christmas truce",
+          "url": "https://www.koreaherald.com/article/10980861",
+          "source": "koreaherald.com",
+          "published": "2026-12-27T04:15:00+00:00"
+        },
         {
           "country": "Russia",
           "topic": "Political",
           "title": "Russian FSB Seizes Bibles From Murmansk Protestant Churches Over \"Undesirable\" Publisher - OpEd",
           "url": "https://www.eurasiareview.com/27122026-russian-fsb-seizes-bibles-from-murmansk-protestant-churches-over-undesirable-publisher-oped/",
           "source": "eurasiareview.com",
-          "published": "2026-12-27T04:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Zelenskyy accuses Russia of using ceasefire to inflict pain, warns of possible massive strikes ahead of new year",
-          "url": "http://www.northkoreatimes.com/news/279527120/zelenskyy-accuses-russia-of-using-ceasefire-to-inflict-pain-warns-of-possible-massive-strikes-ahead-of-new-year",
-          "source": "northkoreatimes.com",
           "published": "2026-12-27T04:00:00+00:00"
         },
         {
@@ -72,14 +96,6 @@
           "url": "https://www.thenews.com.pk/latest/1429253-russia-resumes-attacks-on-ukraine-as-christmas-truce-expires",
           "source": "thenews.com.pk",
           "published": "2026-12-27T03:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends \u2013 Ghanamma.com",
-          "url": "https://www.ghanamma.com/2026/12/27/russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends-5/",
-          "source": "ghanamma.com",
-          "published": "2026-12-27T03:30:00+00:00"
         },
         {
           "country": "Russia",
@@ -192,20 +208,20 @@
           "url": "http://www.russiaherald.com/news/279526835/russia-ukraine-exchange-deadly-air-strikes-after-christmas-ceasefire",
           "source": "russiaherald.com",
           "published": "2026-12-27T01:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Legendary Russian military commander canonized",
-          "url": "http://www.russiaherald.com/news/279526841/legendary-russian-military-commander-canonized",
-          "source": "russiaherald.com",
-          "published": "2026-12-27T01:30:00+00:00"
         }
       ]
     },
     "India": {
-      "updated": "2026-12-27T04:02:03.352405+00:00",
+      "updated": "2026-12-27T05:00:29.175973+00:00",
       "articles": [
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Brazilian President Lula aspires to outsize India, China in",
+          "url": "http://www.calcuttanews.net/news/279527129/brazilian-president-lula-aspires-to-outsize-india-china-in-army-support-frames-it-as-democratic-force",
+          "source": "calcuttanews.net",
+          "published": "2026-12-27T04:45:00+00:00"
+        },
         {
           "country": "India",
           "topic": "Economic",
@@ -221,14 +237,6 @@
           "url": "https://www.livelaw.in/job-updates/professor-cum-dean-and-assistant-professor-vacancy-at-the-india-international-institute-of-democracy-and-election-management-iiidem-564154",
           "source": "livelaw.in",
           "published": "2026-12-27T04:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "Brazilian President Lula aspires to outsize India, China in",
-          "url": "http://www.nepalnational.com/news/279527129/brazilian-president-lula-aspires-to-outsize-india-china-in-army-support-frames-it-as-democratic-force",
-          "source": "nepalnational.com",
-          "published": "2026-12-27T03:45:00+00:00"
         },
         {
           "country": "India",
@@ -369,8 +377,16 @@
       ]
     },
     "China": {
-      "updated": "2026-12-27T04:02:03.352405+00:00",
+      "updated": "2026-12-27T05:00:29.175973+00:00",
       "articles": [
+        {
+          "country": "China",
+          "topic": "Political",
+          "title": "Brazilian President Lula aspires to outsize India, China in",
+          "url": "http://www.calcuttanews.net/news/279527129/brazilian-president-lula-aspires-to-outsize-india-china-in-army-support-frames-it-as-democratic-force",
+          "source": "calcuttanews.net",
+          "published": "2026-12-27T04:45:00+00:00"
+        },
         {
           "country": "China",
           "topic": "Political",
@@ -378,14 +394,6 @@
           "url": "https://www.akp.gov.kh/post/detail/390648",
           "source": "akp.gov.kh",
           "published": "2026-12-27T04:00:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Political",
-          "title": "Brazilian President Lula aspires to outsize India, China in",
-          "url": "http://www.nepalnational.com/news/279527129/brazilian-president-lula-aspires-to-outsize-india-china-in-army-support-frames-it-as-democratic-force",
-          "source": "nepalnational.com",
-          "published": "2026-12-27T03:45:00+00:00"
         },
         {
           "country": "China",
@@ -534,7 +542,7 @@
       ]
     },
     "South Africa": {
-      "updated": "2026-12-27T04:02:03.352405+00:00",
+      "updated": "2026-12-27T05:00:29.175973+00:00",
       "articles": [
         {
           "country": "South Africa",
@@ -547,7 +555,7 @@
       ]
     },
     "Egypt": {
-      "updated": "2026-12-27T04:02:03.352405+00:00",
+      "updated": "2026-12-27T05:00:29.175973+00:00",
       "articles": [
         {
           "country": "Egypt",
@@ -568,7 +576,7 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-27T04:02:03.352405+00:00",
+      "updated": "2026-12-27T05:00:29.175973+00:00",
       "articles": [
         {
           "country": "Ethiopia",
@@ -733,7 +741,7 @@
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-27T04:02:03.352405+00:00",
+      "updated": "2026-12-27T05:00:29.175973+00:00",
       "articles": [
         {
           "country": "Indonesia",
@@ -874,8 +882,24 @@
       ]
     },
     "Iran": {
-      "updated": "2026-12-27T04:02:03.352405+00:00",
+      "updated": "2026-12-27T05:00:29.175973+00:00",
       "articles": [
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump Tells Troops Deployed in Iran War They're 'Loving Every Moment of It'",
+          "url": "https://drudge.com/news/296325/trump-tells-troops-deployed-iran-war",
+          "source": "drudge.com",
+          "published": "2026-12-27T04:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran voices solidarity with Cuba, condemns US military threats",
+          "url": "https://aa.com.tr/en/americas/iran-voices-solidarity-with-cuba-condemns-us-military-threats/4172132",
+          "source": "aa.com.tr",
+          "published": "2026-12-27T04:15:00+00:00"
+        },
         {
           "country": "Iran",
           "topic": "Conflict",
@@ -1019,42 +1043,26 @@
           "url": "https://www.aol.co.uk/articles/iranian-military-media-issues-chilling-171900000.html",
           "source": "aol.co.uk",
           "published": "2026-12-26T18:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran War Day 302: Kataib Hezbollah Issues Warnings as Iraqi Military Goes on Alert",
-          "url": "https://www.theamericanconservative.com/iran-war-day-302-kataib-hezbollah-issues-warnings-as-iraqi-military-goes-on-alert/",
-          "source": "theamericanconservative.com",
-          "published": "2026-12-26T18:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Political",
-          "title": "Iranian President receives Azerbaijani presidential aide (PHOTO)",
-          "url": "https://www.trend.az/azerbaijan/4261942.html",
-          "source": "trend.az",
-          "published": "2026-12-26T18:00:00+00:00"
         }
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-27T04:02:03.352405+00:00",
+      "updated": "2026-12-27T05:00:29.175973+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Two killed, 24 injured in Riyadh after Houthi missile attack, says Saudi's DCD",
+          "url": "http://www.calcuttanews.net/news/279527131/two-killed-24-injured-in-riyadh-after-houthi-missile-attack-says-saudi-dcd",
+          "source": "calcuttanews.net",
+          "published": "2026-12-27T04:45:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Political",
           "title": "Houthis say Saudi-led coalition carried out 197 air raids in Sanaa, 11 governorates",
           "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-carried-out-197-air-raids-sanaa-11",
           "source": "middleeasteye.net",
-          "published": "2026-12-27T03:45:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Two killed, 24 injured in Riyadh after Houthi missile attack, says Saudi's DCD",
-          "url": "http://www.austinglobe.com/news/279527131/two-killed-24-injured-in-riyadh-after-houthi-missile-attack-says-saudi-dcd",
-          "source": "austinglobe.com",
           "published": "2026-12-27T03:45:00+00:00"
         },
         {
@@ -1204,7 +1212,7 @@
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-27T04:02:03.352405+00:00",
+      "updated": "2026-12-27T05:00:29.175973+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
