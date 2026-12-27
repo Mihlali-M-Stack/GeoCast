@@ -2,8 +2,16 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-27T08:04:42.005875+00:00",
+      "updated": "2026-12-27T08:56:01.710441+00:00",
       "articles": [
+        {
+          "country": "Brazil",
+          "topic": "Political",
+          "title": "Brazilian President Lula aspires to outsize India, China in",
+          "url": "http://www.indiagazette.com/news/279527129/brazilian-president-lula-aspires-to-outsize-india-china-in-army-support-frames-it-as-democratic-force",
+          "source": "indiagazette.com",
+          "published": "2026-12-27T08:30:00+00:00"
+        },
         {
           "country": "Brazil",
           "topic": "Conflict",
@@ -11,14 +19,6 @@
           "url": "https://www.riotimesonline.com/brazil-arrests-lawyer-over-call-to-attack-lula/",
           "source": "riotimesonline.com",
           "published": "2026-12-27T07:30:00+00:00"
-        },
-        {
-          "country": "Brazil",
-          "topic": "Political",
-          "title": "Brazilian President Lula aspires to outsize India, China in",
-          "url": "http://www.brazilsun.com/news/279527129/brazilian-president-lula-aspires-to-outsize-india-china-in-army-support-frames-it-as-democratic-force",
-          "source": "brazilsun.com",
-          "published": "2026-12-27T06:45:00+00:00"
         },
         {
           "country": "Brazil",
@@ -55,30 +55,62 @@
       ]
     },
     "Russia": {
-      "updated": "2026-12-27T08:04:42.005875+00:00",
+      "updated": "2026-12-27T08:56:01.710441+00:00",
       "articles": [
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "url": "https://www.surinametimes.com/artikel/russia-resumes-strikes-across-ukraine-after-ceasefire-ends",
+          "source": "surinametimes.com",
+          "published": "2026-12-27T08:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia strikes Ukraine energy sites and cargo ship",
+          "url": "https://www.straitstimes.com/world/europe/russia-says-it-struck-cargo-vessel-near-ukraines-odesa",
+          "source": "straitstimes.com",
+          "published": "2026-12-27T08:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends \u2013 Ghanamma.com",
+          "url": "https://www.ghanamma.com/2026/12/27/russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends-5/",
+          "source": "ghanamma.com",
+          "published": "2026-12-27T08:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia Strikes Ukraine's Military and Energy Facilities",
+          "url": "https://sputnikglobe.com/20261227/russia-strikes-ukraines-military-and-energy-facilities-1125309772.html",
+          "source": "sputnikglobe.com",
+          "published": "2026-12-27T08:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine War, Day 1,767: Zelensky Warns of Russia's \"Massive Attack\" Before New Year's Ceasefire",
+          "url": "https://eaworldview.com/2026/12/ukraine-war-zelensky-warns-of-russia-massive-attacks-before-new-years-ceasefire/",
+          "source": "eaworldview.com",
+          "published": "2026-12-27T08:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends \u2013 Ghanamma.com",
+          "url": "https://www.ghanamma.com/2026/12/27/russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends-20/",
+          "source": "ghanamma.com",
+          "published": "2026-12-27T08:30:00+00:00"
+        },
         {
           "country": "Russia",
           "topic": "Conflict",
           "title": "NATO 'running' toward war with Russia - retired US Army officer",
           "url": "http://www.europesun.com/news/279527101/nato-running-toward-war-with-russia-retired-us-army-officer",
           "source": "europesun.com",
-          "published": "2026-12-27T08:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends \u2013 Ghanamma.com",
-          "url": "https://www.ghanamma.com/2026/12/27/russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends-19/",
-          "source": "ghanamma.com",
-          "published": "2026-12-27T08:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends \u2013 Ghanamma.com",
-          "url": "https://www.ghanamma.com/2026/12/27/russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends-4/",
-          "source": "ghanamma.com",
           "published": "2026-12-27T08:15:00+00:00"
         },
         {
@@ -184,44 +216,36 @@
           "url": "https://cyprus-mail.com/2026/12/27/kaliningrad-russias-plan-for-military-buildup-needs-to-be-taken-with-a-pinch-of-salt",
           "source": "cyprus-mail.com",
           "published": "2026-12-27T03:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Finland says it shot down a Russian cruise missile that violated its airspace",
-          "url": "https://www.kake.com/news/national/finland-says-it-shot-down-a-russian-cruise-missile-that-violated-its-airspace/article_e45e0f57-cffd-5bd2-93f0-d4912da89b0d.html",
-          "source": "kake.com",
-          "published": "2026-12-27T03:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Political",
-          "title": "1st LD Writethru: Suspected Russian drone crashes in Poland: defense minister",
-          "url": "http://www.russiaherald.com/news/279526870/1st-ld-writethru-suspected-russian-drone-crashes-in-poland-defense-minister",
-          "source": "russiaherald.com",
-          "published": "2026-12-27T02:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Unmanned object shot down over Finland likely a Russian cruise missile: Finiland President Stubb",
-          "url": "https://www.newdelhitimes.com/unmanned-object-shot-down-over-finland-likely-a-russian-cruise-missile-finiland-president-stubb/",
-          "source": "newdelhitimes.com",
-          "published": "2026-12-27T02:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Ukraine\u2026Russia War\u2026 Morning\u2026Day Number 1,768\u2026Merry Christmas?\u2026Let the Civilian Bombing Resume\u2026",
-          "url": "https://politicaldog101.com/2026/12/ukrainerussia-war-morning-day-number-1768-merry-christmas-let-the-civilian-bombing-resume/comment-page-1/",
-          "source": "politicaldog101.com",
-          "published": "2026-12-27T02:45:00+00:00"
         }
       ]
     },
     "India": {
-      "updated": "2026-12-27T08:04:42.005875+00:00",
+      "updated": "2026-12-27T08:56:01.710441+00:00",
       "articles": [
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India-Bangladesh trade halted at Petrapole border amid Sheikh Hasina's planned return",
+          "url": "https://www.tribuneindia.com/news/india/trade-at-petrapole-border-closed-as-bangladesh-agents-refuse-goods-amid-hasinas-planned-return/",
+          "source": "tribuneindia.com",
+          "published": "2026-12-27T09:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India's economy grows nearly 8%, exports touch USD 860bn: PM lists India's 2026 milestones in Mann Ki Baat",
+          "url": "https://www.tribuneindia.com/news/india/indias-economy-grows-nearly-8-exports-touch-usd-860bn-pm-lists-indias-2026-milestones-in-mann-ki-baat/",
+          "source": "tribuneindia.com",
+          "published": "2026-12-27T09:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Brazilian President Lula aspires to outsize India, China in",
+          "url": "http://www.indiagazette.com/news/279527129/brazilian-president-lula-aspires-to-outsize-india-china-in-army-support-frames-it-as-democratic-force",
+          "source": "indiagazette.com",
+          "published": "2026-12-27T08:30:00+00:00"
+        },
         {
           "country": "India",
           "topic": "Cyber",
@@ -237,14 +261,6 @@
           "url": "https://tribune.com.pk/story/2647540/trade-curbs-on-india-questioned",
           "source": "tribune.com.pk",
           "published": "2026-12-27T07:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "Brazilian President Lula aspires to outsize India, China in",
-          "url": "http://www.brazilsun.com/news/279527129/brazilian-president-lula-aspires-to-outsize-india-china-in-army-support-frames-it-as-democratic-force",
-          "source": "brazilsun.com",
-          "published": "2026-12-27T06:45:00+00:00"
         },
         {
           "country": "India",
@@ -365,28 +381,28 @@
           "url": "http://thepeninsulaqatar.com/article/26/12/2026/cybersecurity-incident-disrupts-indian-local-government-websites",
           "source": "thepeninsulaqatar.com",
           "published": "2026-12-26T21:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "BJP-Akali alliance secures majority in Chandigarh MC elections winning 18 seats \u2013 The Indian Awaaz",
-          "url": "https://theindianawaaz.com/bjp-akali-alliance-secures-majority-in-chandigarh-mc-elections-winning-18-seats/",
-          "source": "theindianawaaz.com",
-          "published": "2026-12-26T21:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "President Murmu confers Rashtriya Bal Puraskar on 22 children \u2013 The Indian Awaaz",
-          "url": "https://theindianawaaz.com/president-murmu-confers-rashtriya-bal-puraskar-on-22-children/",
-          "source": "theindianawaaz.com",
-          "published": "2026-12-26T21:30:00+00:00"
         }
       ]
     },
     "China": {
-      "updated": "2026-12-27T08:04:42.005875+00:00",
+      "updated": "2026-12-27T08:56:01.710441+00:00",
       "articles": [
+        {
+          "country": "China",
+          "topic": "Cyber",
+          "title": "AI-powered hack hits over 50 Chinese payment firms: Report",
+          "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096",
+          "source": "channelnewsasia.com",
+          "published": "2026-12-27T09:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Political",
+          "title": "Brazilian President Lula aspires to outsize India, China in",
+          "url": "http://www.indiagazette.com/news/279527129/brazilian-president-lula-aspires-to-outsize-india-china-in-army-support-frames-it-as-democratic-force",
+          "source": "indiagazette.com",
+          "published": "2026-12-27T08:30:00+00:00"
+        },
         {
           "country": "China",
           "topic": "Cyber",
@@ -410,22 +426,6 @@
           "url": "http://eng.chinamil.com.cn/2025xb/M_251449/V_251467/16507908.html",
           "source": "chinamil.com.cn",
           "published": "2026-12-27T08:00:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Cyber",
-          "title": "AI-powered hack hits over 50 Chinese payment firms: report",
-          "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/ai-powered-hack-hits-over-50-chinese-payment-firms-report",
-          "source": "businesstimes.com.sg",
-          "published": "2026-12-27T07:30:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Political",
-          "title": "Brazilian President Lula aspires to outsize India, China in",
-          "url": "http://www.brazilsun.com/news/279527129/brazilian-president-lula-aspires-to-outsize-india-china-in-army-support-frames-it-as-democratic-force",
-          "source": "brazilsun.com",
-          "published": "2026-12-27T06:45:00+00:00"
         },
         {
           "country": "China",
@@ -550,7 +550,7 @@
       ]
     },
     "South Africa": {
-      "updated": "2026-12-27T08:04:42.005875+00:00",
+      "updated": "2026-12-27T08:56:01.710441+00:00",
       "articles": [
         {
           "country": "South Africa",
@@ -571,7 +571,7 @@
       ]
     },
     "Egypt": {
-      "updated": "2026-12-27T08:04:42.005875+00:00",
+      "updated": "2026-12-27T08:56:01.710441+00:00",
       "articles": [
         {
           "country": "Egypt",
@@ -592,7 +592,7 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-27T08:04:42.005875+00:00",
+      "updated": "2026-12-27T08:56:01.710441+00:00",
       "articles": [
         {
           "country": "Ethiopia",
@@ -757,7 +757,7 @@
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-27T08:04:42.005875+00:00",
+      "updated": "2026-12-27T08:56:01.710441+00:00",
       "articles": [
         {
           "country": "Indonesia",
@@ -922,8 +922,32 @@
       ]
     },
     "Iran": {
-      "updated": "2026-12-27T08:04:42.005875+00:00",
+      "updated": "2026-12-27T08:56:01.710441+00:00",
       "articles": [
+        {
+          "country": "Iran",
+          "topic": "Political",
+          "title": "A Year ago, Protests rocked Iran \u2013 despite a Turbulent 12 months, Islamic Republic exudes Control",
+          "url": "https://www.juancole.com/2026/12/protests-turbulent-republic.html",
+          "source": "juancole.com",
+          "published": "2026-12-27T08:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Political",
+          "title": "Iran president says electricity supply to Afghanistan could be discussed in water talks | Ariana News",
+          "url": "https://www.ariananews.af/iran-president-says-electricity-supply-to-afghanistan-could-be-discussed-in-water-talks/",
+          "source": "ariananews.af",
+          "published": "2026-12-27T08:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US War on Iran, Day 303: Israel Assassinates Senior Hezbollah Commander Near Beirut",
+          "url": "https://eaworldview.com/2026/12/us-war-on-iran-beirut-israel-assassinates-senior-hezbollah-commander/",
+          "source": "eaworldview.com",
+          "published": "2026-12-27T08:30:00+00:00"
+        },
         {
           "country": "Iran",
           "topic": "Conflict",
@@ -1059,36 +1083,28 @@
           "url": "https://redstate.com/nick-arama/2026/12/26/trouble-in-iraq-threat-to-us-embassy-n2210916",
           "source": "redstate.com",
           "published": "2026-12-26T21:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran Threatens to Reduce American AI Assets in the Persian Gulf to 'Ashes' If Trump Strikes Again",
-          "url": "https://redstate.com/wardclark/2026/12/26/iran-threatens-to-burn-americas-gulf-ai-infrastructure-if-trump-strikes-again-n2210909",
-          "source": "redstate.com",
-          "published": "2026-12-26T21:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran must end state of neither war nor peace urgently: Ghalibaf",
-          "url": "https://www.samaa.tv/2087362942-iran-must-end-state-of-neither-war-nor-peace-urgently-ghalibaf",
-          "source": "samaa.tv",
-          "published": "2026-12-26T21:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "How the Iran war reshaped Gulf economies in 2026",
-          "url": "https://www.al-monitor.com/originals/2026/12/how-iran-war-reshaped-gulf-economies-2026",
-          "source": "al-monitor.com",
-          "published": "2026-12-26T20:00:00+00:00"
         }
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-27T08:04:42.005875+00:00",
+      "updated": "2026-12-27T08:56:01.710441+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Houthis' Missile Kills 2 in Riyadh, as their Troops advance on Taiz: Saudi Setbacks",
+          "url": "https://www.juancole.com/2026/12/houthis-missile-setbacks.html",
+          "source": "juancole.com",
+          "published": "2026-12-27T08:45:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Two killed, 24 injured in Riyadh after Houthi missile attack, says Saudi's DCD",
+          "url": "http://www.indiagazette.com/news/279527131/two-killed-24-injured-in-riyadh-after-houthi-missile-attack-says-saudi-dcd",
+          "source": "indiagazette.com",
+          "published": "2026-12-27T08:30:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Economic",
@@ -1136,14 +1152,6 @@
           "url": "https://www.samaa.tv/2087362946-pakistan-condemns-houthi-attack-on-riyadh-reaffirms-solidarity-with-saudi-arabia",
           "source": "samaa.tv",
           "published": "2026-12-27T06:45:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Two killed, 24 injured in Riyadh after Houthi missile attack, says Saudi's DCD",
-          "url": "http://www.russiaherald.com/news/279527131/two-killed-24-injured-in-riyadh-after-houthi-missile-attack-says-saudi-dcd",
-          "source": "russiaherald.com",
-          "published": "2026-12-27T06:30:00+00:00"
         },
         {
           "country": "Saudi Arabia",
@@ -1240,19 +1248,11 @@
           "url": "https://localnews8.com/news/national-world/cnn-world/2026/12/26/two-women-killed-from-intercepted-houthi-missile-over-riyadh-region-saudi-arabia-says/",
           "source": "localnews8.com",
           "published": "2026-12-26T22:45:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Houthi missile debris kills 2 in Saudi capital",
-          "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/27/houthi-missile-debris-kills-2-in-saudi-capital",
-          "source": "freemalaysiatoday.com",
-          "published": "2026-12-26T22:30:00+00:00"
         }
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-27T08:04:42.005875+00:00",
+      "updated": "2026-12-27T08:56:01.710441+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
