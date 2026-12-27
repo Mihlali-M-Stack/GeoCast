@@ -2,7 +2,7 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-27T13:03:38.100353+00:00",
+      "updated": "2026-12-27T13:55:12.142393+00:00",
       "articles": [
         {
           "country": "Brazil",
@@ -47,23 +47,103 @@
       ]
     },
     "Russia": {
-      "updated": "2026-12-27T13:03:38.100353+00:00",
+      "updated": "2026-12-27T13:55:12.142393+00:00",
       "articles": [
         {
           "country": "Russia",
-          "topic": "Political",
-          "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
-          "url": "https://www.asiaone.com/world/drone-crashed-southeastern-poland-was-likely-russian-polish-minister-says",
-          "source": "asiaone.com",
-          "published": "2026-12-27T12:15:00+00:00"
+          "topic": "Conflict",
+          "title": "Zelenskyy says 4 killed, 12 injured in Russian strikes on Ukraine",
+          "url": "https://aa.com.tr/en/russia-ukraine-war/zelenskyy-says-4-killed-12-injured-in-russian-strikes-on-ukraine/4172378",
+          "source": "aa.com.tr",
+          "published": "2026-12-27T14:00:00+00:00"
         },
         {
           "country": "Russia",
           "topic": "Conflict",
           "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
-          "url": "http://www.goskagit.com/news/world/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article_a2c637ee-9975-51b0-9ebd-90c3f826eee0.html",
-          "source": "goskagit.com",
-          "published": "2026-12-27T12:15:00+00:00"
+          "url": "https://www.wpbf.com/article/russia-drone-crash-southeastern-poland/74797767",
+          "source": "wpbf.com",
+          "published": "2026-12-27T14:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
+          "url": "https://www.burytimes.co.uk/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
+          "source": "burytimes.co.uk",
+          "published": "2026-12-27T14:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Zelenskyy says Russia strikes Ukraine energy infrastructure, 4 killed",
+          "url": "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response",
+          "source": "foxnews.com",
+          "published": "2026-12-27T13:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian defector says Putin's troops fight for money, fear not patriotism",
+          "url": "https://www.foxnews.com/politics/russian-soldier-defected-ukraine-reveals-putin-troops-keep-fighting-despite-heavy-casualties",
+          "source": "foxnews.com",
+          "published": "2026-12-27T13:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "US Embassy praises Finland's response to suspected Russian missile violation",
+          "url": "https://article.wn.com/view/2026/12/27/US_Embassy_praises_Finlands_response_to_suspected_Russian_mi/",
+          "source": "wn.com",
+          "published": "2026-12-27T13:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
+          "url": "https://naharnet.com/stories/en/324663-russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends",
+          "source": "naharnet.com",
+          "published": "2026-12-27T13:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
+          "url": "https://naharnet.com/stories/en/324635-russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire",
+          "source": "naharnet.com",
+          "published": "2026-12-27T13:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "British flights hit by suspected Russian GPS spoofing attacks",
+          "url": "https://www.lbc.co.uk/article/russia-hack-gps-uk-flights-5HjdpxB_2/",
+          "source": "lbc.co.uk",
+          "published": "2026-12-27T13:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Zelensky warns of more Russian attacks after strikes on Kyiv leave swaths without water and power",
+          "url": "https://krdo.com/news/national-world/cnn-world/2026/12/27/russian-missiles-and-drones-pummel-ukraine-as-christmas-truce-ends/",
+          "source": "krdo.com",
+          "published": "2026-12-27T12:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Political",
+          "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
+          "url": "https://www.wboc.com/news/international/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says/article_12d02a5b-7e95-593a-860c-f23adc995f76.html",
+          "source": "wboc.com",
+          "published": "2026-12-27T12:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Zelensky warns of Russian strikes before New Year",
+          "url": "https://www.hurriyetdailynews.com/zelensky-warns-of-russian-strikes-before-new-year-231065",
+          "source": "hurriyetdailynews.com",
+          "published": "2026-12-27T12:30:00+00:00"
         },
         {
           "country": "Russia",
@@ -284,8 +364,80 @@
       ]
     },
     "India": {
-      "updated": "2026-12-27T13:03:38.100353+00:00",
+      "updated": "2026-12-27T13:55:12.142393+00:00",
       "articles": [
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India's economy grew nearly 8% despite global challenges: PM Modi",
+          "url": "http://www.calcuttanews.net/news/279527723/india-economy-grew-nearly-8-despite-global-challenges-pm-modi",
+          "source": "calcuttanews.net",
+          "published": "2026-12-27T13:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India-Bangladesh border trade halted amid Hasina's return",
+          "url": "https://www.rediff.com/news/report/india-bangladesh-border-trade-halted-amid-hasinas-return/20261227.htm",
+          "source": "rediff.com",
+          "published": "2026-12-27T13:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "M2.7 earthquake strikes near Bunjwah, India",
+          "url": "https://cedarnews.net/newstasks/1351994/m2-7-earthquake-strikes-near-bunjwah-india/",
+          "source": "cedarnews.net",
+          "published": "2026-12-27T13:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "A Bollywood war film about an India-China clash that cannot even mention 'China'",
+          "url": "https://www.straitstimes.com/asia/south-asia/from-anti-china-to-anti-war-a-bollywood-film-caught-in-india-china-geopolitical-complexity",
+          "source": "straitstimes.com",
+          "published": "2026-12-27T13:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "M4.3 earthquake strikes near Bunjwah, India",
+          "url": "https://cedarnews.net/newstasks/1351922/m4-3-earthquake-strikes-near-bunjwah-india/",
+          "source": "cedarnews.net",
+          "published": "2026-12-27T13:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "India is world's top milk producer: Minister Rajiv Ranjan Singh",
+          "url": "https://www.prokerala.com/news/articles/a1854179.html",
+          "source": "prokerala.com",
+          "published": "2026-12-27T13:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "Polymer currency push in India offers opportunity to boost self-reliance: Report",
+          "url": "https://ianslive.in/polymer-currency-push-in-india-offers-opportunity-to-boost-self-reliance-report--20261227161814",
+          "source": "ianslive.in",
+          "published": "2026-12-27T13:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India-Bangladesh border trade halted amid Hasina's return | Rediff-TV",
+          "url": "https://tv.rediff.com/news/indiabangladesh-border-trade-halted-amid-hasinas-return/420324",
+          "source": "rediff.com",
+          "published": "2026-12-27T12:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India's exports may sustain growth momentum in FY27 as trade agreements widen market access: Govt",
+          "url": "http://www.newzealandstar.com/news/279527708/india-exports-may-sustain-growth-momentum-in-fy27-as-trade-agreements-widen-market-access-govt",
+          "source": "newzealandstar.com",
+          "published": "2026-12-27T12:30:00+00:00"
+        },
         {
           "country": "India",
           "topic": "Conflict",
@@ -297,25 +449,9 @@
         {
           "country": "India",
           "topic": "Economic",
-          "title": "Polymer currency push in India offers opportunity to boost self-reliance: Report",
-          "url": "https://www.prokerala.com/news/articles/a1854146.html",
-          "source": "prokerala.com",
-          "published": "2026-12-27T12:15:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
           "title": "The Jackfruit Economy: An Underexplored Opportunity for India and Sri Lanka \u2013 Lanka Business Online",
           "url": "https://www.lankabusinessonline.com/2026/12/27/the-jackfruit-economy-an-underexplored-opportunity-for-india-and-sri-lanka/",
           "source": "lankabusinessonline.com",
-          "published": "2026-12-27T12:15:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "India's economy grew nearly 8% despite global challenges: PM Modi",
-          "url": "http://www.asiabulletin.com/news/279527723/india-economy-grew-nearly-8-despite-global-challenges-pm-modi",
-          "source": "asiabulletin.com",
           "published": "2026-12-27T12:15:00+00:00"
         },
         {
@@ -505,8 +641,88 @@
       ]
     },
     "China": {
-      "updated": "2026-12-27T13:03:38.100353+00:00",
+      "updated": "2026-12-27T13:55:12.142393+00:00",
       "articles": [
+        {
+          "country": "China",
+          "topic": "Cyber",
+          "title": "China to Japan: Hackers widen cyberattacks across Asia over holiday weekend",
+          "url": "https://www.business-standard.com/world-news/china-to-japan-hackers-widen-cyberattacks-across-asia-over-holiday-weekend-126122700375_1.html",
+          "source": "business-standard.com",
+          "published": "2026-12-27T14:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China completes trade barrier investigations into U.S. actions, conclusions to be released at appropriate time: commerce ministry-Xinhua",
+          "url": "https://english.news.cn/20261227/3324503a29094c1895f266e0c974cb88/c.html",
+          "source": "english.news.cn",
+          "published": "2026-12-27T14:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China completes trade barrier investigations into U.S. actions, conclusions to be released at appropriate time: commerce ministry",
+          "url": "http://www.bignewsnetwork.com/news/279527828/china-completes-trade-barrier-investigations-into-us-actions-conclusions-to-be-released-at-appropriate-time-commerce-ministry",
+          "source": "bignewsnetwork.com",
+          "published": "2026-12-27T13:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China completes US trade barrier probes, holds back findings",
+          "url": "https://www.thehindubusinessline.com/news/world/china-completes-us-trade-barrier-probes-holds-back-findings/article71861684.ece",
+          "source": "thehindubusinessline.com",
+          "published": "2026-12-27T13:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China completes US trade barrier probes without findings after truce extension",
+          "url": "https://www.thenews.com.pk/latest/1429300-china-completes-us-trade-barrier-probes-without-findings-after-truce-extension",
+          "source": "thenews.com.pk",
+          "published": "2026-12-27T13:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "A Bollywood war film about an India-China clash that cannot even mention 'China'",
+          "url": "https://www.straitstimes.com/asia/south-asia/from-anti-china-to-anti-war-a-bollywood-film-caught-in-india-china-geopolitical-complexity",
+          "source": "straitstimes.com",
+          "published": "2026-12-27T13:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China finishes U.S. trade probes, but the findings stay under wraps \u00b7 Digg",
+          "url": "https://digg.com/world-business/2us25tct",
+          "source": "digg.com",
+          "published": "2026-12-27T13:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China completes US trade barrier probes | The Straits Times",
+          "url": "https://www.straitstimes.com/world/united-states/china-completes-us-trade-barrier-probes-holds-back-findings",
+          "source": "straitstimes.com",
+          "published": "2026-12-27T13:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China completes probes into US trade barriers, keeps findings under wraps as tensions over AI chips continue",
+          "url": "https://www.hindustantimes.com/world-news/us-news/china-completes-probes-into-us-trade-barriers-keeps-findings-under-wraps-as-tensions-over-ai-chips-continue-101798367322604.html",
+          "source": "hindustantimes.com",
+          "published": "2026-12-27T12:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Cyber",
+          "title": "China AI cyberattacks hit over 50 payment firms, one company loses millions of yuan in reported breach",
+          "url": "https://www.hindustantimes.com/world-news/us-news/china-ai-cyberattacks-hit-over-50-payment-firms-one-company-loses-millions-of-yuan-in-reported-breach-101798366567529.html",
+          "source": "hindustantimes.com",
+          "published": "2026-12-27T12:30:00+00:00"
+        },
         {
           "country": "China",
           "topic": "Cyber",
@@ -538,14 +754,6 @@
           "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-completes-us-trade-barrier-probes",
           "source": "freemalaysiatoday.com",
           "published": "2026-12-27T12:00:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Economic",
-          "title": "China Completes US Trade Barrier Probes, Holds Back Findings",
-          "url": "https://english.aawsat.com/business/5357314-china-completes-us-trade-barrier-probes-holds-back-findings",
-          "source": "aawsat.com",
-          "published": "2026-12-27T11:45:00+00:00"
         },
         {
           "country": "China",
@@ -742,8 +950,16 @@
       ]
     },
     "South Africa": {
-      "updated": "2026-12-27T13:03:38.100353+00:00",
+      "updated": "2026-12-27T13:55:12.142393+00:00",
       "articles": [
+        {
+          "country": "South Africa",
+          "topic": "Climate",
+          "title": "Floods and Their Impact on Parks in South Africa",
+          "url": "https://www.citizen.co.za/news/kruger-national-park-still-afloat-after-disaster-floods-and-packed-this-festive-season/",
+          "source": "citizen.co.za",
+          "published": "2026-12-27T14:00:00+00:00"
+        },
         {
           "country": "South Africa",
           "topic": "Political",
@@ -759,19 +975,11 @@
           "url": "https://www.citizen.co.za/news/opinion/why-government-should-start-giving-south-africans-gifts/",
           "source": "citizen.co.za",
           "published": "2026-12-27T07:15:00+00:00"
-        },
-        {
-          "country": "South Africa",
-          "topic": "Conflict",
-          "title": "England's pace attack put South African batsmen on backfoot \u2013 The Frontier Post",
-          "url": "https://thefrontierpost.com/englands-pace-attack-put-south-african-batsmen-on-backfoot/",
-          "source": "thefrontierpost.com",
-          "published": "2026-12-26T13:15:00+00:00"
         }
       ]
     },
     "Egypt": {
-      "updated": "2026-12-27T13:03:38.100353+00:00",
+      "updated": "2026-12-27T13:55:12.142393+00:00",
       "articles": [
         {
           "country": "Egypt",
@@ -800,8 +1008,24 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-27T13:03:38.100353+00:00",
+      "updated": "2026-12-27T13:55:12.142393+00:00",
       "articles": [
+        {
+          "country": "Ethiopia",
+          "topic": "Conflict",
+          "title": "Sudanese army says it destroyed RSF military vehicles near Ethiopian border",
+          "url": "https://aa.com.tr/en/africa/-sudanese-army-says-it-destroyed-rsf-military-vehicles-near-ethiopian-border/4172413",
+          "source": "aa.com.tr",
+          "published": "2026-12-27T14:00:00+00:00"
+        },
+        {
+          "country": "Ethiopia",
+          "topic": "Conflict",
+          "title": "France's Macron urges end to Sudan war after talks with Ethiopia's Abiy",
+          "url": "https://www.radiotamazuj.org/en/news/article/frances-macron-urges-end-to-sudan-war-after-talks-with-ethiopias-abiy",
+          "source": "radiotamazuj.org",
+          "published": "2026-12-27T13:15:00+00:00"
+        },
         {
           "country": "Ethiopia",
           "topic": "Conflict",
@@ -913,28 +1137,28 @@
           "url": "https://www.arabnews.com/middle-east/ethiopia-rejects-sudans-accusations-of-supporting-rsf-attacks-3017851",
           "source": "arabnews.com",
           "published": "2026-12-26T14:15:00+00:00"
-        },
-        {
-          "country": "Ethiopia",
-          "topic": "Conflict",
-          "title": "Sudan calls alleged Ethiopian \"aggression\" through RSF \"declaration of war\"-Xinhua",
-          "url": "https://english.news.cn/africa/20261226/f063eb63925b4e8db338c9e2f08d1c0f/c.html",
-          "source": "english.news.cn",
-          "published": "2026-12-26T13:45:00+00:00"
-        },
-        {
-          "country": "Ethiopia",
-          "topic": "Conflict",
-          "title": "Ethiopia rejects Sudan's accusations of supporting RSF attacks",
-          "url": "https://www.thehindu.com/news/international/ethiopia-rejects-sudans-accusations-of-supporting-rsf-attacks/article71859110.ece",
-          "source": "thehindu.com",
-          "published": "2026-12-26T13:15:00+00:00"
         }
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-27T13:03:38.100353+00:00",
+      "updated": "2026-12-27T13:55:12.142393+00:00",
       "articles": [
+        {
+          "country": "Indonesia",
+          "topic": "Conflict",
+          "title": "M3.6 earthquake strikes near MOLUCCA SEA, Indonesia",
+          "url": "https://cedarnews.net/newstasks/1352193/m3-6-earthquake-strikes-near-molucca-sea-indonesia/",
+          "source": "cedarnews.net",
+          "published": "2026-12-27T14:00:00+00:00"
+        },
+        {
+          "country": "Indonesia",
+          "topic": "Conflict",
+          "title": "M3.3 earthquake strikes near Lembar, Indonesia",
+          "url": "https://cedarnews.net/newstasks/1351741/m3-3-earthquake-strikes-near-lembar-indonesia/",
+          "source": "cedarnews.net",
+          "published": "2026-12-27T12:30:00+00:00"
+        },
         {
           "country": "Indonesia",
           "topic": "Conflict",
@@ -1098,8 +1322,64 @@
       ]
     },
     "Iran": {
-      "updated": "2026-12-27T13:03:38.100353+00:00",
+      "updated": "2026-12-27T13:55:12.142393+00:00",
       "articles": [
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Air Force officer charged over bets on Iran strikes",
+          "url": "https://www.israelnationalnews.com/flashes/701637",
+          "source": "israelnationalnews.com",
+          "published": "2026-12-27T14:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran boosts military spending as war squeezes finances",
+          "url": "https://www.examiner.com.au/story/9414327/iran-boosts-military-spending-as-war-squeezes-finances/",
+          "source": "examiner.com.au",
+          "published": "2026-12-27T13:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "1 Year Later: How A Deadly Crackdown and US War Ended Iran's Nationwide Protests",
+          "url": "https://eaworldview.com/2026/12/1-year-after-irans-nationwide-protests/",
+          "source": "eaworldview.com",
+          "published": "2026-12-27T13:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Political",
+          "title": "Macron calls on Iranian president to stop 'hostile actions' against France",
+          "url": "https://naharnet.com/stories/en/324660-macron-calls-on-iranian-president-to-stop-hostile-actions-against-france",
+          "source": "naharnet.com",
+          "published": "2026-12-27T13:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran prioritises military spending as war squeezes finances",
+          "url": "https://www.thestar.com.my/news/world/2026/12/27/iran-prioritises-military-spending-as-war-squeezes-finances",
+          "source": "thestar.com.my",
+          "published": "2026-12-27T13:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Gulf states face costly fallout after backing Trump amid Iran war: Report",
+          "url": "https://www.hindustantimes.com/world-news/us-news/gulf-states-face-costly-fallout-after-backing-trump-amid-iran-war-report-101798363556851.html",
+          "source": "hindustantimes.com",
+          "published": "2026-12-27T12:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "'You think things can't get worse': Iran's civilians endure tumultuous year | US-Israel war on Iran News",
+          "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year",
+          "source": "aljazeera.com",
+          "published": "2026-12-27T12:30:00+00:00"
+        },
         {
           "country": "Iran",
           "topic": "Conflict",
@@ -1327,8 +1607,16 @@
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-27T13:03:38.100353+00:00",
+      "updated": "2026-12-27T13:55:12.142393+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Political",
+          "title": "Saudi-led coalition says it 'dealt with' 4 ships smuggling supplies to Houthis",
+          "url": "https://article.wn.com/view/2026/12/27/Saudiled_coalition_says_it_dealt_with_4_ships_smuggling_supp/",
+          "source": "wn.com",
+          "published": "2026-12-27T13:30:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Conflict",
@@ -1532,7 +1820,7 @@
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-27T13:03:38.100353+00:00",
+      "updated": "2026-12-27T13:55:12.142393+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
@@ -1573,14 +1861,6 @@
           "url": "https://gulfnews.com/uae/government/uae-urges-government-and-private-entities-to-be-on-high-alert-against-cyberattacks-1.500796438",
           "source": "gulfnews.com",
           "published": "2026-12-26T18:30:00+00:00"
-        },
-        {
-          "country": "United Arab Emirates",
-          "topic": "Conflict",
-          "title": "Qatar takes Iran LNG tanker strike to UN as IRGC threatens UAE",
-          "url": "https://www.bankingnews.gr/diethni/articles/919297/qatar-takes-iran-lng-tanker-strike-to-un-as-irgc-threatens-uae",
-          "source": "bankingnews.gr",
-          "published": "2026-12-26T13:45:00+00:00"
         }
       ]
     }
