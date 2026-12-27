@@ -2,8 +2,16 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-27T07:13:20.362044+00:00",
+      "updated": "2026-12-27T08:04:42.005875+00:00",
       "articles": [
+        {
+          "country": "Brazil",
+          "topic": "Conflict",
+          "title": "Brazil Arrests Lawyer Over Lula Attack Call",
+          "url": "https://www.riotimesonline.com/brazil-arrests-lawyer-over-call-to-attack-lula/",
+          "source": "riotimesonline.com",
+          "published": "2026-12-27T07:30:00+00:00"
+        },
         {
           "country": "Brazil",
           "topic": "Political",
@@ -47,8 +55,32 @@
       ]
     },
     "Russia": {
-      "updated": "2026-12-27T07:13:20.362044+00:00",
+      "updated": "2026-12-27T08:04:42.005875+00:00",
       "articles": [
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "NATO 'running' toward war with Russia - retired US Army officer",
+          "url": "http://www.europesun.com/news/279527101/nato-running-toward-war-with-russia-retired-us-army-officer",
+          "source": "europesun.com",
+          "published": "2026-12-27T08:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends \u2013 Ghanamma.com",
+          "url": "https://www.ghanamma.com/2026/12/27/russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends-19/",
+          "source": "ghanamma.com",
+          "published": "2026-12-27T08:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends \u2013 Ghanamma.com",
+          "url": "https://www.ghanamma.com/2026/12/27/russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends-4/",
+          "source": "ghanamma.com",
+          "published": "2026-12-27T08:15:00+00:00"
+        },
         {
           "country": "Russia",
           "topic": "Conflict",
@@ -56,14 +88,6 @@
           "url": "https://politicaldog101.com/2026/12/ukrainerussia-war-early-morning-day-number-1769-post-1st-ceasefire-russian-attacks/",
           "source": "politicaldog101.com",
           "published": "2026-12-27T07:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends \u2013 Ghanamma.com",
-          "url": "https://www.ghanamma.com/2026/12/27/russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends-15/",
-          "source": "ghanamma.com",
-          "published": "2026-12-27T07:00:00+00:00"
         },
         {
           "country": "Russia",
@@ -92,14 +116,6 @@
         {
           "country": "Russia",
           "topic": "Conflict",
-          "title": "NATO 'running' toward war with Russia - retired US Army officer",
-          "url": "http://www.heraldglobe.com/news/279527101/nato-running-toward-war-with-russia-retired-us-army-officer",
-          "source": "heraldglobe.com",
-          "published": "2026-12-27T06:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
           "title": "Russia pounds Ukraine with missiles shortly after Christmas ceasefire ends",
           "url": "https://www.business-standard.com/world-news/russia-pounds-ukraine-with-missiles-shortly-after-christmas-ceasefire-ends-126122700115_1.html",
           "source": "business-standard.com",
@@ -111,14 +127,6 @@
           "title": "Zelensky warns of Russia strikes before New Year as thousands without heating in Kyiv",
           "url": "https://www.philstar.com/world/2026/12/27/2579406/zelensky-warns-russia-strikes-new-year-thousands-without-heating-kyiv",
           "source": "philstar.com",
-          "published": "2026-12-27T05:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends \u2013 Ghanamma.com",
-          "url": "https://www.ghanamma.com/2026/12/27/russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends-3/",
-          "source": "ghanamma.com",
           "published": "2026-12-27T05:30:00+00:00"
         },
         {
@@ -212,8 +220,16 @@
       ]
     },
     "India": {
-      "updated": "2026-12-27T07:13:20.362044+00:00",
+      "updated": "2026-12-27T08:04:42.005875+00:00",
       "articles": [
+        {
+          "country": "India",
+          "topic": "Cyber",
+          "title": "Cybersecurity In India: AI-Driven Threats And Government's Response",
+          "url": "https://www.rediff.com/business/report/ai-driven-cyberattacks-hit-india-in-2026-govt-tightens-rules/20261227.htm",
+          "source": "rediff.com",
+          "published": "2026-12-27T08:15:00+00:00"
+        },
         {
           "country": "India",
           "topic": "Economic",
@@ -365,20 +381,44 @@
           "url": "https://theindianawaaz.com/president-murmu-confers-rashtriya-bal-puraskar-on-22-children/",
           "source": "theindianawaaz.com",
           "published": "2026-12-26T21:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "Christmas 2026: Churches Attacked, Christians Harassed Across India",
-          "url": "https://www.outlookindia.com/national/christmas-2026-attacks-on-christians-india",
-          "source": "outlookindia.com",
-          "published": "2026-12-26T21:15:00+00:00"
         }
       ]
     },
     "China": {
-      "updated": "2026-12-27T07:13:20.362044+00:00",
+      "updated": "2026-12-27T08:04:42.005875+00:00",
       "articles": [
+        {
+          "country": "China",
+          "topic": "Cyber",
+          "title": "Chinese payment firms get hit with AI cyberattack",
+          "url": "https://www.thenews.com.pk/latest/1429268-chinese-payment-firms-get-hit-with-ai-cyberattack",
+          "source": "thenews.com.pk",
+          "published": "2026-12-27T08:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Cyber",
+          "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+          "url": "https://www.asiaone.com/digital/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+          "source": "asiaone.com",
+          "published": "2026-12-27T08:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "Naval Aviation Troops Sharpen Skills   - China Military",
+          "url": "http://eng.chinamil.com.cn/2025xb/M_251449/V_251467/16507908.html",
+          "source": "chinamil.com.cn",
+          "published": "2026-12-27T08:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Cyber",
+          "title": "AI-powered hack hits over 50 Chinese payment firms: report",
+          "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/ai-powered-hack-hits-over-50-chinese-payment-firms-report",
+          "source": "businesstimes.com.sg",
+          "published": "2026-12-27T07:30:00+00:00"
+        },
         {
           "country": "China",
           "topic": "Political",
@@ -506,43 +546,11 @@
           "url": "https://www.theyeshivaworld.com/news/liveblogs/live-blog/2641658/diamond-disruption-china-floods-global-market-with-lab-grown-stones-at-a-tenth-of-natural-diamond-prices.html",
           "source": "theyeshivaworld.com",
           "published": "2026-12-27T00:00:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Economic",
-          "title": "China-BRI trade rises 19.4pc to 25.5 trillion yuan, with CPE",
-          "url": "https://www.pakistantoday.com.pk/2026/12/27/china-bri-trade-surges-194pc-to-255tr-yuan-opening-new-avenues-for-pakistan",
-          "source": "pakistantoday.com.pk",
-          "published": "2026-12-26T21:45:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Conflict",
-          "title": "Myanmar's military-backed leader to visit China ahead of peace conference",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/myanmar039s-military-backed-leader-to-visit-china-ahead-of-peace-conference",
-          "source": "thestar.com.my",
-          "published": "2026-12-26T21:30:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Conflict",
-          "title": "Cuba's Cobalt Reserves Fuel Marjorie Taylor Greene's Theory That AI Race With China Is Driving Trump's Military Posture",
-          "url": "https://www.foreignpolicyjournal.com/2026/12/26/cubas-cobalt-reserves-fuel-marjorie-taylor-greenes-theory-that-ai-race-with-china-is-driving-trumps-military-posture/",
-          "source": "foreignpolicyjournal.com",
-          "published": "2026-12-26T20:15:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Economic",
-          "title": "Kazakhstan builds a new road link to strengthen China-Europe trade",
-          "url": "https://tert.am/en/news/2026/12/26/Kazakhstan/4295490",
-          "source": "tert.am",
-          "published": "2026-12-26T20:00:00+00:00"
         }
       ]
     },
     "South Africa": {
-      "updated": "2026-12-27T07:13:20.362044+00:00",
+      "updated": "2026-12-27T08:04:42.005875+00:00",
       "articles": [
         {
           "country": "South Africa",
@@ -563,7 +571,7 @@
       ]
     },
     "Egypt": {
-      "updated": "2026-12-27T07:13:20.362044+00:00",
+      "updated": "2026-12-27T08:04:42.005875+00:00",
       "articles": [
         {
           "country": "Egypt",
@@ -584,7 +592,7 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-27T07:13:20.362044+00:00",
+      "updated": "2026-12-27T08:04:42.005875+00:00",
       "articles": [
         {
           "country": "Ethiopia",
@@ -749,8 +757,16 @@
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-27T07:13:20.362044+00:00",
+      "updated": "2026-12-27T08:04:42.005875+00:00",
       "articles": [
+        {
+          "country": "Indonesia",
+          "topic": "Conflict",
+          "title": "M3.7 earthquake strikes near Pelabuhanratu, Indonesia",
+          "url": "https://cedarnews.net/newstasks/1350558/m3-7-earthquake-strikes-near-pelabuhanratu-indonesia/",
+          "source": "cedarnews.net",
+          "published": "2026-12-27T08:00:00+00:00"
+        },
         {
           "country": "Indonesia",
           "topic": "Conflict",
@@ -902,20 +918,36 @@
           "url": "https://www.indonesia-investments.com/news/todays-headlines/indonesia-projected-to-be-the-world-s-12th-biggest-economy-by-2041/item10074",
           "source": "indonesia-investments.com",
           "published": "2026-12-26T14:00:00+00:00"
-        },
-        {
-          "country": "Indonesia",
-          "topic": "Conflict",
-          "title": "M2.5 earthquake strikes near Padangsidempuan, Indonesia",
-          "url": "https://cedarnews.net/newstasks/1346083/m2-5-earthquake-strikes-near-padangsidempuan-indonesia/",
-          "source": "cedarnews.net",
-          "published": "2026-12-26T13:15:00+00:00"
         }
       ]
     },
     "Iran": {
-      "updated": "2026-12-27T07:13:20.362044+00:00",
+      "updated": "2026-12-27T08:04:42.005875+00:00",
       "articles": [
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran's FM says reopening Strait of Hormuz depends on US halting 'aggression' and ending war  - International",
+          "url": "https://www.dailymirror.lk/breaking-news/Irans-FM-says-reopening-Strait-of-Hormuz-depends-on-US-halting-aggression-and-ending-war/108-358050",
+          "source": "dailymirror.lk",
+          "published": "2026-12-27T08:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump praises 'good guy' John McEntee \u2014 then scolds his former aide over Iran war criticism",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-mcentee-vance-iran-gop-b3108353.html",
+          "source": "independent.co.uk",
+          "published": "2026-12-27T07:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "ICYMI: From the Entry/Exit System to the Iran war, these are the biggest stories in travel from 2026",
+          "url": "https://www.euronews.com/2026/12/27/icymi-from-the-entryexit-system-to-the-iran-war-these-are-the-biggest-stories-in-travel-fr",
+          "source": "euronews.com",
+          "published": "2026-12-27T07:45:00+00:00"
+        },
         {
           "country": "Iran",
           "topic": "Economic",
@@ -1051,43 +1083,35 @@
           "url": "https://www.al-monitor.com/originals/2026/12/how-iran-war-reshaped-gulf-economies-2026",
           "source": "al-monitor.com",
           "published": "2026-12-26T20:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Israeli Defence Minister urges probe of Netanyahu over Iran strike plans",
-          "url": "https://www.africanews.com/2026/12/26/israeli-defence-minister-urges-probe-of-netanyahu-over-iran-strike-plans/",
-          "source": "africanews.com",
-          "published": "2026-12-26T20:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump's warnings raise questions over prospects for US-Iran war in 2027: report",
-          "url": "https://bdnews24.com/world/ipizrpzvbz",
-          "source": "bdnews24.com",
-          "published": "2026-12-26T19:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran-Aligned Terror Group in Iraq Claims Revenge Attack Against US Base in Kuwait",
-          "url": "https://www.theepochtimes.com/world/iran-aligned-terror-group-in-iraq-claims-revenge-attack-against-us-base-in-kuwait-6141473",
-          "source": "theepochtimes.com",
-          "published": "2026-12-26T19:15:00+00:00"
         }
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-27T07:13:20.362044+00:00",
+      "updated": "2026-12-27T08:04:42.005875+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Economic",
+          "title": "Middle East Business: Saudi trade surplus surges in October",
+          "url": "https://www.gdnonline.com:443/Details/1416895",
+          "source": "gdnonline.com",
+          "published": "2026-12-27T08:15:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Conflict",
           "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
-          "url": "https://www.bostonglobe.com/2026/12/26/business/debris-intercepted-missile-kills-2-women-saudi-capital-houthis-are-blamed/",
-          "source": "bostonglobe.com",
-          "published": "2026-12-27T07:15:00+00:00"
+          "url": "https://www.asiaone.com/asia/debris-intercepted-missile-kills-2-women-saudi-capital-houthis-are-blamed",
+          "source": "asiaone.com",
+          "published": "2026-12-27T08:00:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Pakistan strongly condemns latest Houthi missile attack on Riyadh, vows support for Saudi Arabia",
+          "url": "https://dunyanews.tv/en/Pakistan/990405-pakistan-strongly-condemns-latest-houthi-missile-attack-on-riyadh-vow",
+          "source": "dunyanews.tv",
+          "published": "2026-12-27T07:45:00+00:00"
         },
         {
           "country": "Saudi Arabia",
@@ -1224,27 +1248,11 @@
           "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/27/houthi-missile-debris-kills-2-in-saudi-capital",
           "source": "freemalaysiatoday.com",
           "published": "2026-12-26T22:30:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Qatar strongly condemns Houthi attack on Saudi Arabia's Riyadh region",
-          "url": "http://thepeninsulaqatar.com/article/26/12/2026/qatar-strongly-condemns-houthi-attack-on-saudi-arabias-riyadh-region",
-          "source": "thepeninsulaqatar.com",
-          "published": "2026-12-26T21:45:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Political",
-          "title": "Saudi-led coalition takes action against four ships over alleged smuggling to Houthis",
-          "url": "https://news.az/news/saudi-led-coalition-takes-action-against-four-ships-over-alleged-smuggling-to-houthis",
-          "source": "news.az",
-          "published": "2026-12-26T20:45:00+00:00"
         }
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-27T07:13:20.362044+00:00",
+      "updated": "2026-12-27T08:04:42.005875+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
