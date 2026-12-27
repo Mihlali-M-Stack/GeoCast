@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GeoCast: BRICS+ Risk Monitor</title>
+<style>
+  :root { --bg:#f6f5f1; --card:#fff; --text:#17202a; --muted:#5d6773; --line:#dcd9d0; --accent:#8a5a00; }
+  @media (prefers-color-scheme: dark) {
+    :root { color-scheme:dark; --bg:#10151c; --card:#19212b; --text:#e8ebef; --muted:#9aa5b1; --line:#2c3744; --accent:#e0ad4f; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.5 system-ui, sans-serif; }
+  main { max-width:900px; margin:auto; padding:24px 16px; }
+  h1 { margin:0; font-size:2rem; }
+  .muted { color:var(--muted); font-size:.875rem; }
+  .row { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }
+  button, input { font:inherit; color:var(--text); background:var(--card); border:1px solid var(--line); border-radius:6px; padding:6px 12px; }
+  button { cursor:pointer; }
+  button[aria-pressed="true"] { border-color:var(--accent); color:var(--accent); font-weight:600; }
+  input { width:100%; }
+  article { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px 16px; margin-bottom:8px; overflow-wrap:anywhere; }
+  a { color:inherit; }
+  .tag { color:var(--accent); font-weight:600; }
+</style>
+</head>
+<body>
+<main>
+  <h1>GeoCast</h1>
+  <p class="muted">BRICS+ geopolitical risk monitor. Headlines are sorted automatically by keyword and may be wrong.</p>
+  <div class="row" id="countries" aria-label="Country"></div>
+  <div class="row" id="topics" aria-label="Topic"></div>
+  <input id="search" type="search" placeholder="Search headlines" aria-label="Search headlines">
+  <p class="muted" id="status">Loading news…</p>
+  <div id="feed"></div>
+  <p class="muted">Source: <a href="https://www.gdeltproject.org/">The GDELT Project</a></p>
+</main>
+<script>
+const DATA = "https://raw.githubusercontent.com/Mihlali-M-Stack/GeoCast/main/news.json";
+const COUNTRIES = ["Brazil","Russia","India","China","South Africa","Egypt","Ethiopia","Indonesia","Iran","Saudi Arabia","United Arab Emirates"];
+const TOPICS = ["Conflict","Sanctions","Political","Economic","Cyber","Climate"];
+const chosen = { country: "All", topic: "All" };
+let data = null;
+const $ = id => document.getElementById(id);
+
+function make(tag, text, className) {
+  const el = document.createElement(tag);
+  if (text) el.textContent = text;
+  if (className) el.className = className;
+  return el;
+}
+
+function buttons(id, key, values) {
+  $(id).replaceChildren(...["All", ...values].map(value => {
+    const b = make("button", value === "All" ? "All " + id : value);
+    b.setAttribute("aria-pressed", chosen[key] === value);
+    b.onclick = () => { chosen[key] = value; buttons(id, key, values); render(); };
+    return b;
+  }));
+}
+
+const when = iso => new Date(iso).toLocaleString([], { dateStyle: "medium", timeStyle: "short" });
+
+function render() {
+  if (!data) return;
+  const term = $("search").value.toLowerCase();
+  const all = Object.values(data.countries).flatMap(c => c.articles);
+  const shown = all.filter(a =>
+    (chosen.country === "All" || a.country === chosen.country) &&
+    (chosen.topic === "All" || a.topic === chosen.topic) &&
+    a.title.toLowerCase().includes(term)
+  ).sort((a, b) => b.published.localeCompare(a.published));
+
+  const updated = Object.values(data.countries).map(c => c.updated).sort().pop();
+  $("status").textContent = shown.length + " headlines · Last updated " + when(updated);
+
+  $("feed").replaceChildren(...shown.map(a => {
+    const card = make("article");
+    const meta = make("div", "", "muted");
+    meta.append(make("span", a.topic, "tag"), " · " + a.country + " · " + a.source + " · " + when(a.published));
+    const link = make("a", a.title);
+    if (/^https?:\/\//i.test(a.url)) { link.href = a.url; link.target = "_blank"; link.rel = "noopener"; }
+    card.append(meta, link);
+    return card;
+  }));
+  if (!shown.length) $("feed").append(make("p", "No recent matching news."));
+}
+
+async function load() {
+  try {
+    const response = await fetch(DATA, { cache: "no-store" });
+    if (!response.ok) throw new Error(response.status);
+    data = await response.json();
+    render();
+  } catch (error) {
+    $("status").textContent = "Could not load the news. Try refreshing.";
+  }
+}
+
+buttons("countries", "country", COUNTRIES);
+buttons("topics", "topic", TOPICS);
+$("search").oninput = render;
+load();
+setInterval(load, 10 * 60 * 1000);
+</script>
+</body>
+</html>
