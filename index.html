@@ -21,6 +21,12 @@
   input { width:100%; }
   article { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px 16px; margin-bottom:8px; overflow-wrap:anywhere; }
   a { color:inherit; }
+  h2 { font-size:1.1rem; margin:20px 0 4px; }
+  .scroll { overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; font-size:.875rem; }
+  th, td { border:1px solid var(--line); padding:2px; text-align:center; }
+  th:first-child { text-align:left; padding:2px 8px; white-space:nowrap; }
+  td button { width:100%; border:0; border-radius:3px; }
   .tag { color:var(--accent); font-weight:600; }
 </style>
 </head>
@@ -31,6 +37,9 @@
   <div class="row" id="countries" aria-label="Country"></div>
   <div class="row" id="topics" aria-label="Topic"></div>
   <input id="search" type="search" placeholder="Search headlines" aria-label="Search headlines">
+  <h2>News volume, past 24 hours</h2>
+  <p class="muted">Number of matching headlines, not a risk score. Darker means more coverage. Click a number to see the stories. A + means the country hit the 200-headline limit.</p>
+  <div class="scroll"><table id="heatmap"></table></div>
   <p class="muted" id="status">Loading news…</p>
   <div id="feed"></div>
   <p class="muted">Source: <a href="https://www.gdeltproject.org/">The GDELT Project</a></p>
@@ -60,6 +69,40 @@ function buttons(id, key, values) {
 }
 
 const when = iso => new Date(iso).toLocaleString([], { dateStyle: "medium", timeStyle: "short" });
+
+function heatmap() {
+  const counts = COUNTRIES.map(country => {
+    const list = data.countries[country]?.articles ?? [];
+    return { country, full: list.length >= 200,
+      cells: TOPICS.map(t => list.filter(a => a.topic === t).length) };
+  });
+  const max = Math.max(1, ...counts.flatMap(c => c.cells));
+  const head = make("tr");
+  head.append(make("th", "Country"), ...TOPICS.map(t => make("th", t)));
+
+  $("heatmap").replaceChildren(head, ...counts.map(({ country, full, cells }) => {
+    const row = make("tr");
+    row.append(make("th", country + (full ? " +" : "")));
+    cells.forEach((n, i) => {
+      const cell = make("td");
+      const b = make("button", String(n));
+      b.style.background = `color-mix(in srgb, var(--accent) ${Math.round(n / max * 55)}%, var(--card))`;
+      b.setAttribute("aria-label", `${country}, ${TOPICS[i]}: ${n} headlines`);
+      b.onclick = () => {
+        chosen.country = country;
+        chosen.topic = TOPICS[i];
+        $("search").value = "";
+        buttons("countries", "country", COUNTRIES);
+        buttons("topics", "topic", TOPICS);
+        render();
+        $("status").scrollIntoView({ behavior: "smooth" });
+      };
+      cell.append(b);
+      row.append(cell);
+    });
+    return row;
+  }));
+}
 
 function render() {
   if (!data) return;
@@ -100,6 +143,7 @@ async function load() {
     const response = await fetch(DATA, { cache: "no-store" });
     if (!response.ok) throw new Error(response.status);
     data = await response.json();
+    heatmap();
     render();
   } catch (error) {
     $("status").textContent = "Could not load the news. Try refreshing.";
