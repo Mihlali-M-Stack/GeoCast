@@ -2,7 +2,7 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-27T10:48:26.017023+00:00",
+      "updated": "2026-12-27T11:50:22.147055+00:00",
       "articles": [
         {
           "country": "Brazil",
@@ -43,27 +43,91 @@
           "url": "https://article.wn.com/view/2026/12/26/El_Nino_takes_toll_as_drought_dries_up_lakes_across_Brazil_s/",
           "source": "wn.com",
           "published": "2026-12-26T14:30:00+00:00"
-        },
-        {
-          "country": "Brazil",
-          "topic": "Climate",
-          "title": "Rio Faces 41C Heat as Southern Brazil Floods",
-          "url": "https://www.riotimesonline.com/brazil-heat-warning-rio-sao-paulo-south-floods-dec-2026/",
-          "source": "riotimesonline.com",
-          "published": "2026-12-26T11:15:00+00:00"
         }
       ]
     },
     "Russia": {
-      "updated": "2026-12-27T10:48:26.017023+00:00",
+      "updated": "2026-12-27T11:50:22.147055+00:00",
       "articles": [
         {
           "country": "Russia",
           "topic": "Political",
           "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
-          "url": "https://www.news4jax.com/news/world/2026/12/27/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says/",
-          "source": "news4jax.com",
-          "published": "2026-12-27T10:30:00+00:00"
+          "url": "https://www.wjcl.com/article/russia-drone-crash-southeastern-poland/74797767",
+          "source": "wjcl.com",
+          "published": "2026-12-27T12:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Renewed Russian Strikes Kill At Least 5, Damage Energy Infrastructure In Ukraine",
+          "url": "https://www.rferl.org/a/russian-strikes-ukraine-energy-infrastructure/33928630.html",
+          "source": "rferl.org",
+          "published": "2026-12-27T11:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Political",
+          "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says \u2013 Winnipeg Free Press",
+          "url": "https://www.winnipegfreepress.com/world/2026/12/27/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says",
+          "source": "winnipegfreepress.com",
+          "published": "2026-12-27T11:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Zelensky renews plea for air defence help after 'cynical' Russian blitzes kill four - and warns Moscow preparing 'new massive strikes'",
+          "url": "https://www.dailymail.com/news/article-16395879/Zelensky-renews-plea-air-defence-help-cynical-Russian-blitzes-kill-four-warns-Moscow-preparing-new-massive-strikes.html",
+          "source": "dailymail.com",
+          "published": "2026-12-27T11:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Zelenskyy says Russian strikes kill four, injure 12 in Ukraine",
+          "url": "https://news.az/news/zelenskyy-says-russian-strikes-kill-four-injure-12-in-ukraine",
+          "source": "news.az",
+          "published": "2026-12-27T11:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine fears Russia planning large-scale attack between ceasefires",
+          "url": "https://www.brisbanetimes.com.au/world/ukraine-fears-russia-planning-large-scale-attack-between-ceasefires-20261227-p61oxk.html",
+          "source": "brisbanetimes.com.au",
+          "published": "2026-12-27T11:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia's War Dead In Ukraine: It's Not Entirely What You Think It Is",
+          "url": "https://www.rferl.org/a/russia-ukraine-regions-war-statistics/33926668.html",
+          "source": "rferl.org",
+          "published": "2026-12-27T11:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Thousands of British flights 'hit by GPS hacks' in suspected Russian spoof attacks",
+          "url": "https://www.mirror.co.uk/news/world-news/thousands-british-flights-hit-gps-38015522",
+          "source": "mirror.co.uk",
+          "published": "2026-12-27T11:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia 'hacked 2,000 British flights and sent fake GPS locations in targeted attack on largest airlines including BA, easyJet and Ryanair'",
+          "url": "https://www.dailymail.com/news/article-16395853/Russia-hacked-British-flights-fake-GPS-locations-targeted-attack-largest-airlines-including-BA-easyJet-Ryanair.html",
+          "source": "dailymail.com",
+          "published": "2026-12-27T10:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Political",
+          "title": "Polish minister: Drone that crashed in southeastern Poland was likely Russian",
+          "url": "https://www.bostonglobe.com/2026/12/27/world/polish-minister-drone-southeastern-poland-likely-russian/",
+          "source": "bostonglobe.com",
+          "published": "2026-12-27T10:45:00+00:00"
         },
         {
           "country": "Russia",
@@ -104,14 +168,6 @@
           "url": "https://www.express.co.uk/news/world/2277247/russia-reckless-gps-spoofing-british-flights",
           "source": "express.co.uk",
           "published": "2026-12-27T10:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Ukraine fears Russia planning large-scale attack between ceasefires",
-          "url": "https://www.smh.com.au/world/ukraine-fears-russia-planning-large-scale-attack-between-ceasefires-20261227-p61oxk.html",
-          "source": "smh.com.au",
-          "published": "2026-12-27T09:45:00+00:00"
         },
         {
           "country": "Russia",
@@ -220,8 +276,24 @@
       ]
     },
     "India": {
-      "updated": "2026-12-27T10:48:26.017023+00:00",
+      "updated": "2026-12-27T11:50:22.147055+00:00",
       "articles": [
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India exports FY27: India's exports likely to sustain growth momentum in FY27 on wider market access through trade pacts: Govt",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-exports-likely-to-sustain-growth-momentum-in-fy27-on-wider-market-access-through-trade-pacts-govt/articleshow/137080238.cms",
+          "source": "indiatimes.com",
+          "published": "2026-12-27T12:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Cyber",
+          "title": "AI-driven cyberattacks in India cut across sectors in 2026",
+          "url": "https://www.thehindubusinessline.com/info-tech/ai-driven-cyberattacks-in-india-cut-across-sectors-in-2026/article71861529.ece",
+          "source": "thehindubusinessline.com",
+          "published": "2026-12-27T10:45:00+00:00"
+        },
         {
           "country": "India",
           "topic": "Political",
@@ -385,15 +457,87 @@
       ]
     },
     "China": {
-      "updated": "2026-12-27T10:48:26.017023+00:00",
+      "updated": "2026-12-27T11:50:22.147055+00:00",
       "articles": [
         {
           "country": "China",
           "topic": "Cyber",
+          "title": "AI hackers breach accounts at 50-plus Chinese payment firms, one loses millions",
+          "url": "https://www.moneycontrol.com/world/ai-hackers-breach-accounts-at-50-plus-chinese-payment-firms-one-loses-millions-article-14111930.html",
+          "source": "moneycontrol.com",
+          "published": "2026-12-27T12:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Cyber",
           "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-          "url": "https://bworldonline.com/world/2026/12/27/803295/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports/",
-          "source": "bworldonline.com",
-          "published": "2026-12-27T10:30:00+00:00"
+          "url": "https://dunyanews.tv/en/Technology/990444-aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+          "source": "dunyanews.tv",
+          "published": "2026-12-27T12:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Cyber",
+          "title": "AI-powered hack hits over 50 Chinese payment firms",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/ai-powered-hack-hits-over-50-chinese-payment-firms",
+          "source": "freemalaysiatoday.com",
+          "published": "2026-12-27T12:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China completes US trade barrier probes",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-completes-us-trade-barrier-probes",
+          "source": "freemalaysiatoday.com",
+          "published": "2026-12-27T12:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China Completes US Trade Barrier Probes, Holds Back Findings",
+          "url": "https://english.aawsat.com/business/5357314-china-completes-us-trade-barrier-probes-holds-back-findings",
+          "source": "aawsat.com",
+          "published": "2026-12-27T11:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Cyber",
+          "title": "AI-powered Hack Reportedly Hits Over 50 Chinese Payment Firms",
+          "url": "https://english.aawsat.com/business/5357278-ai-powered-hack-reportedly-hits-over-50-chinese-payment-firms",
+          "source": "aawsat.com",
+          "published": "2026-12-27T11:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Cyber",
+          "title": "AI hack hits over 50 Chinese payment firms: Caixin",
+          "url": "https://dailypioneer.com/business/over-50-chinese-payment-firms-hit-with-ai-powered-cyberattack-caixin-reports",
+          "source": "dailypioneer.com",
+          "published": "2026-12-27T11:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China completes U.S. trade barrier probes, holds back findings",
+          "url": "https://www.cnbc.com/2026/12/27/china-completes-us-trade-barrier-probes-holds-back-findings.html",
+          "source": "cnbc.com",
+          "published": "2026-12-27T11:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Cyber",
+          "title": "Chinese Hacker Used AI Tools to Steal Data of 68,000 Customers Across Nine South Korean Banks",
+          "url": "https://www.lankanewspapers.com/2026/12/27/chinese-hacker-used-ai-tools-to-steal-data-of-68-000-customers-across-nine-south-korean-banks",
+          "source": "lankanewspapers.com",
+          "published": "2026-12-27T11:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Cyber",
+          "title": "AI-powered hack hits over 50 Chinese payment firms - The HinduBusinessLine",
+          "url": "https://www.thehindubusinessline.com/info-tech/ai-powered-hack-hits-over-50-chinese-payment-firms/article71861368.ece",
+          "source": "thehindubusinessline.com",
+          "published": "2026-12-27T11:00:00+00:00"
         },
         {
           "country": "China",
@@ -550,8 +694,16 @@
       ]
     },
     "South Africa": {
-      "updated": "2026-12-27T10:48:26.017023+00:00",
+      "updated": "2026-12-27T11:50:22.147055+00:00",
       "articles": [
+        {
+          "country": "South Africa",
+          "topic": "Political",
+          "title": "RIB struck divers: South African minister liable",
+          "url": "https://divernet.com/scuba-news/health-safety/death/rib-struck-divers-south-african-minister-liable/",
+          "source": "divernet.com",
+          "published": "2026-12-27T11:30:00+00:00"
+        },
         {
           "country": "South Africa",
           "topic": "Political",
@@ -571,8 +723,16 @@
       ]
     },
     "Egypt": {
-      "updated": "2026-12-27T10:48:26.017023+00:00",
+      "updated": "2026-12-27T11:50:22.147055+00:00",
       "articles": [
+        {
+          "country": "Egypt",
+          "topic": "Political",
+          "title": "Egyptian, Saudi foreign ministers discuss efforts to resume US-Iran talks, developments in Yemen",
+          "url": "https://tribune.com.pk/story/2647644/egyptian-saudi-foreign-ministers-discuss-efforts-to-resume-us-iran-talks-developments-in-yemen",
+          "source": "tribune.com.pk",
+          "published": "2026-12-27T11:30:00+00:00"
+        },
         {
           "country": "Egypt",
           "topic": "Economic",
@@ -592,8 +752,16 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-27T10:48:26.017023+00:00",
+      "updated": "2026-12-27T11:50:22.147055+00:00",
       "articles": [
+        {
+          "country": "Ethiopia",
+          "topic": "Conflict",
+          "title": "Thousands flee Sudan's Gallabat as army, RSF battle near Ethiopia border | Sudan war News",
+          "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border",
+          "source": "aljazeera.com",
+          "published": "2026-12-27T11:30:00+00:00"
+        },
         {
           "country": "Ethiopia",
           "topic": "Conflict",
@@ -737,27 +905,11 @@
           "url": "https://www.ghanamma.com/2026/12/26/ethiopia-rejects-sudans-border-attack-allegations-calls-for-ceasefire-4/",
           "source": "ghanamma.com",
           "published": "2026-12-26T12:00:00+00:00"
-        },
-        {
-          "country": "Ethiopia",
-          "topic": "Conflict",
-          "title": "Ethiopia calls Sudan border conflict alarming, denies attacks came from its territory",
-          "url": "https://ksevradio.com/ethiopia-calls-sudan-border-conflict-alarming-denies-attacks-came-from-its-territory/",
-          "source": "ksevradio.com",
-          "published": "2026-12-26T11:45:00+00:00"
-        },
-        {
-          "country": "Ethiopia",
-          "topic": "Conflict",
-          "title": "Sudan says Ethiopian 'aggression' via Rapid Support Forces is 'declaration of war'",
-          "url": "https://article.wn.com/view/2026/12/26/Sudan_says_Ethiopian_aggression_via_Rapid_Support_Forces_is_/",
-          "source": "wn.com",
-          "published": "2026-12-26T11:15:00+00:00"
         }
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-27T10:48:26.017023+00:00",
+      "updated": "2026-12-27T11:50:22.147055+00:00",
       "articles": [
         {
           "country": "Indonesia",
@@ -922,8 +1074,72 @@
       ]
     },
     "Iran": {
-      "updated": "2026-12-27T10:48:26.017023+00:00",
+      "updated": "2026-12-27T11:50:22.147055+00:00",
       "articles": [
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran's president says arrangements made for round-the-clock missile, drone production-Xinhua",
+          "url": "https://english.news.cn/20261227/660e837d7ef24e919f07658d73618935/c.html",
+          "source": "english.news.cn",
+          "published": "2026-12-27T12:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran plans $1.97 billion to repair war damage",
+          "url": "https://www.azernews.az/region/269981.html",
+          "source": "azernews.az",
+          "published": "2026-12-27T12:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Pentagon faces budget strains amid recruitment surge, Iran war: Report",
+          "url": "https://www.hurriyetdailynews.com/pentagon-faces-budget-strains-amid-recruitment-surge-iran-war-report-231057",
+          "source": "hurriyetdailynews.com",
+          "published": "2026-12-27T12:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Political",
+          "title": "Cuban and Iranian Foreign Ministers Exchange Solidarity and Condemnation of U.S. Policies",
+          "url": "https://www.cubaheadlines.com/articles/349253",
+          "source": "cubaheadlines.com",
+          "published": "2026-12-27T12:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran targets round-the-clock missile, drone production",
+          "url": "https://www.samaa.tv/2087362965-iran-targets-round-the-clock-missile-drone-production",
+          "source": "samaa.tv",
+          "published": "2026-12-27T11:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Political",
+          "title": "Egyptian, Saudi foreign ministers discuss efforts to resume US-Iran talks, developments in Yemen",
+          "url": "https://tribune.com.pk/story/2647644/egyptian-saudi-foreign-ministers-discuss-efforts-to-resume-us-iran-talks-developments-in-yemen",
+          "source": "tribune.com.pk",
+          "published": "2026-12-27T11:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "In Pictures: Iranians keep national flag flying for 300 consecutive nights amid war, blockade",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/27/784171/in-pictures-iranians-keep-national-flag-flying-for-300-consecutive-days",
+          "source": "presstv.co.uk",
+          "published": "2026-12-27T11:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Sanctions",
+          "title": "Official: Iran's nuclear industry advances despite sanctions, assassinations, bombing",
+          "url": "https://www.presstv.co.uk/Detail/2026/01/01/761672/Nuclear-chief--Iran%E2%80%99s-nuclear-industry-advances-despite-sanctions,-bombing",
+          "source": "presstv.co.uk",
+          "published": "2026-12-27T11:00:00+00:00"
+        },
         {
           "country": "Iran",
           "topic": "Conflict",
@@ -1087,8 +1303,56 @@
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-27T10:48:26.017023+00:00",
+      "updated": "2026-12-27T11:50:22.147055+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Tanker catches fire after projectile strike near Saudi Arabia",
+          "url": "https://www.azernews.az/region/269982.html",
+          "source": "azernews.az",
+          "published": "2026-12-27T12:00:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Council of Arab Interior Ministers strongly condemns Houthis' attacks on Saudi Arabia",
+          "url": "https://thepeninsulaqatar.com/article/27/12/2026/council-of-arab-interior-ministers-strongly-condemns-houthis-attacks-on-saudi-arabia",
+          "source": "thepeninsulaqatar.com",
+          "published": "2026-12-27T12:00:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Pakistan strongly condemns latest Houthi missile attack on Riyadh, vows support for Saudi Arabia",
+          "url": "https://thefrontierpost.com/pakistan-strongly-condemns-latest-houthi-missile-attack-on-riyadh-vows-support-for-saudi-arabia/",
+          "source": "thefrontierpost.com",
+          "published": "2026-12-27T12:00:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Saudi Arabia Condemns Terrorist Attack on Military Patrol in Lake Chad Border Region",
+          "url": "https://english.aawsat.com/gulf/5357343-saudi-arabia-condemns-terrorist-attack-military-patrol-lake-chad-border-region",
+          "source": "aawsat.com",
+          "published": "2026-12-27T12:00:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Political",
+          "title": "Egyptian, Saudi foreign ministers discuss efforts to resume US-Iran talks, developments in Yemen",
+          "url": "https://tribune.com.pk/story/2647644/egyptian-saudi-foreign-ministers-discuss-efforts-to-resume-us-iran-talks-developments-in-yemen",
+          "source": "tribune.com.pk",
+          "published": "2026-12-27T11:30:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Yemeni air defenses down Saudi ScanEagle drone amid intense Saudi strikes",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/27/784161/yemeni-air-defenses-down-saudi-scaneagle-drone-amid-strikes-across-yemen",
+          "source": "presstv.co.uk",
+          "published": "2026-12-27T11:00:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Conflict",
@@ -1179,14 +1443,6 @@
         },
         {
           "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Pakistan strongly condemns latest Houthi missile attack on Riyadh, vows support for Saudi Arabia",
-          "url": "https://dunyanews.tv/en/Pakistan/990405-pakistan-strongly-condemns-latest-houthi-missile-attack-on-riyadh-vow",
-          "source": "dunyanews.tv",
-          "published": "2026-12-27T07:45:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
           "topic": "Political",
           "title": "Yemeni Air Defenses Down Saudi Coalition ScanEagle Drone Over Hajjah",
           "url": "https://www.islamicinvitationturkey.com/yemeni-air-defenses-down-saudi-coalition-scaneagle-drone-over/",
@@ -1252,7 +1508,7 @@
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-27T10:48:26.017023+00:00",
+      "updated": "2026-12-27T11:50:22.147055+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
