@@ -12,6 +12,12 @@
   main { max-width:900px; margin:auto; padding:24px 16px; }
   h1 { margin:0; font-size:2rem; color:var(--accent); }
   h2, th { color:var(--accent); }
+  .hero { text-align:center; padding:40px 0; border-bottom:2px dashed var(--accent); }
+  .hero h2 { font-size:2.2rem; line-height:1.15; }
+  .cta, .cta:hover { background:var(--accent); color:#000; border-color:var(--accent); font-weight:600; }
+  .num { font-size:2rem; color:var(--accent); margin:8px 0 0; }
+  form { display:grid; gap:8px; }
+  textarea { font:inherit; color:var(--text); background:var(--card); border:1px solid var(--line); border-radius:6px; padding:6px 12px; }
   .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:24px; }
   .grid div { border-top:2px dashed var(--accent); }
   .grid h3 { font-size:1.15rem; line-height:1.25; }
@@ -50,9 +56,47 @@
 <main>
   <h1 class="logo"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#globe"/></svg><span>GeoCast <small>Analytics</small></span></h1>
   <nav class="tabs">
-    <a href="#news">News</a><a href="#heatmap-tab">Heatmap</a><a href="#industries">Industries</a><a href="#about">About</a><a href="#methodology">Methodology</a>
+    <a href="#home">Home</a><a href="#news">News</a><a href="#heatmap-tab">Heatmap</a><a href="#about">About</a><a href="#methodology">Methodology</a>
   </nav>
   <p class="muted">BRICS+ geopolitical risk monitor. Headlines are sorted automatically by keyword and may be wrong.</p>
+  <section id="home">
+    <div class="hero">
+      <h2>Geopolitical risk intelligence for global business</h2>
+      <p>Political risk assessment for multinational and international businesses, linking geopolitical developments to your markets and decisions.</p>
+      <button class="cta" type="button">Request analysis</button>
+    </div>
+    <h2>Our tools</h2>
+    <div class="grid">
+      <div><p class="num">01</p><h3>News Monitor</h3><p>Live BRICS+ headlines sorted by country and risk topic.</p><a href="#news">View tool</a></div>
+      <div><p class="num">02</p><h3>Market Data Synthesis</h3><p>Linking market and mineral price movements to geopolitical events.</p><em>In development</em></div>
+      <div><p class="num">03</p><h3>Industry Reports</h3><p>Tailored risk assessments for your sector, on request.</p><a href="#industries-list" class="jump">See industries</a></div>
+    </div>
+    <div id="industries-list">
+    <h2>Industry Solutions</h2>
+    <p>Tailored political risk reports for multinational and international businesses, focused on your sector, markets and decisions.</p>
+    <div class="grid">
+      <div><h3>Finance &amp; Markets</h3><ul><li>Market volatility and capital-flow analysis</li><li>Investment and sovereign risk</li><li>Financial sanctions and policy exposure</li><li>BRICS+ financial and market intelligence</li></ul></div>
+      <div><h3>Trade, Logistics &amp; Global Value Chains</h3><ul><li>Supply-chain and logistics disruption</li><li>Trade policy and customs exposure</li><li>Global value-chain resilience and supplier risk</li><li>BRICS+ trade corridors and connectivity</li></ul></div>
+      <div><h3>Energy, Minerals &amp; Strategic Resources</h3><ul><li>Energy transition and commodity volatility</li><li>Critical minerals and resource security</li><li>Infrastructure, industrial and geopolitical risk</li><li>BRICS+ energy and resource markets</li></ul></div>
+      <div><h3>Automotive &amp; Advanced Manufacturing</h3><ul><li>Tariffs, localisation and industrial policy</li><li>Chinese competition and market entry</li><li>Component and semiconductor supply risk</li><li>Labour, investment and plant-location risk</li></ul></div>
+      <div><h3>Technology, Telecoms &amp; Cyber</h3><ul><li>Cyber threats and critical infrastructure</li><li>Data protection and localisation rules</li><li>Technology sanctions and export controls</li><li>Digital market access and regulation</li></ul></div>
+      <div><h3>Agriculture, Food &amp; Consumer Goods</h3><ul><li>Climate and food-security disruption</li><li>Import, export and biosecurity restrictions</li><li>Input costs and currency exposure</li><li>Consumer unrest and regulatory change</li></ul></div>
+    </div>
+
+    </div>
+    <h2 id="request">Request a report</h2>
+    <p>Tell us what you need. Submitting opens a draft in your email app, which you then send.</p>
+    <form id="form">
+      <input name="First name" placeholder="First name" aria-label="First name" required>
+      <input name="Last name" placeholder="Last name" aria-label="Last name" required>
+      <input name="Organisation" placeholder="Organisation" aria-label="Organisation" required>
+      <input name="Industry" placeholder="Industry sector" aria-label="Industry sector" required>
+      <input name="Email" type="email" placeholder="Email address" aria-label="Email address" required>
+      <textarea name="Scope" rows="5" placeholder="What intelligence do you need?" aria-label="Scope" required></textarea>
+      <button class="cta">Prepare email</button>
+    </form>
+  </section>
+
   <section id="news">
   <div class="row" id="countries" aria-label="Country"></div>
   <div class="row" id="topics" aria-label="Topic"></div>
@@ -66,26 +110,21 @@
   <p class="muted">Number of matching headlines, not a risk score. Brighter yellow means more coverage. Click a number to see the stories. A + means the country hit the 200-headline limit.</p>
   <div class="scroll"><table id="heatmap"></table></div>
   </section>
-  <section id="industries">
-    <h2>Industry Solutions</h2>
-    <p>Tailored political risk reports for multinational and international businesses, focused on your sector, markets and decisions.</p>
-    <div class="grid">
-      <div><h3>Finance &amp; Markets</h3><ul><li>Market volatility and capital-flow analysis</li><li>Investment and sovereign risk</li><li>Financial sanctions and policy exposure</li><li>BRICS+ financial and market intelligence</li></ul></div>
-      <div><h3>Trade, Logistics &amp; Global Value Chains</h3><ul><li>Supply-chain and logistics disruption</li><li>Trade policy and customs exposure</li><li>Global value-chain resilience and supplier risk</li><li>BRICS+ trade corridors and connectivity</li></ul></div>
-      <div><h3>Energy, Minerals &amp; Strategic Resources</h3><ul><li>Energy transition and commodity volatility</li><li>Critical minerals and resource security</li><li>Infrastructure, industrial and geopolitical risk</li><li>BRICS+ energy and resource markets</li></ul></div>
-      <div><h3>Automotive &amp; Advanced Manufacturing</h3><ul><li>Tariffs, localisation and industrial policy</li><li>Chinese competition and market entry</li><li>Component and semiconductor supply risk</li><li>Labour, investment and plant-location risk</li></ul></div>
-      <div><h3>Technology, Telecoms &amp; Cyber</h3><ul><li>Cyber threats and critical infrastructure</li><li>Data protection and localisation rules</li><li>Technology sanctions and export controls</li><li>Digital market access and regulation</li></ul></div>
-      <div><h3>Agriculture, Food &amp; Consumer Goods</h3><ul><li>Climate and food-security disruption</li><li>Import, export and biosecurity restrictions</li><li>Input costs and currency exposure</li><li>Consumer unrest and regulatory change</li></ul></div>
-    </div>
-  </section>
-
   <section id="about">
     <div class="logo big"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#globe"/></svg><span>GeoCast <small>Analytics</small></span></div>
     <h2>About GeoCast Analytics</h2>
     <p>GeoCast Analytics is building a risk assessment framework that brings together qualitative geopolitical news analysis and quantitative market indicators. Our goal is to combine real-time headlines with mineral prices and stock market movements, to help identify early signs of economic volatility and market stress.</p>
     <p>Today, the site tracks and sorts news headlines on BRICS+ countries. Sentiment analysis and market data are in development.</p>
-    <h2>About me</h2>
-    <p>My name is Mihlali Mahala, and I have a background in political risk. I am a university graduate with an MA in Politics. I see geopolitical risk as increasingly important. It involves all firms, whether local or international, because political risk does not have an isolated impact.</p>
+    <h2>About the founder</h2>
+    <p>Mihlali Mahala is the founder of GeoCast Analytics. Her work sits at the intersection of global strategy, political risk and African development, with a particular interest in China’s business relations.</p>
+    <h3>Education</h3>
+    <p>She holds a Bachelor of Arts in Philosophy, Politics and Economics from the University of Pretoria, and an Honours degree in Politics and International Relations and a Master’s in Politics from the University of Johannesburg. In 2024 she spent a semester at the University of the Basque Country in Spain on an Erasmus+ scholarship. Her studies gave her a strong foundation in political theory, global governance and international affairs.</p>
+    <h3>Research</h3>
+    <p>Her Master’s research examined what Chinese vehicle imports mean for South Africa’s developmental state ambitions, using Nelson Mandela Bay’s automotive industry as a case study from 2015 to 2025. Her Honours research explored Sino-African trade relations from a South African perspective.</p>
+    <h3>Experience</h3>
+    <p>She was a Research Assistant at the Centre for the Study of Race, Gender and Class, and tutored on its African Women in 4IR Short Learning Programme. She has also facilitated events for the African Rebirth Diplomatic Mentorship Programme and is a member of the University of Johannesburg Consulting Club.</p>
+    <h3>Focus and vision</h3>
+    <p>She is building her specialisation in geopolitical risk analysis, with the aim of helping organisations navigate uncertainty, assess regional dynamics and build resilient strategies across emerging markets. As a Pan-Africanist, she is driven by a vision of a more integrated and self-determined African continent, with stronger trade ties, economic cooperation and global influence.</p>
   </section>
 
   <section id="methodology">
@@ -94,6 +133,8 @@
     <p>The heatmap measures news volume, not risk. Keyword matching can misclassify stories, and English-language media cover some countries far more than others. Nothing here is investment advice.</p>
   </section>
 
+  <p>Contact: <a href="mailto:mihlalimahala9@gmail.com">mihlalimahala9@gmail.com</a> · <a href="tel:+27832467697">+27 83 246 7697</a></p>
+  <p class="muted">© 2026 GeoCast Analytics</p>
   <p class="muted">Source: <a href="https://www.gdeltproject.org/">The GDELT Project</a> and <a href="https://allafrica.com">allAfrica.com</a></p>
 </main>
 <script>
@@ -202,10 +243,20 @@ async function load() {
   }
 }
 
+const scrollTo_ = id => $(id).scrollIntoView({ behavior: "smooth" });
+document.querySelector(".hero .cta").onclick = () => scrollTo_("request");
+document.querySelector(".jump").onclick = e => { e.preventDefault(); scrollTo_("industries-list"); };
+$("form").onsubmit = e => {
+  e.preventDefault();
+  const body = [...new FormData(e.target)].map(([k, v]) => k + ": " + v).join("\n");
+  location.href = "mailto:mihlalimahala9@gmail.com?subject=" +
+    encodeURIComponent("GeoCast report request") + "&body=" + encodeURIComponent(body);
+};
+
 function showTab() {
   const links = [...document.querySelectorAll(".tabs a")];
   const ids = links.map(a => a.hash.slice(1));
-  const current = ids.includes(location.hash.slice(1)) ? location.hash.slice(1) : "news";
+  const current = ids.includes(location.hash.slice(1)) ? location.hash.slice(1) : "home";
   ids.forEach(id => { $(id).hidden = id !== current; });
   links.forEach(a => a.hash === "#" + current
     ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
