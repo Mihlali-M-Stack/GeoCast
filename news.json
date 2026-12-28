@@ -2,7 +2,7 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-27T23:45:03.417702+00:00",
+      "updated": "2026-12-28T01:27:24.731093+00:00",
       "articles": [
         {
           "country": "Brazil",
@@ -47,8 +47,112 @@
       ]
     },
     "Russia": {
-      "updated": "2026-12-27T23:45:03.417702+00:00",
+      "updated": "2026-12-28T01:27:24.731093+00:00",
       "articles": [
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "url": "https://www.bbc.com/news/articles/cx2447z85m8do",
+          "source": "bbc.com",
+          "published": "2026-12-28T01:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Finland confirms downed object was Russian cruise missile",
+          "url": "https://www.newstalkzb.co.nz/news/world/finland-confirms-downed-object-was-russian-cruise-missile/",
+          "source": "newstalkzb.co.nz",
+          "published": "2026-12-28T01:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+          "url": "https://japantoday.com/category/world/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says",
+          "source": "japantoday.com",
+          "published": "2026-12-28T01:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine strikes Russia using only domestically made missiles for 1st time",
+          "url": "https://bnonews.com/index.php/2026/12/ukraine-strikes-russia-using-only-domestically-made-missiles-for-1st-time/",
+          "source": "bnonews.com",
+          "published": "2026-12-28T01:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian Attacks Kill 11 In Ukraine As Drones Crash In Europe",
+          "url": "https://www.worthynews.com/120023-russian-attacks-ukraine-drones-moldova-poland",
+          "source": "worthynews.com",
+          "published": "2026-12-28T01:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine conducts first strike on Russia using domestically developed missiles: Zelensky-Xinhua",
+          "url": "https://english.news.cn/20261227/c9238ad0202a46bb8bd3ab9938dd13f3/c.html",
+          "source": "english.news.cn",
+          "published": "2026-12-28T01:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia resumes attacks on Ukraine after two-day truce",
+          "url": "https://www.columbian.com/news/2026/dec/27/russia-resumes-attacks-on-ukraine-after-two-day-truce/",
+          "source": "columbian.com",
+          "published": "2026-12-28T00:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties",
+          "url": "https://nypost.com/2026/12/27/world-news/russian-soldier-who-defected-to-ukraine-reveals-why-putins-troops-keep-fighting-despite-heavy-casualties/",
+          "source": "nypost.com",
+          "published": "2026-12-28T00:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "NATO 2026 and 2027: From proxy conflict to open war with Russia?",
+          "url": "http://www.kenyastar.com/news/279528374/nato-2026-and-2027-from-proxy-conflict-to-open-war-with-russia",
+          "source": "kenyastar.com",
+          "published": "2026-12-28T00:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "World News: Ten dead in Russia strikes on Ukraine",
+          "url": "https://www.gdnonline.com:443/Details/1417037/Ten-dead-in-Russia-strikes-on-Ukraine",
+          "source": "gdnonline.com",
+          "published": "2026-12-28T00:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian Strikes Kill Four in Ukraine, Injure 12",
+          "url": "https://diplomat.so/articles/1706/Russian-Strikes-Kill-Four-in-Ukraine-Injure-12",
+          "source": "diplomat.so",
+          "published": "2026-12-28T00:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine warns of 'massive' Russian strikes ahead of New Year truce",
+          "url": "http://www.parisguardian.com/news/279528274/ukraine-warns-of-massive-russian-strikes-ahead-of-new-year-truce",
+          "source": "parisguardian.com",
+          "published": "2026-12-28T00:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions",
+          "url": "https://www.channelnewsasia.com/world/russia-drone-strike-ukraine-kyiv-kill-6738586",
+          "source": "channelnewsasia.com",
+          "published": "2026-12-28T00:00:00+00:00"
+        },
         {
           "country": "Russia",
           "topic": "Conflict",
@@ -56,14 +160,6 @@
           "url": "https://nationalpost.com/news/finland-russian-cruise-missile-explosives/",
           "source": "nationalpost.com",
           "published": "2026-12-27T23:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "World News: Ten dead in Russia strikes on Ukraine",
-          "url": "https://www.gdnonline.com:443/Details/1417037",
-          "source": "gdnonline.com",
-          "published": "2026-12-27T23:15:00+00:00"
         },
         {
           "country": "Russia",
@@ -92,22 +188,6 @@
         {
           "country": "Russia",
           "topic": "Conflict",
-          "title": "Finland confirms downed object was Russian cruise missile",
-          "url": "https://torontosun.com/news/world/finland-confirms-downed-object-was-russian-cruise-missile/",
-          "source": "torontosun.com",
-          "published": "2026-12-27T23:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "NATO 2026 and 2027: From proxy conflict to open war with Russia?",
-          "url": "http://www.austinglobe.com/news/279528374/nato-2026-and-2027-from-proxy-conflict-to-open-war-with-russia",
-          "source": "austinglobe.com",
-          "published": "2026-12-27T23:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
           "title": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
           "url": "https://kesq.com/news/national-world/cnn-world/2026/12/27/ukraine-strikes-inside-russia-using-its-own-ballistic-missile-for-first-time-zelensky-says/",
           "source": "kesq.com",
@@ -128,14 +208,6 @@
           "url": "https://www.kurv.com/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/",
           "source": "kurv.com",
           "published": "2026-12-27T22:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-          "url": "https://www.mercurynews.com/2026/12/27/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/",
-          "source": "mercurynews.com",
-          "published": "2026-12-27T22:00:00+00:00"
         },
         {
           "country": "Russia",
@@ -252,14 +324,6 @@
         {
           "country": "Russia",
           "topic": "Conflict",
-          "title": "Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions",
-          "url": "https://www.hindustantimes.com/world-news/us-news/russian-drone-strikes-on-ukraine-s-kyiv-kill-one-three-dead-in-other-regions-101798399720658.html",
-          "source": "hindustantimes.com",
-          "published": "2026-12-27T20:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
           "title": "Ukraine war news: Russian attacks kill 12",
           "url": "https://www.cp24.com/news/world/2026/12/27/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/",
           "source": "cp24.com",
@@ -348,14 +412,6 @@
         {
           "country": "Russia",
           "topic": "Conflict",
-          "title": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties",
-          "url": "https://www.aol.com/articles/russian-soldier-defected-ukraine-reveals-130025000.html",
-          "source": "aol.com",
-          "published": "2026-12-27T18:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
           "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
           "url": "https://www.nbcnews.com/world/ukraine/russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes-rcna616582",
           "source": "nbcnews.com",
@@ -368,14 +424,6 @@
           "url": "https://www.siasat.com/12-killed-in-russian-attacks-on-ukraine-drone-crashes-reported-3609284/",
           "source": "siasat.com",
           "published": "2026-12-27T18:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Ukraine warns of 'massive' Russian strikes ahead of New Year truce",
-          "url": "https://www.aol.co.uk/articles/ukraine-warns-massive-russian-strikes-175256000.html",
-          "source": "aol.co.uk",
-          "published": "2026-12-27T18:30:00+00:00"
         },
         {
           "country": "Russia",
@@ -948,8 +996,24 @@
       ]
     },
     "India": {
-      "updated": "2026-12-27T23:45:03.417702+00:00",
+      "updated": "2026-12-28T01:27:24.731093+00:00",
       "articles": [
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Britain has handed more than \u00a31billion in aid to China and India since ministers pledged to end practice",
+          "url": "https://www.dailymail.com/news/article-16396619/Britain-aid-China-India-ministers.html",
+          "source": "dailymail.com",
+          "published": "2026-12-28T01:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "International Business: UAE and India lead destinations for Saudi non-oil exports in November",
+          "url": "https://www.gdnonline.com:443/Details/1417009/UAE-and-India-lead-destinations-for-Saudi-non-oil-exports-in-November",
+          "source": "gdnonline.com",
+          "published": "2026-12-28T00:15:00+00:00"
+        },
         {
           "country": "India",
           "topic": "Economic",
@@ -1421,27 +1485,123 @@
           "url": "https://dailypioneer.com/india/sikh-communitys-contribution-unparalleled-in-indias-defence-says-defence-minister",
           "source": "dailypioneer.com",
           "published": "2026-12-27T01:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "Mobs attack Christians celebrating Christmas in India's West Bengal \u2013 Catholic World Report",
-          "url": "https://www.catholicworldreport.com/2026/12/26/mobs-attack-christians-celebrating-christmas-in-indias-west-bengal/",
-          "source": "catholicworldreport.com",
-          "published": "2026-12-27T01:15:00+00:00"
         }
       ]
     },
     "China": {
-      "updated": "2026-12-27T23:45:03.417702+00:00",
+      "updated": "2026-12-28T01:27:24.731093+00:00",
       "articles": [
         {
           "country": "China",
           "topic": "Economic",
           "title": "Trump abandons pledge to sign chip bill, leaving China export curbs to take effect",
-          "url": "https://13wham.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
-          "source": "13wham.com",
-          "published": "2026-12-27T23:45:00+00:00"
+          "url": "https://wjactv.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
+          "source": "wjactv.com",
+          "published": "2026-12-28T01:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Political",
+          "title": "China presses ahead with anti-corruption drive in 2026 - People's Daily Online",
+          "url": "http://en.people.cn/n3/2026/1228/c90000-20533385.html",
+          "source": "en.people.cn",
+          "published": "2026-12-28T01:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "Commentary: China's economy is built to rise above adversity",
+          "url": "http://en.people.cn/n3/2026/1228/c90000-20533383.html",
+          "source": "en.people.cn",
+          "published": "2026-12-28T01:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "Trump Says He Will Not Sign China Chip Export Control Bill",
+          "url": "https://econotimes.com/Trump-Says-He-Will-Not-Sign-China-Chip-Export-Control-Bill-1790006",
+          "source": "econotimes.com",
+          "published": "2026-12-28T01:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China completes trade barrier investigations into U.S. actions, conclusions to be released at appropriate time: commerce ministry",
+          "url": "http://en.people.cn/n3/2026/1228/c90000-20533388.html",
+          "source": "en.people.cn",
+          "published": "2026-12-28T01:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "Citing pressure of 'damaging ties with China', Trump refuses to sign AI Chip export control bill, allows it to take effect",
+          "url": "http://www.heraldglobe.com/news/279528613/citing-pressure-of-damaging-ties-with-china-trump-refuses-to-sign-ai-chip-export-control-bill-allows-it-to-take-effect",
+          "source": "heraldglobe.com",
+          "published": "2026-12-28T01:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "Trump to allow China AI chip export bill to become law",
+          "url": "https://www.northerndailyleader.com.au/story/9414400/trump-to-allow-china-ai-chip-export-bill-to-become-law/",
+          "source": "northerndailyleader.com.au",
+          "published": "2026-12-28T01:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "Report: Secret study says Air Force wasn't ready for Iran war, risks China conflict",
+          "url": "https://abc7amarillo.com/newsletter-daily/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
+          "source": "abc7amarillo.com",
+          "published": "2026-12-28T01:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Political",
+          "title": "Britain has handed more than \u00a31billion in aid to China and India since ministers pledged to end practice",
+          "url": "https://www.dailymail.com/news/article-16396619/Britain-aid-China-India-ministers.html",
+          "source": "dailymail.com",
+          "published": "2026-12-28T01:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Sanctions",
+          "title": "Burnham is urged to halt China visits until sanction row is over",
+          "url": "https://www.dailymail.com/news/article-16396623/Burnham-urged-halt-China-visits-sanction-row-over.html",
+          "source": "dailymail.com",
+          "published": "2026-12-28T01:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "US, China extend their trade truce by six months, suspending rare earth restrictions",
+          "url": "https://www.hellenicshippingnews.com/us-china-extend-their-trade-truce-by-six-months-suspending-rare-earth-restrictions/",
+          "source": "hellenicshippingnews.com",
+          "published": "2026-12-28T00:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China's Landmark Canal Reduces Shipping Costs, Opens Fresh Trade Horizons | Hellenic Shipping News Worldwide",
+          "url": "https://www.hellenicshippingnews.com/chinas-landmark-canal-reduces-shipping-costs-opens-fresh-trade-horizons/",
+          "source": "hellenicshippingnews.com",
+          "published": "2026-12-28T00:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "Trump's leaked text blames Congress for potential China attack",
+          "url": "https://www.alternet.org/trump-chip-llegislation/",
+          "source": "alternet.org",
+          "published": "2026-12-28T00:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "Trump refuses to sign bill restricting microchip exports to China",
+          "url": "https://www.trend.az/world/4262071.html",
+          "source": "trend.az",
+          "published": "2026-12-28T00:00:00+00:00"
         },
         {
           "country": "China",
@@ -1449,14 +1609,6 @@
           "title": "Intel could score up to $22 billion in China AI chip sales as Nvidia's export freeze pushes tech giants toward an unexpected rival",
           "url": "https://www.techradar.com/pro/intel-jumps-on-new-nvidia-restrictions-to-secure-big-orders-for-its-ai-chips-in-china-two-million-crescent-island-d270-gpus-could-be-worth-usd20-billion",
           "source": "techradar.com",
-          "published": "2026-12-27T23:45:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Economic",
-          "title": "Trump to allow China AI chip export bill to become law",
-          "url": "https://www.bendigoadvertiser.com.au/story/9414400/trump-to-allow-china-ai-chip-export-bill-to-become-law/",
-          "source": "bendigoadvertiser.com.au",
           "published": "2026-12-27T23:45:00+00:00"
         },
         {
@@ -1490,14 +1642,6 @@
           "url": "https://article.wn.com/view/2026/12/27/Secret_Air_Force_study_found_Iran_war_exposed_US_military_vu/",
           "source": "wn.com",
           "published": "2026-12-27T22:45:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Conflict",
-          "title": "Report: Secret study says Air Force wasn't ready for Iran war, risks China conflict",
-          "url": "https://wgme.com/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
-          "source": "wgme.com",
-          "published": "2026-12-27T22:15:00+00:00"
         },
         {
           "country": "China",
@@ -1706,14 +1850,6 @@
           "url": "https://english.news.cn/20261227/3324503a29094c1895f266e0c974cb88/c.html",
           "source": "english.news.cn",
           "published": "2026-12-27T14:00:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Economic",
-          "title": "China completes trade barrier investigations into U.S. actions, conclusions to be released at appropriate time: commerce ministry",
-          "url": "http://www.bignewsnetwork.com/news/279527828/china-completes-trade-barrier-investigations-into-us-actions-conclusions-to-be-released-at-appropriate-time-commerce-ministry",
-          "source": "bignewsnetwork.com",
-          "published": "2026-12-27T13:45:00+00:00"
         },
         {
           "country": "China",
@@ -1974,8 +2110,16 @@
       ]
     },
     "South Africa": {
-      "updated": "2026-12-27T23:45:03.417702+00:00",
+      "updated": "2026-12-28T01:27:24.731093+00:00",
       "articles": [
+        {
+          "country": "South Africa",
+          "topic": "Conflict",
+          "title": "South Africa: Cardinal protests at the 'war on children' in Christmas homily",
+          "url": "https://www.indcatholicnews.com/news/56607",
+          "source": "indcatholicnews.com",
+          "published": "2026-12-28T00:45:00+00:00"
+        },
         {
           "country": "South Africa",
           "topic": "Conflict",
@@ -2043,7 +2187,7 @@
       ]
     },
     "Egypt": {
-      "updated": "2026-12-27T23:45:03.417702+00:00",
+      "updated": "2026-12-28T01:27:24.731093+00:00",
       "articles": [
         {
           "country": "Egypt",
@@ -2112,8 +2256,32 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-27T23:45:03.417702+00:00",
+      "updated": "2026-12-28T01:27:24.731093+00:00",
       "articles": [
+        {
+          "country": "Ethiopia",
+          "topic": "Conflict",
+          "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+          "url": "https://article.wn.com/view/2026/12/27/Sudan_Says_Paramilitaries_Launched_CrossBorder_Attack_From_E_a/",
+          "source": "wn.com",
+          "published": "2026-12-28T01:30:00+00:00"
+        },
+        {
+          "country": "Ethiopia",
+          "topic": "Conflict",
+          "title": "EU urges Ethiopia not to allow territory to be used for attacks on Sudan",
+          "url": "https://sana.sy/en/politics/2372011/",
+          "source": "sana.sy",
+          "published": "2026-12-28T00:45:00+00:00"
+        },
+        {
+          "country": "Ethiopia",
+          "topic": "Conflict",
+          "title": "Sudan declares Ethiopia an aggressor state over border attack",
+          "url": "https://sana.sy/en/middle-east/2372018/",
+          "source": "sana.sy",
+          "published": "2026-12-28T00:45:00+00:00"
+        },
         {
           "country": "Ethiopia",
           "topic": "Conflict",
@@ -2261,8 +2429,16 @@
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-27T23:45:03.417702+00:00",
+      "updated": "2026-12-28T01:27:24.731093+00:00",
       "articles": [
+        {
+          "country": "Indonesia",
+          "topic": "Conflict",
+          "title": "M3.5 earthquake strikes near Sinabang, Indonesia",
+          "url": "https://cedarnews.net/newstasks/1355223/m3-5-earthquake-strikes-near-sinabang-indonesia/",
+          "source": "cedarnews.net",
+          "published": "2026-12-28T01:00:00+00:00"
+        },
         {
           "country": "Indonesia",
           "topic": "Conflict",
@@ -2390,27 +2566,123 @@
           "url": "https://cedarnews.net/newstasks/1349824/m4-0-earthquake-strikes-near-manokwari-indonesia/",
           "source": "cedarnews.net",
           "published": "2026-12-27T04:30:00+00:00"
-        },
-        {
-          "country": "Indonesia",
-          "topic": "Conflict",
-          "title": "M3.1 earthquake strikes near MOLUCCA SEA, Indonesia",
-          "url": "https://cedarnews.net/newstasks/1349084/m3-1-earthquake-strikes-near-molucca-sea-indonesia-2/",
-          "source": "cedarnews.net",
-          "published": "2026-12-27T00:30:00+00:00"
         }
       ]
     },
     "Iran": {
-      "updated": "2026-12-27T23:45:03.417702+00:00",
+      "updated": "2026-12-28T01:27:24.731093+00:00",
       "articles": [
         {
           "country": "Iran",
           "topic": "Sanctions",
           "title": "Yearender: Iran through 2026 -- weathering war and sanctions",
-          "url": "http://www.nepalnational.com/news/279528505/yearender-iran-through-2026-weathering-war-and-sanctions",
-          "source": "nepalnational.com",
-          "published": "2026-12-27T23:45:00+00:00"
+          "url": "http://www.heraldglobe.com/news/279528505/yearender-iran-through-2026-weathering-war-and-sanctions",
+          "source": "heraldglobe.com",
+          "published": "2026-12-28T01:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Political",
+          "title": "How Iran's Deadliest Protests In Decades Unfolded",
+          "url": "http://www.heraldglobe.com/news/279528606/how-iran-deadliest-protests-in-decades-unfolded",
+          "source": "heraldglobe.com",
+          "published": "2026-12-28T01:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Sanctions",
+          "title": "Iran through 2026 -- weathering war and sanctions - People's Daily Online",
+          "url": "http://en.people.cn/n3/2026/1228/c90000-20533397.html",
+          "source": "en.people.cn",
+          "published": "2026-12-28T01:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran's Army takes control, brings down US MQM-170 drone near Hormuz",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/27/784230/irans-army-takes-control-brings-down-us-mqm-170-drone-near-hormuz",
+          "source": "presstv.co.uk",
+          "published": "2026-12-28T01:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Report: Secret study says Air Force wasn't ready for Iran war, risks China conflict",
+          "url": "https://abc7amarillo.com/newsletter-daily/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
+          "source": "abc7amarillo.com",
+          "published": "2026-12-28T01:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Sanctions",
+          "title": "Yearender: Iran through 2026 -- weathering war and sanctions-Xinhua",
+          "url": "https://english.news.cn/20261228/bfdc5ce09edb488bbd9b0a25f3aa1756/c.html",
+          "source": "english.news.cn",
+          "published": "2026-12-28T01:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran says third tanker on fire after mine strike east of Hormuz | Hellenic Shipping News Worldwide",
+          "url": "https://www.hellenicshippingnews.com/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz/",
+          "source": "hellenicshippingnews.com",
+          "published": "2026-12-28T00:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Political",
+          "title": "US Seeks to Break Diplomatic Deadlock with Iran",
+          "url": "https://diplomat.so/articles/1704/US-Seeks-to-Break-Diplomatic-Deadlock-with-Iran",
+          "source": "diplomat.so",
+          "published": "2026-12-28T00:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran denounces Israeli strike that eliminated Hezbollah commander",
+          "url": "https://www.israelnationalnews.com/flashes/701696",
+          "source": "israelnationalnews.com",
+          "published": "2026-12-28T00:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Study Finds Air War on Iran Was Deeply Flawed",
+          "url": "https://www.newser.com/story/402339/study-finds-air-war-on-iran-was-deeply-flawed.html",
+          "source": "newser.com",
+          "published": "2026-12-28T00:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "COMMS KNOCKED OUT: Secret Study Finds Iran Disabled US Military Communications At Start Of War",
+          "url": "https://www.theyeshivaworld.com/news/israel-news/2641989/comms-knocked-out-secret-study-finds-iran-disabled-us-military-communications-at-start-of-war.html",
+          "source": "theyeshivaworld.com",
+          "published": "2026-12-28T00:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Joni Ernst Links GOP Midterm Losses to Iran War and Diesel Costs",
+          "url": "https://radaronline.com/p/joni-ernst-blames-donald-trumps-iran-war-fuel-costs-crushing-midterm-defeat/",
+          "source": "radaronline.com",
+          "published": "2026-12-28T00:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump Jr. Says Iran War Made GOP Campaigning Harder",
+          "url": "https://radaronline.com/p/donald-trumps-son-don-jr-breaks-ranks-with-his-father-over-iran-war-and-admits-he-struggled-to-campaign-for-republicans-with-a-straight-face-after-broken-promises/",
+          "source": "radaronline.com",
+          "published": "2026-12-28T00:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Air Force Study Warns of Missile Shortages After Trump's Iran Strikes",
+          "url": "https://radaronline.com/p/donald-trumps-war-iran-america-china-pentagon-study-warns-rebuild-weapons-stockpiles/",
+          "source": "radaronline.com",
+          "published": "2026-12-28T00:00:00+00:00"
         },
         {
           "country": "Iran",
@@ -2427,14 +2699,6 @@
           "url": "https://www.sfexaminer.com/secret-report-found-air-force-was-unprepared-for-iran-war/article_c9f5fb50-7b75-5f9a-9618-add8bd732b3b.html",
           "source": "sfexaminer.com",
           "published": "2026-12-27T23:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran denounces Israeli strike that eliminated Hezbollah commander",
-          "url": "https://www.israelnationalnews.com/news/439724",
-          "source": "israelnationalnews.com",
-          "published": "2026-12-27T23:30:00+00:00"
         },
         {
           "country": "Iran",
@@ -2483,14 +2747,6 @@
           "url": "https://slate.com/podcasts/slate-money/2026/12/stock-market-2026-ai-iran-war-shaped-economy-oil-sam-ro",
           "source": "slate.com",
           "published": "2026-12-27T22:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Report: Secret study says Air Force wasn't ready for Iran war, risks China conflict",
-          "url": "https://wgme.com/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
-          "source": "wgme.com",
-          "published": "2026-12-27T22:15:00+00:00"
         },
         {
           "country": "Iran",
@@ -3079,8 +3335,48 @@
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-27T23:45:03.417702+00:00",
+      "updated": "2026-12-28T01:27:24.731093+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Hezbollah commander killed in Israel strikes on Lebanon as Houthi attack in Saudi Arabia leaves two dead",
+          "url": "https://www.afr.com/world/middle-east/israel-kills-hezbollah-commander-as-middle-east-tensions-flare-20261228-p61oye",
+          "source": "afr.com",
+          "published": "2026-12-28T01:15:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Yemen strikes strategic Saudi sites after airstrike kills 18 at Ta'izz market",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/27/784228/yemen-announces-strikes-on-saudi-power-military-sites-after-deadly-airstrikes",
+          "source": "presstv.co.uk",
+          "published": "2026-12-28T01:15:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Saudi Air Defenses Intercept Houthi Drones Targeting Kingdom's West",
+          "url": "https://www.almontasaf.net/news156294.html",
+          "source": "almontasaf.net",
+          "published": "2026-12-28T01:00:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Economic",
+          "title": "Syria, Saudi Arabia sign deal to modernize truck fleet, boost trade",
+          "url": "https://sana.sy/en/economic/2372030/",
+          "source": "sana.sy",
+          "published": "2026-12-28T00:45:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Economic",
+          "title": "International Business: UAE and India lead destinations for Saudi non-oil exports in November",
+          "url": "https://www.gdnonline.com:443/Details/1417009/UAE-and-India-lead-destinations-for-Saudi-non-oil-exports-in-November",
+          "source": "gdnonline.com",
+          "published": "2026-12-28T00:15:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Conflict",
@@ -3444,8 +3740,16 @@
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-27T23:45:03.417702+00:00",
+      "updated": "2026-12-28T01:27:24.731093+00:00",
       "articles": [
+        {
+          "country": "United Arab Emirates",
+          "topic": "Economic",
+          "title": "International Business: UAE and India lead destinations for Saudi non-oil exports in November",
+          "url": "https://www.gdnonline.com:443/Details/1417009/UAE-and-India-lead-destinations-for-Saudi-non-oil-exports-in-November",
+          "source": "gdnonline.com",
+          "published": "2026-12-28T00:15:00+00:00"
+        },
         {
           "country": "United Arab Emirates",
           "topic": "Conflict",
