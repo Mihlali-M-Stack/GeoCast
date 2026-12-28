@@ -2,8 +2,16 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-28T07:44:28.697112+00:00",
+      "updated": "2026-12-28T09:18:03.090660+00:00",
       "articles": [
+        {
+          "country": "Brazil",
+          "topic": "Political",
+          "title": "Brazil Court Weighs Probe of 3 Justices",
+          "url": "https://www.riotimesonline.com/the-big-read-brazil-28-december-2026/",
+          "source": "riotimesonline.com",
+          "published": "2026-12-28T09:00:00+00:00"
+        },
         {
           "country": "Brazil",
           "topic": "Economic",
@@ -47,8 +55,96 @@
       ]
     },
     "Russia": {
-      "updated": "2026-12-28T07:44:28.697112+00:00",
+      "updated": "2026-12-28T09:18:03.090660+00:00",
       "articles": [
+        {
+          "country": "Russia",
+          "topic": "Political",
+          "title": "Russian assets in Australia: Calls mount for government to seize and repurpose billions to fund Ukraine's defence",
+          "url": "https://www.smh.com.au/politics/federal/where-is-russia-s-missing-7b-in-australian-dollars-canberra-urged-to-act-20261228-p61kwv.html",
+          "source": "smh.com.au",
+          "published": "2026-12-28T09:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian strike kills three in Ukraine",
+          "url": "https://punchng.com/russian-strike-kills-three-in-ukraine/",
+          "source": "punchng.com",
+          "published": "2026-12-28T09:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Zelensky Warns of Massive Russian Attack Before New Year's Truce",
+          "url": "https://www.hngn.com/articles/274254/20261227/zelensky-warns-massive-russian-attack-before-new-years-truce.htm",
+          "source": "hngn.com",
+          "published": "2026-12-28T09:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Sanctions",
+          "title": "Sanctioned Russian MP Demands Answers Over Ukrainian 'Squatters' in His Torrevieja Apartment - The Leader",
+          "url": "https://theleader.info/2026/12/28/sanctioned-russian-mp-demands-answers-over-ukrainian-squatters-in-his-torrevieja-apartment/",
+          "source": "theleader.info",
+          "published": "2026-12-28T09:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Political",
+          "title": "Moscow plane sees prisoner swap mid-air on Russian government plane",
+          "url": "https://www.thenews.com.pk/latest/1429388-moscow-plane-sees-prisoner-swap-mid-air-on-russian-government-plane",
+          "source": "thenews.com.pk",
+          "published": "2026-12-28T08:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukrainian Red Cross aids victims of Russian attack on Mykolaiv",
+          "url": "https://en.interfax.com.ua/news/general/1258476.html",
+          "source": "interfax.com.ua",
+          "published": "2026-12-28T08:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Why Russia's war against Ukraine won't end in 2027 \u2013 POLITICO",
+          "url": "https://www.politico.eu/article/russia-war-against-ukraine-will-continue-in-2027/",
+          "source": "politico.eu",
+          "published": "2026-12-28T08:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Volodymyr Zelensky: Russia struck with Ukraine-produced ballistic missiles for first time",
+          "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919551",
+          "source": "jpost.com",
+          "published": "2026-12-28T08:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Hell from late January 2027: NATO colonel warns Russia will launch extremely harsh strikes on Ukraine",
+          "url": "https://www.bankingnews.gr/diethni/articles/919516/hell-from-late-january-2027-nato-colonel-warns-russia-will-launch-extremely-harsh-strikes-on-ukraine",
+          "source": "bankingnews.gr",
+          "published": "2026-12-28T08:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine War, Day 1,768: Kyiv's 1st Strike Inside Russia With Only Domestically-Made Missiles",
+          "url": "https://eaworldview.com/2026/12/ukraine-war-russia-kyiv-strike-domestic-missiles/",
+          "source": "eaworldview.com",
+          "published": "2026-12-28T08:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian strikes kill at least 13 people across Ukraine",
+          "url": "https://pajhwok.com/2026/12/28/russian-strikes-kill-at-least-13-people-across-ukraine/",
+          "source": "pajhwok.com",
+          "published": "2026-12-28T08:00:00+00:00"
+        },
         {
           "country": "Russia",
           "topic": "Conflict",
@@ -79,14 +175,6 @@
           "title": "Finnish Fighters Down Suspected Russian Cruise Missile",
           "url": "https://aero-news.net:443/index.cfm?do=main.textpost&id=44D2A98A-D33B-4705-89F1-14FEA55FD24C",
           "source": "aero-news.net",
-          "published": "2026-12-28T07:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Political",
-          "title": "Russian assets in Australia: Calls mount for government to seize and repurpose billions to fund Ukraine's defence",
-          "url": "https://www.theage.com.au/politics/federal/where-is-russia-s-missing-7b-in-australian-dollars-canberra-urged-to-act-20261228-p61kwv.html",
-          "source": "theage.com.au",
           "published": "2026-12-28T07:15:00+00:00"
         },
         {
@@ -1152,84 +1240,148 @@
           "url": "https://www.aol.co.uk/articles/russia-suspected-chilling-gps-hack-080500000.html",
           "source": "aol.co.uk",
           "published": "2026-12-27T09:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian strike on Odesa region sets warehouses on fire",
-          "url": "https://cedarnews.net/newstasks/1350838/russian-strike-odesa-region-sets-warehouses-fire/",
-          "source": "cedarnews.net",
-          "published": "2026-12-27T09:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "World News: Russia pounds Kyiv with missiles as Christmas ceasefire expires",
-          "url": "https://www.gdnonline.com:443/Details/1416969/Russia-pounds-Kyiv-with-missiles-as-Christmas-ceasefire-expires",
-          "source": "gdnonline.com",
-          "published": "2026-12-27T09:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Zelenskyy warns of potential 'massive' Russian attack ahead of New Year",
-          "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
-          "source": "euronews.com",
-          "published": "2026-12-27T09:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Cyber",
-          "title": "Suspected Russian GPS hacking hits thousands of UK commercial flights: Report",
-          "url": "https://aa.com.tr/en/eurasia/suspected-russian-gps-hacking-hits-thousands-of-uk-commercial-flights-report/4172139",
-          "source": "aa.com.tr",
-          "published": "2026-12-27T09:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-          "url": "https://www.surinametimes.com/artikel/russia-resumes-strikes-across-ukraine-after-ceasefire-ends",
-          "source": "surinametimes.com",
-          "published": "2026-12-27T08:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia strikes Ukraine energy sites and cargo ship",
-          "url": "https://www.straitstimes.com/world/europe/russia-says-it-struck-cargo-vessel-near-ukraines-odesa",
-          "source": "straitstimes.com",
-          "published": "2026-12-27T08:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia Strikes Ukraine's Military and Energy Facilities",
-          "url": "https://sputnikglobe.com/20261227/russia-strikes-ukraines-military-and-energy-facilities-1125309772.html",
-          "source": "sputnikglobe.com",
-          "published": "2026-12-27T08:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Ukraine War, Day 1,767: Zelensky Warns of Russia's \"Massive Attack\" Before New Year's Ceasefire",
-          "url": "https://eaworldview.com/2026/12/ukraine-war-zelensky-warns-of-russia-massive-attacks-before-new-years-ceasefire/",
-          "source": "eaworldview.com",
-          "published": "2026-12-27T08:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "NATO 'running' toward war with Russia - retired US Army officer",
-          "url": "http://www.europesun.com/news/279527101/nato-running-toward-war-with-russia-retired-us-army-officer",
-          "source": "europesun.com",
-          "published": "2026-12-27T08:15:00+00:00"
         }
       ]
     },
     "India": {
-      "updated": "2026-12-28T07:44:28.697112+00:00",
+      "updated": "2026-12-28T09:18:03.090660+00:00",
       "articles": [
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Ex-ministers, MPs asking India to occupy Bangladesh and install them in power, Speaker Hafiz Uddin says",
+          "url": "https://bdnews24.com/politics/i3crcdke37",
+          "source": "bdnews24.com",
+          "published": "2026-12-28T09:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Bangladesh unrest: India asks its citizens to restrict movements, exercise caution",
+          "url": "https://www.tribuneindia.com/news/world/bangladesh-unrest-india-asks-its-citizens-to-restrict-movements-exercise-caution/",
+          "source": "tribuneindia.com",
+          "published": "2026-12-28T08:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India-Bangladesh Trade Halted at Petrapole, Ghojadanga Amid Hasina's Planned Return",
+          "url": "https://www.asianage.com/nation/current-affairs/india-bangladesh-trade-halted-at-petrapole-ghojadanga-amid-hasinas-planned-return-2017968",
+          "source": "asianage.com",
+          "published": "2026-12-28T08:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Union Minister Celebrates India's Top Spot in Milk Production, Empowering Rural Livelihoods",
+          "url": "https://www.sentinelassam.com/more-news/national-news/union-minister-celebrates-indias-top-spot-in-milk-production-empowering-rural-livelihoods",
+          "source": "sentinelassam.com",
+          "published": "2026-12-28T08:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Dr. Jitendra Singh takes up Bilawar-Basoli-Bani-Bhaderwah Railway Line proposal with Railway Minister Sh Ashwini Vaishnaw - India Education | Latest Education News | Global Educational News",
+          "url": "https://indiaeducationdiary.in/dr-jitendra-singh-takes-up-bilawar-basoli-bani-bhaderwah-railway-line-proposal-with-railway-minister-sh-ashwini-vaishnaw/",
+          "source": "indiaeducationdiary.in",
+          "published": "2026-12-28T08:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Cyber",
+          "title": "Indian Banks Face Cybersecurity Threats: Multiple Incidents Reported in December",
+          "url": "https://dailypioneer.com/business/indian-banks-cybersecurity-incidents-december-2026",
+          "source": "dailypioneer.com",
+          "published": "2026-12-28T08:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "A year in protest, the movements that brought India to the streets in 2026",
+          "url": "https://dailypioneer.com/india/a-year-in-protest-from-neet-paper-leak-to-tribal-rights-what-brought-indians-to-the-streets-in-2026",
+          "source": "dailypioneer.com",
+          "published": "2026-12-28T08:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Union Home Minister and Minister of Cooperation Amit Shah inaugurates and lays the foundation stones for development projects worth approximately \u20b91,038 crore in the Sanand Assembly constituency in Ahmedabad - India Education | Latest Education News | Global Educational News",
+          "url": "https://indiaeducationdiary.in/union-home-minister-and-minister-of-cooperation-amit-shah-inaugurates-and-lays-the-foundation-stones-for-development-projects-worth-approximately-%E2%82%B91038-crore-in-the-sanand-assembly-constituen/",
+          "source": "indiaeducationdiary.in",
+          "published": "2026-12-28T08:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah performs Bhoomi Pujan ceremony for Sindhi Cultural Centre and inaugurates and lays foundation stones for various development projects of Ahmedabad Municipal Corporation in Ahmedabad, Gujarat - India Education | Latest Education News | Global Educational News",
+          "url": "https://indiaeducationdiary.in/union-home-minister-and-minister-of-cooperation-shri-amit-shah-performs-bhoomi-pujan-ceremony-for-sindhi-cultural-centre-and-inaugurates-and-lays-foundation-stones-for-various-development-projects-of/",
+          "source": "indiaeducationdiary.in",
+          "published": "2026-12-28T08:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "MEA urges Indian nationals in Bangladesh to exercise caution, avoid protest-hit areas",
+          "url": "https://www.prokerala.com/news/articles/a1854410.html",
+          "source": "prokerala.com",
+          "published": "2026-12-28T08:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Ousted Bangladesh PM Sheikh Hasina reaches Indian side of border for risky return amid unrest",
+          "url": "https://www.nbcnews.com/world/asia/bangladesh-sheikh-hasina-attempting-return-exile-india-rcna616706",
+          "source": "nbcnews.com",
+          "published": "2026-12-28T08:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Shooting at Sikh Gurudwara, California: Indian Consulate expresses concern as six people are hospitalised",
+          "url": "https://cedarnews.net/newstasks/1356946/shooting-sikh-gurudwara-california-indian-consulate-expresses/",
+          "source": "cedarnews.net",
+          "published": "2026-12-28T08:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Ousted Bangladesh PM Hasina reaches Indian side of border for risky return amid unrest",
+          "url": "https://www.geo.tv/latest/696742-ousted-former-bangladesh-pm-hasina-nears-border-for-risky-return",
+          "source": "geo.tv",
+          "published": "2026-12-28T08:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Bank of India shares fall 10% in 10 days after 3rd cyber attack disclosure this month; should you buy, sell or hold?",
+          "url": "https://www.livemint.com/market/stock-market-news/bank-of-india-share-price-fall-10-in-10-days-after-3rd-cyber-attack-disclosure-this-month-should-you-buy-sell-or-hold-11798440075203.html",
+          "source": "livemint.com",
+          "published": "2026-12-28T08:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "India advises citizens in Bangladesh to restrict movement, avoid protest sites amid unrest",
+          "url": "https://www.thehindubusinessline.com/news/india-advises-citizens-in-bangladesh-to-restrict-movement-avoid-protest-sites-amid-unrest/article71864276.ece",
+          "source": "thehindubusinessline.com",
+          "published": "2026-12-28T08:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India's free trade ambitions could face challenges unless it addresses its carbon emissions",
+          "url": "https://www.livemint.com/opinion/online-views/high-carbon-emissions-could-hobble-india-s-free-trade-push-11798367677368.html",
+          "source": "livemint.com",
+          "published": "2026-12-28T08:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Cyber",
+          "title": "AI cyberattacks could put every Indian business at risk: Rubrik",
+          "url": "https://themobileindian.com/news/ai-cyberattacks-could-put-every-indian-business-at-risk-rubrik",
+          "source": "themobileindian.com",
+          "published": "2026-12-28T08:00:00+00:00"
+        },
         {
           "country": "India",
           "topic": "Political",
@@ -1305,14 +1457,6 @@
         {
           "country": "India",
           "topic": "Economic",
-          "title": "India-Bangladesh Trade Halted at Petrapole, Ghojadanga Amid Hasina's Planned Return",
-          "url": "https://www.deccanchronicle.com/nation/current-affairs/india-bangladesh-trade-halted-at-petrapole-ghojadanga-amid-hasinas-planned-return-2017967",
-          "source": "deccanchronicle.com",
-          "published": "2026-12-28T07:15:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
           "title": "Donald Trump threw tariffs, visa hurdles and tantrums at India. Then came the trade deal",
           "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/donald-trump-threw-tariffs-visa-hurdles-and-tantrums-at-india-then-came-the-trade-deal/articleshow/137099655.cms",
           "source": "indiatimes.com",
@@ -1356,14 +1500,6 @@
           "title": "Rupee vs US dollar: Indian currency drops 9 paise in early trade",
           "url": "https://www.deccanherald.com/business/markets/rupee-falls-9-paise-to-9310-against-us-dollar-in-early-trade-4269603",
           "source": "deccanherald.com",
-          "published": "2026-12-28T06:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "Ousted Bangladesh PM Hasina reaches Indian side of border for risky return amid unrest",
-          "url": "https://kathmandupost.com/world/2026/12/28/ousted-bangladesh-pm-hasina-reaches-indian-side-of-border-for-risky-return-amid-unrest",
-          "source": "kathmandupost.com",
           "published": "2026-12-28T06:30:00+00:00"
         },
         {
@@ -1965,36 +2101,44 @@
           "url": "https://www.oneindia.com/international/iran-based-pakistanis-allegedly-directed-attacks-on-jewish-sites-in-india-through-3-indian-recruits-8301173.html",
           "source": "oneindia.com",
           "published": "2026-12-27T09:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "India-Bangladesh trade halted at Petrapole border amid Sheikh Hasina's planned return",
-          "url": "https://www.tribuneindia.com/news/india/trade-at-petrapole-border-closed-as-bangladesh-agents-refuse-goods-amid-hasinas-planned-return/",
-          "source": "tribuneindia.com",
-          "published": "2026-12-27T09:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "India's economy grows nearly 8%, exports touch USD 860bn: PM lists India's 2026 milestones in Mann Ki Baat",
-          "url": "https://www.tribuneindia.com/news/india/indias-economy-grows-nearly-8-exports-touch-usd-860bn-pm-lists-indias-2026-milestones-in-mann-ki-baat/",
-          "source": "tribuneindia.com",
-          "published": "2026-12-27T09:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Cyber",
-          "title": "Cybersecurity In India: AI-Driven Threats And Government's Response",
-          "url": "https://www.rediff.com/business/report/ai-driven-cyberattacks-hit-india-in-2026-govt-tightens-rules/20261227.htm",
-          "source": "rediff.com",
-          "published": "2026-12-27T08:15:00+00:00"
         }
       ]
     },
     "China": {
-      "updated": "2026-12-28T07:44:28.697112+00:00",
+      "updated": "2026-12-28T09:18:03.090660+00:00",
       "articles": [
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China urges U.S. to heed concerns over export control legislation",
+          "url": "https://en.people.cn/n3/2026/1228/c90000-20533882.html",
+          "source": "en.people.cn",
+          "published": "2026-12-28T09:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "Secret RAND study warns Iran air war exposed US gaps, threatens China readiness: Report",
+          "url": "http://www.newyorktelegraph.com/news/279528967/secret-rand-study-warns-iran-air-war-exposed-us-gaps-threatens-china-readiness-report",
+          "source": "newyorktelegraph.com",
+          "published": "2026-12-28T09:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China Robot Dog Export Rules Start Tuesday: Payload Counts Toward License Weight",
+          "url": "https://www.techtimes.com/articles/333035/20261227/china-robot-dog-export-rules-start-tuesday-payload-counts-toward-license-weight.htm",
+          "source": "techtimes.com",
+          "published": "2026-12-28T09:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "Trump lets chip export control bill targeting China become law without signing - Philippine Canadian Inquirer Nationwide Filipino Newspaper",
+          "url": "https://canadianinquirer.net/2026/12/28/trump-lets-chip-export-control-bill-targeting-china-become-law-without-signing/",
+          "source": "canadianinquirer.net",
+          "published": "2026-12-28T08:00:00+00:00"
+        },
         {
           "country": "China",
           "topic": "Conflict",
@@ -2017,14 +2161,6 @@
           "title": "Secret US Air Force study flags failures in Iran war, warns of China risks",
           "url": "https://www.business-standard.com/world-news/secret-us-air-force-study-flags-failures-in-iran-war-warns-of-china-risks-126122800265_1.html",
           "source": "business-standard.com",
-          "published": "2026-12-28T07:30:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Conflict",
-          "title": "Secret RAND study warns Iran air war exposed US gaps, threatens China readiness: Report",
-          "url": "http://www.batonrougepost.com/news/279528967/secret-rand-study-warns-iran-air-war-exposed-us-gaps-threatens-china-readiness-report",
-          "source": "batonrougepost.com",
           "published": "2026-12-28T07:30:00+00:00"
         },
         {
@@ -2874,58 +3010,18 @@
           "url": "http://www.southeastasiapost.com/news/279527129/brazilian-president-lula-aspires-to-outsize-india-china-in-army-support-frames-it-as-democratic-force",
           "source": "southeastasiapost.com",
           "published": "2026-12-27T10:00:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Cyber",
-          "title": "Hackers using AI hit accounts linked to over 50 Chinese payment firms, Caixin reports \u00b7 Digg",
-          "url": "https://digg.com/world-business/4anvnzua",
-          "source": "digg.com",
-          "published": "2026-12-27T09:15:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Cyber",
-          "title": "AI-powered hacking hits over 50 Chinese payment firms",
-          "url": "https://www.dealstreetasia.com/stories/ai-powered-hacking-hits-over-50-chinese-payment-firms-505050",
-          "source": "dealstreetasia.com",
-          "published": "2026-12-27T09:15:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Cyber",
-          "title": "AI-powered hack hits over 50 Chinese payment firms: Report",
-          "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096",
-          "source": "channelnewsasia.com",
-          "published": "2026-12-27T09:00:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Cyber",
-          "title": "Chinese payment firms get hit with AI cyberattack",
-          "url": "https://www.thenews.com.pk/latest/1429268-chinese-payment-firms-get-hit-with-ai-cyberattack",
-          "source": "thenews.com.pk",
-          "published": "2026-12-27T08:15:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Conflict",
-          "title": "Naval Aviation Troops Sharpen Skills   - China Military",
-          "url": "http://eng.chinamil.com.cn/2025xb/M_251449/V_251467/16507908.html",
-          "source": "chinamil.com.cn",
-          "published": "2026-12-27T08:00:00+00:00"
         }
       ]
     },
     "South Africa": {
-      "updated": "2026-12-28T07:44:28.697112+00:00",
+      "updated": "2026-12-28T09:18:03.090660+00:00",
       "articles": [
         {
           "country": "South Africa",
           "topic": "Conflict",
           "title": "Zimbabweans Face Renewed Xenophobic Attacks in South Africa",
           "url": "https://allafrica.com/stories/202612280006.html",
-          "source": "allafrica.com",
+          "source": "allAfrica.com",
           "published": "2026-12-28T06:00:00+00:00"
         },
         {
@@ -3003,7 +3099,7 @@
       ]
     },
     "Egypt": {
-      "updated": "2026-12-28T07:44:28.697112+00:00",
+      "updated": "2026-12-28T09:18:03.090660+00:00",
       "articles": [
         {
           "country": "Egypt",
@@ -3072,7 +3168,7 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-28T07:44:28.697112+00:00",
+      "updated": "2026-12-28T09:18:03.090660+00:00",
       "articles": [
         {
           "country": "Ethiopia",
@@ -3273,20 +3369,36 @@
           "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border",
           "source": "aljazeera.com",
           "published": "2026-12-27T11:30:00+00:00"
-        },
-        {
-          "country": "Ethiopia",
-          "topic": "Conflict",
-          "title": "Macron Steps In as Sudan-Ethiopia Tensions Raise Fears of Regional War",
-          "url": "https://chimpreports.com/macron-steps-in-as-sudan-ethiopia-tensions-raise-fears-of-regional-war/",
-          "source": "chimpreports.com",
-          "published": "2026-12-27T09:15:00+00:00"
         }
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-28T07:44:28.697112+00:00",
+      "updated": "2026-12-28T09:18:03.090660+00:00",
       "articles": [
+        {
+          "country": "Indonesia",
+          "topic": "Conflict",
+          "title": "M3.6 earthquake strikes near SOUTHWEST OF SUMATRA, Indonesia",
+          "url": "https://cedarnews.net/newstasks/1357239/m3-6-earthquake-strikes-near-southwest-of-sumatra-indonesia/",
+          "source": "cedarnews.net",
+          "published": "2026-12-28T09:15:00+00:00"
+        },
+        {
+          "country": "Indonesia",
+          "topic": "Conflict",
+          "title": "M3.6 earthquake strikes near MOLUCCA SEA, Indonesia",
+          "url": "https://cedarnews.net/newstasks/1357057/m3-6-earthquake-strikes-near-molucca-sea-indonesia-2/",
+          "source": "cedarnews.net",
+          "published": "2026-12-28T08:30:00+00:00"
+        },
+        {
+          "country": "Indonesia",
+          "topic": "Economic",
+          "title": "Indonesia Lifts FX Earnings Conversion Cap for Natural Resources Exporters",
+          "url": "https://english.kontan.co.id/news/indonesia-lifts-fx-earnings-conversion-cap-for-natural-resources-exporters",
+          "source": "kontan.co.id",
+          "published": "2026-12-28T08:00:00+00:00"
+        },
         {
           "country": "Indonesia",
           "topic": "Conflict",
@@ -3410,32 +3522,80 @@
         {
           "country": "Indonesia",
           "topic": "Conflict",
-          "title": "M3.6 earthquake strikes near MOLUCCA SEA, Indonesia",
-          "url": "https://cedarnews.net/newstasks/1352193/m3-6-earthquake-strikes-near-molucca-sea-indonesia/",
-          "source": "cedarnews.net",
-          "published": "2026-12-27T14:00:00+00:00"
-        },
-        {
-          "country": "Indonesia",
-          "topic": "Conflict",
           "title": "M3.3 earthquake strikes near Lembar, Indonesia",
           "url": "https://cedarnews.net/newstasks/1351741/m3-3-earthquake-strikes-near-lembar-indonesia/",
           "source": "cedarnews.net",
           "published": "2026-12-27T12:30:00+00:00"
-        },
-        {
-          "country": "Indonesia",
-          "topic": "Conflict",
-          "title": "M3.7 earthquake strikes near Pelabuhanratu, Indonesia",
-          "url": "https://cedarnews.net/newstasks/1350558/m3-7-earthquake-strikes-near-pelabuhanratu-indonesia/",
-          "source": "cedarnews.net",
-          "published": "2026-12-27T08:00:00+00:00"
         }
       ]
     },
     "Iran": {
-      "updated": "2026-12-28T07:44:28.697112+00:00",
+      "updated": "2026-12-28T09:18:03.090660+00:00",
       "articles": [
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Mideast Stocks: Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
+          "url": "https://www.zawya.com/en/capital-markets/mideast-stocks-most-gulf-markets-fall-as-tanker-attacks-saudi-houthi-hostilities-and-iran-risks-weigh-3297906",
+          "source": "zawya.com",
+          "published": "2026-12-28T09:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Secret RAND study warns Iran air war exposed US gaps, threatens China readiness: Report",
+          "url": "http://www.newyorktelegraph.com/news/279528967/secret-rand-study-warns-iran-air-war-exposed-us-gaps-threatens-china-readiness-report",
+          "source": "newyorktelegraph.com",
+          "published": "2026-12-28T09:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Economic",
+          "title": "Iran plans to boost petroleum product exports, reduce crude oil shipments",
+          "url": "https://www.trend.az/iran/4262159.html",
+          "source": "trend.az",
+          "published": "2026-12-28T09:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran reacts as US announces military strikes on Cuba",
+          "url": "https://www.moneycontrol.com/world/iran-reacts-as-us-announces-military-strikes-on-cuba-article-14112415.html",
+          "source": "moneycontrol.com",
+          "published": "2026-12-28T09:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+          "url": "https://tribune.com.pk/story/2647806/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks",
+          "source": "tribune.com.pk",
+          "published": "2026-12-28T09:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Wyoming taxpayers on the hook for $97 million for Iran war",
+          "url": "http://www.iranherald.com/news/279528708/wyoming-taxpayers-on-the-hook-for-97-million-for-iran-war",
+          "source": "iranherald.com",
+          "published": "2026-12-28T08:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Arab News | Iran condemns US 'military aggression' against Cuba",
+          "url": "https://www.arabnews.com/world/iran-condemns-us-military-aggression-against-cuba-3018008",
+          "source": "arabnews.com",
+          "published": "2026-12-28T08:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Arab News | Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+          "url": "https://www.arabnews.com/energy/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-3018003",
+          "source": "arabnews.com",
+          "published": "2026-12-28T08:00:00+00:00"
+        },
         {
           "country": "Iran",
           "topic": "Conflict",
@@ -3467,22 +3627,6 @@
           "url": "https://www.business-standard.com/world-news/secret-us-air-force-study-flags-failures-in-iran-war-warns-of-china-risks-126122800265_1.html",
           "source": "business-standard.com",
           "published": "2026-12-28T07:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Secret RAND study warns Iran air war exposed US gaps, threatens China readiness: Report",
-          "url": "http://www.batonrougepost.com/news/279528967/secret-rand-study-warns-iran-air-war-exposed-us-gaps-threatens-china-readiness-report",
-          "source": "batonrougepost.com",
-          "published": "2026-12-28T07:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
-          "url": "https://www.aol.com/articles/oil-falls-us-push-direct-022222000.html",
-          "source": "aol.com",
-          "published": "2026-12-28T07:00:00+00:00"
         },
         {
           "country": "Iran",
@@ -4291,60 +4435,44 @@
           "url": "https://naharnet.com/stories/en/324658-iraq-security-source-denies-reported-strike-in-pro-iran-group-s-stronghold",
           "source": "naharnet.com",
           "published": "2026-12-27T09:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Political",
-          "title": "A Year ago, Protests rocked Iran \u2013 despite a Turbulent 12 months, Islamic Republic exudes Control",
-          "url": "https://www.juancole.com/2026/12/protests-turbulent-republic.html",
-          "source": "juancole.com",
-          "published": "2026-12-27T08:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Political",
-          "title": "Iran president says electricity supply to Afghanistan could be discussed in water talks | Ariana News",
-          "url": "https://www.ariananews.af/iran-president-says-electricity-supply-to-afghanistan-could-be-discussed-in-water-talks/",
-          "source": "ariananews.af",
-          "published": "2026-12-27T08:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US War on Iran, Day 303: Israel Assassinates Senior Hezbollah Commander Near Beirut",
-          "url": "https://eaworldview.com/2026/12/us-war-on-iran-beirut-israel-assassinates-senior-hezbollah-commander/",
-          "source": "eaworldview.com",
-          "published": "2026-12-27T08:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran's FM says reopening Strait of Hormuz depends on US halting 'aggression' and ending war  - International",
-          "url": "https://www.dailymirror.lk/breaking-news/Irans-FM-says-reopening-Strait-of-Hormuz-depends-on-US-halting-aggression-and-ending-war/108-358050",
-          "source": "dailymirror.lk",
-          "published": "2026-12-27T08:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump praises 'good guy' John McEntee \u2014 then scolds his former aide over Iran war criticism",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-mcentee-vance-iran-gop-b3108353.html",
-          "source": "independent.co.uk",
-          "published": "2026-12-27T07:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "ICYMI: From the Entry/Exit System to the Iran war, these are the biggest stories in travel from 2026",
-          "url": "https://www.euronews.com/2026/12/27/icymi-from-the-entryexit-system-to-the-iran-war-these-are-the-biggest-stories-in-travel-fr",
-          "source": "euronews.com",
-          "published": "2026-12-27T07:45:00+00:00"
         }
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-28T07:44:28.697112+00:00",
+      "updated": "2026-12-28T09:18:03.090660+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Economic",
+          "title": "Arab News | Saudi Arabia, Syria step up agricultural investment and trade ties",
+          "url": "https://www.arabnews.com/business/saudi-arabia-syria-step-up-agricultural-investment-and-trade-ties-3018014",
+          "source": "arabnews.com",
+          "published": "2026-12-28T09:15:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Mideast Stocks: Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
+          "url": "https://www.zawya.com/en/capital-markets/mideast-stocks-most-gulf-markets-fall-as-tanker-attacks-saudi-houthi-hostilities-and-iran-risks-weigh-3297906",
+          "source": "zawya.com",
+          "published": "2026-12-28T09:15:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Political",
+          "title": "Saudi-led coalition rejects Houthi claims it targeted presidential palace in Yemen's capital",
+          "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-rejects-houthi-claims-it-targeted-presidential-palace-in-yemens-capital/4172838",
+          "source": "aa.com.tr",
+          "published": "2026-12-28T08:30:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Yemen \u00e2\u20ac\u2122s Houthis claim responsibility for fresh attacks on Saudi power infrastructure",
+          "url": "https://blueprint.ng/yemen-s-houthis-claim-responsibility-for-fresh-attacks-on-saudi-power-infrastructure/",
+          "source": "blueprint.ng",
+          "published": "2026-12-28T08:15:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Conflict",
@@ -4672,67 +4800,19 @@
           "url": "https://www.zawya.com/en/economy/saudi-arabias-merchandise-trade-surplus-surges-159.8-in-october-3224659",
           "source": "zawya.com",
           "published": "2026-12-27T09:30:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Yemen Fighting Kills Nine as Houthi-Saudi Clashes Escalate",
-          "url": "https://www.khaama.com/yemen-fighting-houthi-saudi-attacks/",
-          "source": "khaama.com",
-          "published": "2026-12-27T09:15:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Tanker catches fire after projectile strike off Saudi Arabia: UK maritime agency",
-          "url": "https://aa.com.tr/en/middle-east/tanker-catches-fire-after-projectile-strike-off-saudi-arabia-uk-maritime-agency/4172272",
-          "source": "aa.com.tr",
-          "published": "2026-12-27T09:15:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Political",
-          "title": "Saudi-led coalition intercepts 2 Houthi drones targeting western Saudi Arabia",
-          "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-2-houthi-drones-targeting-western-saudi-arabia/4172204",
-          "source": "aa.com.tr",
-          "published": "2026-12-27T09:15:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Houthis' Missile Kills 2 in Riyadh, as their Troops advance on Taiz: Saudi Setbacks",
-          "url": "https://www.juancole.com/2026/12/houthis-missile-setbacks.html",
-          "source": "juancole.com",
-          "published": "2026-12-27T08:45:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Two killed, 24 injured in Riyadh after Houthi missile attack, says Saudi's DCD",
-          "url": "http://www.indiagazette.com/news/279527131/two-killed-24-injured-in-riyadh-after-houthi-missile-attack-says-saudi-dcd",
-          "source": "indiagazette.com",
-          "published": "2026-12-27T08:30:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Economic",
-          "title": "Middle East Business: Saudi trade surplus surges in October",
-          "url": "https://www.gdnonline.com:443/Details/1416895",
-          "source": "gdnonline.com",
-          "published": "2026-12-27T08:15:00+00:00"
         }
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-28T07:44:28.697112+00:00",
+      "updated": "2026-12-28T09:18:03.090660+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
           "topic": "Conflict",
           "title": "Middle East Business: UAE to welcome 2027 with record-breaking fireworks, drone displays",
-          "url": "https://www.gdnonline.com:443/Details/1417044",
+          "url": "https://www.gdnonline.com:443/Details/1417044/UAE-to-welcome-2027-with-record-breaking-fireworks,-drone-displays",
           "source": "gdnonline.com",
-          "published": "2026-12-28T07:45:00+00:00"
+          "published": "2026-12-28T09:15:00+00:00"
         },
         {
           "country": "United Arab Emirates",
