@@ -2,8 +2,16 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-29T13:14:54.281658+00:00",
+      "updated": "2026-12-29T14:13:48.161399+00:00",
       "articles": [
+        {
+          "country": "Brazil",
+          "topic": "Conflict",
+          "title": "Ghana, Brazil, South Africa and allies condemn U.S. strikes on Cuba",
+          "url": "https://hapakenya.com/2026/12/29/ghana-brazil-south-africa-and-allies-condemn-u-s-strikes-on-cuba/",
+          "source": "hapakenya.com",
+          "published": "2026-12-29T13:45:00+00:00"
+        },
         {
           "country": "Brazil",
           "topic": "Cyber",
@@ -391,15 +399,103 @@
       ]
     },
     "Russia": {
-      "updated": "2026-12-29T13:14:54.281658+00:00",
+      "updated": "2026-12-29T14:13:48.161399+00:00",
       "articles": [
+        {
+          "country": "Russia",
+          "topic": "Sanctions",
+          "title": "Analysis: Ukraine's Long-Range Sanctions in 2026: Russian Losses and Western Divisions",
+          "url": "https://www.kyivpost.com/analysis/93100",
+          "source": "kyivpost.com",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
         {
           "country": "Russia",
           "topic": "Conflict",
           "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
-          "url": "https://www.ksat.com/business/2026/12/29/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile-strike/",
-          "source": "ksat.com",
-          "published": "2026-12-29T13:15:00+00:00"
+          "url": "https://www.wsls.com/business/2026/12/29/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile-strike/",
+          "source": "wsls.com",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia, Ukraine to swap POWs as Kyiv braces for strike",
+          "url": "https://www.singletonargus.com.au/story/9415088/russia-ukraine-to-swap-pows-as-kyiv-braces-for-strike/",
+          "source": "singletonargus.com.au",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian Strikes Kill at Least 7 as Military Warns of Massive Missile Attack",
+          "url": "https://www.kyivpost.com/post/94155",
+          "source": "kyivpost.com",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian Troops in Oleshky Dress as Elderly Women to Evade Drones",
+          "url": "https://www.kyivpost.com/post/94166",
+          "source": "kyivpost.com",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia, Ukraine set to swap 700 prisoners of war as \ufeffKyiv braces for  major missile strike",
+          "url": "https://www.kcci.com/article/russia-ukraine-prisoners-swap-kyiv-missile-strike/74809079",
+          "source": "kcci.com",
+          "published": "2026-12-29T14:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "url": "https://www.the-star.co.ke/news/world/2026-12-29-putin-admits-russian-cruise-missile-entered-finnish-airspace",
+          "source": "the-star.co.ke",
+          "published": "2026-12-29T14:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike - Boston News, Weather, Sports",
+          "url": "https://whdh.com/news/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile-strike/",
+          "source": "whdh.com",
+          "published": "2026-12-29T14:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire \u2013 Ghanamma.com",
+          "url": "https://www.ghanamma.com/2026/12/29/russian-strikes-on-ukraine-kill-at-least-4-cut-power-in-kyiv-ahead-of-planned-holiday-ceasefire-6/",
+          "source": "ghanamma.com",
+          "published": "2026-12-29T14:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Sanctions",
+          "title": "Five suspected of helping Russia evade sanctions and undermine Lithuania's security",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3159125/five-suspected-of-helping-russia-evade-sanctions-and-undermine-lithuania-s-security",
+          "source": "lrt.lt",
+          "published": "2026-12-29T13:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Political",
+          "title": "Russia Hopes to Resume Nuclear Arms Talks With US - Deputy Foreign Minister",
+          "url": "https://sputnikglobe.com/20261229/russia-hopes-to-resume-nuclear-arms-talks-with-us-deputy-foreign-minister-1125321732.html",
+          "source": "sputnikglobe.com",
+          "published": "2026-12-29T13:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian strikes kill three in Ukraine's northeast",
+          "url": "https://www.naharnet.com/stories/en/324712-russian-strikes-kill-three-in-ukraine-s-northeast",
+          "source": "naharnet.com",
+          "published": "2026-12-29T13:45:00+00:00"
         },
         {
           "country": "Russia",
@@ -407,14 +503,6 @@
           "title": "Russian strikes on Ukraine kill 4 and cause new blackouts",
           "url": "https://www.advocate-news.com/2026/12/28/russian-strikes-ukraine-ceasefire/",
           "source": "advocate-news.com",
-          "published": "2026-12-29T13:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia, Ukraine to swap POWs as Kyiv braces for strike",
-          "url": "https://www.illawarramercury.com.au/story/9415088/russia-ukraine-to-swap-pows-as-kyiv-braces-for-strike/",
-          "source": "illawarramercury.com.au",
           "published": "2026-12-29T13:15:00+00:00"
         },
         {
@@ -447,14 +535,6 @@
           "title": "SBU foils murder of district military administration head in Poltava region, identifies Russian organizers of attempt",
           "url": "https://en.interfax.com.ua/news/general/1259207.html",
           "source": "interfax.com.ua",
-          "published": "2026-12-29T12:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia, Ukraine set to swap 700 prisoners of war as \ufeffKyiv braces for  major missile strike",
-          "url": "https://www.wxii12.com/article/russia-ukraine-prisoners-swap-kyiv-missile-strike/74809079",
-          "source": "wxii12.com",
           "published": "2026-12-29T12:45:00+00:00"
         },
         {
@@ -503,14 +583,6 @@
           "title": "Putin Says Russian Missile Fired Into Finland's Airspace Was Unintentional",
           "url": "https://www.theepochtimes.com/world/putin-says-russian-missile-fired-into-finlands-airspace-was-unintentional-6142314",
           "source": "theepochtimes.com",
-          "published": "2026-12-29T12:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire \u2013 Ghanamma.com",
-          "url": "https://www.ghanamma.com/2026/12/29/russian-strikes-on-ukraine-kill-at-least-4-cut-power-in-kyiv-ahead-of-planned-holiday-ceasefire-2/",
-          "source": "ghanamma.com",
           "published": "2026-12-29T12:00:00+00:00"
         },
         {
@@ -608,14 +680,6 @@
           "url": "https://www.winnipegfreepress.com/business/2026/12/29/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile-strike",
           "source": "winnipegfreepress.com",
           "published": "2026-12-29T10:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian strikes kill three in Ukraine's northeast",
-          "url": "https://www.naharnet.com:443/stories/en/324712-russian-strikes-kill-three-in-ukraine-s-northeast",
-          "source": "naharnet.com",
-          "published": "2026-12-29T10:00:00+00:00"
         },
         {
           "country": "Russia",
@@ -1348,14 +1412,6 @@
         {
           "country": "Russia",
           "topic": "Conflict",
-          "title": "Putin admits Russian cruise missile entered Finnish airspace",
-          "url": "https://www.myjoyonline.com/putin-admits-russian-cruise-missile-entered-finnish-airspace/",
-          "source": "myjoyonline.com",
-          "published": "2026-12-28T22:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
           "title": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident | National",
           "url": "https://www.dailygazette.com/hv360/ap/national/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article_a372498e-ea12-5ae7-be72-604c2d15b54b.html",
           "source": "dailygazette.com",
@@ -1944,60 +2000,220 @@
           "url": "https://www.azernews.az/region/270067.html",
           "source": "azernews.az",
           "published": "2026-12-28T16:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "MPs demand better briefing after Russian missile shot down over Finland",
-          "url": "https://yle.fi/a/74-20264215",
-          "source": "yle.fi",
-          "published": "2026-12-28T16:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian strikes kill 4 in Ukraine ahead of 2nd temporary ceasefire - National",
-          "url": "https://globalnews.ca/news/12208143/russia-strikes-deaths-before-2nd-ceasefire/",
-          "source": "globalnews.ca",
-          "published": "2026-12-28T16:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Vladimir Putin admits that Russian missile entered Finnish airspace due to 'technical fault'",
-          "url": "https://www.lbc.co.uk/article/vladimir-putin-russia-finland-5Hjdpyj_2/",
-          "source": "lbc.co.uk",
-          "published": "2026-12-28T15:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "China and Russia warn US attack on Cuba threatens security in Latin America",
-          "url": "https://www.presstv.co.uk/Detail/2026/12/28/784290/china-russia-strongly-condemn-us-aggression-against-cuba",
-          "source": "presstv.co.uk",
-          "published": "2026-12-28T15:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Economic",
-          "title": "Azerbaijan, Russia discuss expanding trade and economic cooperation",
-          "url": "https://www.trend.az/azerbaijan/4262338.html",
-          "source": "trend.az",
-          "published": "2026-12-28T15:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Trump strikes Cuba, but says Warsh's Fed threatens US more than Russia, China",
-          "url": "https://fortune.com/2026/12/28/trump-precision-strike-cuba-warsh-federal-reserve-interest-rates/",
-          "source": "fortune.com",
-          "published": "2026-12-28T15:30:00+00:00"
         }
       ]
     },
     "India": {
-      "updated": "2026-12-29T13:14:54.281658+00:00",
+      "updated": "2026-12-29T14:13:48.161399+00:00",
       "articles": [
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Egypt eyes BrahMos missiles & joint production with India",
+          "url": "https://organiser.org/2026/12/29/435247/defence/egypt-eyes-brahmos-missiles-explores-joint-production-and-defence-technology-cooperation-with-india/",
+          "source": "organiser.org",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Cyber",
+          "title": "Ten Indian lenders report cyber incidents in fortnight; Bandhan Bank, BOI and Axis Bank say operations unaffected",
+          "url": "http://www.utahindependent.com/news/279531728/ten-indian-lenders-report-cyber-incidents-in-fortnight-bandhan-bank-boi-and-axis-bank-say-operations-unaffected",
+          "source": "utahindependent.com",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "Crisil Ratings : India's home textile capex set to more than double amid improving export prospects",
+          "url": "https://www.equitybulls.com/news/381286/crisil-ratings-india-s-home-textile-capex-set",
+          "source": "equitybulls.com",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Cuban Envoy Slams US Justification for Havana Strikes, Hails India's Restraint Call",
+          "url": "https://www.asianage.com/world/americas/cuban-envoy-slams-us-justification-for-havana-strikes-hails-indias-restraint-call-2018365",
+          "source": "asianage.com",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "India condemns deadly Strait of Hormuz ship attack",
+          "url": "https://organiser.org/2026/12/29/435231/bharat/delhi/deadly-strait-of-hormuz-attack-indian-seafarer-killed-16-others-escape-as-india-condemns-strike-on-commercial-vessel/",
+          "source": "organiser.org",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Drone Attack Kills Indian Seafarer in Strait of Hormuz",
+          "url": "https://www.insurancejournal.com/news/international/2026/12/29/897275.htm",
+          "source": "insurancejournal.com",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "Crisil Sees India GDP Growth Slowing to 7.3% in FY27 as Industrial Output Weakens, ETRetail",
+          "url": "https://retail.economictimes.indiatimes.com/news/industry/industrial-growth-to-remain-weak-in-coming-months-indias-fy27-gdp-growth-seen-at-7-3-pc-crisil/137136329",
+          "source": "indiatimes.com",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "India Advises Citizens in Cuba to Exercise Utmost Caution After US Strikes",
+          "url": "https://www.asianage.com/nation/world/india-advises-citizens-in-cuba-to-exercise-utmost-caution-after-us-strikes-2018359",
+          "source": "asianage.com",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Dhaka lodged strong protest against India's facilitation of Hasina: Humaiun",
+          "url": "https://thebangladeshtoday.com/bangladesh/2026/12/29/41040",
+          "source": "thebangladeshtoday.com",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "West Asia conflict reshapes India's trade; exports to seven major regional markets fall 10%: Report",
+          "url": "http://www.zimbabwestar.com/news/279531691/west-asia-conflict-reshapes-india-trade-exports-to-seven-major-regional-markets-fall-10-report",
+          "source": "zimbabwestar.com",
+          "published": "2026-12-29T14:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "IANS Year Ender: India successfully navigates diplomatic headwinds, stitches landmark deals in polarised world",
+          "url": "https://www.morungexpress.com/ians-year-ender-india-successfully-navigates-diplomatic-headwinds-stitches-landmark-deals-in-polarised-world",
+          "source": "morungexpress.com",
+          "published": "2026-12-29T14:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India's 7.9% H1 GDP growth shows strong economic momentum, says Statistics Secretary",
+          "url": "https://www.businesstoday.in/latest/economy/story/indias-7-9-h1-gdp-growth-shows-strong-economic-momentum-says-statistics-secretary-576260-2026-12-29",
+          "source": "businesstoday.in",
+          "published": "2026-12-29T14:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Climate",
+          "title": "India's Tamil Nadu declares all 38 districts drought-affected-Xinhua",
+          "url": "https://english.news.cn/asiapacific/20261229/19d49643c22a4eb48766a3dad68723ae/c.html",
+          "source": "english.news.cn",
+          "published": "2026-12-29T14:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Cuban envoy Juan Carlos Marsan Aguilera rejects US justification for Havana strikes, welcomes India's call for restraint",
+          "url": "http://www.caribbeanherald.com/news/279531678/cuban-envoy-juan-carlos-marsan-aguilera-rejects-us-justification-for-havana-strikes-welcomes-india-call-for-restraint",
+          "source": "caribbeanherald.com",
+          "published": "2026-12-29T14:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India's electronics exports surge over threefold to Rs 4.24 lakh crore in five years: Govt",
+          "url": "https://www.morungexpress.com/indias-electronics-exports-surge-over-threefold-to-rs-424-lakh-crore-in-five-years-govt",
+          "source": "morungexpress.com",
+          "published": "2026-12-29T14:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "India's Left parties call nationwide protests against US Military strikes on Cuba",
+          "url": "http://www.caribbeanherald.com/news/279531695/india-left-parties-call-nationwide-protests-against-us-military-strikes-on-cuba",
+          "source": "caribbeanherald.com",
+          "published": "2026-12-29T14:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Turkey tests Tayfun ballistic missiles as defence ties with Pakistan deepen, a worry for India?",
+          "url": "https://timesofindia.indiatimes.com/defence/international/turkey-tests-tayfun-ballistic-missiles-as-defence-ties-with-pakistan-deepen-a-worry-for-india/articleshow/137139198.cms",
+          "source": "indiatimes.com",
+          "published": "2026-12-29T13:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "Surat Diamond Bourse boosts India's rough diamond trade, bringing global suppliers closer",
+          "url": "https://www.newindianexpress.com/states/gujarat/2026/Dec/29/surat-diamond-bourse-boosts-indias-rough-diamond-trade-bringing-global-suppliers-closer",
+          "source": "newindianexpress.com",
+          "published": "2026-12-29T13:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "Indian markets poised for strong rebound in 2027 on robust earnings growth, easing inflation: HDFC Securities' Dhiraj Relli",
+          "url": "http://www.bignewsnetwork.com/news/279531784/indian-markets-poised-for-strong-rebound-in-2027-on-robust-earnings-growth-easing-inflation-hdfc-securities-dhiraj-relli",
+          "source": "bignewsnetwork.com",
+          "published": "2026-12-29T13:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India's electronics exports surge nearly 30% to Rs 4.24 lakh crore in FY26 as manufacturing expands",
+          "url": "http://www.bignewsnetwork.com/news/279531745/india-electronics-exports-surge-nearly-30-to-rs-424-lakh-crore-in-fy26-as-manufacturing-expands",
+          "source": "bignewsnetwork.com",
+          "published": "2026-12-29T13:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "FTAs central to India's global trade push, export competitiveness: PHDCCI",
+          "url": "http://www.bignewsnetwork.com/news/279531687/ftas-central-to-india-global-trade-push-export-competitiveness-phdcci",
+          "source": "bignewsnetwork.com",
+          "published": "2026-12-29T13:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Indian sailor killed after MV Ocean Freedom vessel carrying 17 Indian seafarers attacked by drone ...",
+          "url": "https://article.wn.com/view/2026/12/29/Indian_sailor_killed_after_MV_Ocean_Freedom_vessel_carrying_/",
+          "source": "wn.com",
+          "published": "2026-12-29T13:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Exercise utmost caution: Indian Embassy to citizens in Cuba after US air strikes",
+          "url": "https://article.wn.com/view/2026/12/29/Exercise_utmost_caution_Indian_Embassy_to_citizens_in_Cuba_a/",
+          "source": "wn.com",
+          "published": "2026-12-29T13:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Gunmen kill seven from Naga community as ethnic violence flares in India's Manipur",
+          "url": "https://article.wn.com/view/2026/12/29/Gunmen_kill_seven_from_Naga_community_as_ethnic_violence_fla/",
+          "source": "wn.com",
+          "published": "2026-12-29T13:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Indian sailor dies after attack on Antigua & Barbuda-flagged ship: Minister",
+          "url": "https://article.wn.com/view/2026/12/29/Indian_sailor_dies_after_attack_on_Antigua_Barbudaflagged_sh/",
+          "source": "wn.com",
+          "published": "2026-12-29T13:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Not summons, but breakfast? Indian envoy meets Bangladesh minister amid Hasina row",
+          "url": "https://article.wn.com/view/2026/12/29/Not_summons_but_breakfast_Indian_envoy_meets_Bangladesh_mini/",
+          "source": "wn.com",
+          "published": "2026-12-29T13:30:00+00:00"
+        },
         {
           "country": "India",
           "topic": "Conflict",
@@ -2028,22 +2244,6 @@
           "title": "Indian sailor dies after drone attack on vessel near UAE",
           "url": "https://www.azernews.az/region/270115.html",
           "source": "azernews.az",
-          "published": "2026-12-29T13:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "IANS Year Ender: India successfully navigates diplomatic headwinds, stitches landmark deals in polarised world",
-          "url": "https://www.prokerala.com/news/articles/a1854969.html",
-          "source": "prokerala.com",
-          "published": "2026-12-29T13:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "Indian markets poised for strong rebound in 2027 on robust earnings growth, easing inflation: HDFC Securities' Dhiraj Relli",
-          "url": "https://news.webindia123.com/news/Articles/Business/20261229/4538125.html",
-          "source": "webindia123.com",
           "published": "2026-12-29T13:00:00+00:00"
         },
         {
@@ -2168,14 +2368,6 @@
         },
         {
           "country": "India",
-          "topic": "Economic",
-          "title": "India's electronics exports surge over threefold to Rs 4.24 lakh crore in five years: Govt",
-          "url": "https://www.prokerala.com/news/articles/a1854924.html",
-          "source": "prokerala.com",
-          "published": "2026-12-29T12:15:00+00:00"
-        },
-        {
-          "country": "India",
           "topic": "Conflict",
           "title": "Indian sailor dies after drone hits ship in Strait of Hormuz",
           "url": "https://punchng.com/indian-sailor-dies-after-drone-hits-bulk-carrier-in-strait-of-hormuz/",
@@ -2236,14 +2428,6 @@
           "title": "India condemns attack on vessel in Strait of Hormuz after Indian seafarer killed",
           "url": "https://www.moneycontrol.com/news/india/india-condemns-attack-on-vessel-in-strait-of-hormuz-after-indian-seafarer-killed-14113137.html",
           "source": "moneycontrol.com",
-          "published": "2026-12-29T11:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "India's electronics exports surge nearly 30% to Rs 4.24 lakh crore in FY26 as manufacturing expands",
-          "url": "https://news.webindia123.com/news/Articles/Business/20261229/4538108.html",
-          "source": "webindia123.com",
           "published": "2026-12-29T11:45:00+00:00"
         },
         {
@@ -2360,14 +2544,6 @@
         },
         {
           "country": "India",
-          "topic": "Conflict",
-          "title": "India Advises Citizens in Cuba to Exercise Utmost Caution After US Strikes",
-          "url": "https://www.deccanchronicle.com/nation/world/india-advises-citizens-in-cuba-to-exercise-utmost-caution-after-us-strikes-2018358",
-          "source": "deccanchronicle.com",
-          "published": "2026-12-29T10:45:00+00:00"
-        },
-        {
-          "country": "India",
           "topic": "Cyber",
           "title": "Indian Express warns users after data breach",
           "url": "https://www.medianama.com/2026/12/223-indian-express-data-breach-users-exposed/",
@@ -2387,14 +2563,6 @@
           "topic": "Economic",
           "title": "Karnataka Gives to Indian Economy, But Gets Nothing in Crisis: Priyank",
           "url": "https://www.deccanchronicle.com/southern-states/karnataka/karnataka-gives-to-indian-economy-but-gets-nothing-in-crisis-priyank-2018357",
-          "source": "deccanchronicle.com",
-          "published": "2026-12-29T10:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "Cuban Envoy Slams US Justification for Havana Strikes, Hails India's Restraint Call",
-          "url": "https://www.deccanchronicle.com/world/americas/cuban-envoy-slams-us-justification-for-havana-strikes-hails-indias-restraint-call-2018364",
           "source": "deccanchronicle.com",
           "published": "2026-12-29T10:45:00+00:00"
         },
@@ -2505,22 +2673,6 @@
         {
           "country": "India",
           "topic": "Conflict",
-          "title": "India's Left parties call nationwide protests against US Military strikes on Cuba",
-          "url": "https://news.webindia123.com/news/Articles/India/20261229/4538059.html",
-          "source": "webindia123.com",
-          "published": "2026-12-29T10:15:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "West Asia conflict reshapes India's trade; exports to seven major regional markets fall 10%: Report",
-          "url": "https://news.webindia123.com/news/Articles/Business/20261229/4538063.html",
-          "source": "webindia123.com",
-          "published": "2026-12-29T10:15:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
           "title": "India Urges Restraint and Diplomacy After US Strikes on Cuban Port",
           "url": "https://www.sentinelassam.com/more-news/international/india-urges-restraint-and-diplomacy-after-us-strikes-on-cuban-port",
           "source": "sentinelassam.com",
@@ -2576,14 +2728,6 @@
         },
         {
           "country": "India",
-          "topic": "Conflict",
-          "title": "Drone attack kills Indian seafarer in Strait of Hormuz",
-          "url": "https://cyprus-mail.com/2026/12/29/drone-attack-kills-indian-seafarer-in-strait-of-hormuz",
-          "source": "cyprus-mail.com",
-          "published": "2026-12-29T09:45:00+00:00"
-        },
-        {
-          "country": "India",
           "topic": "Economic",
           "title": "India Exports 2026: India Exports Defy Global Trade Turmoil in 2026 as FTAs and Market Diversification Set the 2027 Agenda, ETRetail",
           "url": "https://retail.economictimes.indiatimes.com/news/industry/exports-withstand-global-trade-turbulence-in-2026-focus-shifts-to-fta-gains-diversification-in-2027/137130009",
@@ -2620,14 +2764,6 @@
           "title": "India has unique tech expertise leverage to boost manufacturing exports: Report",
           "url": "https://ianslive.in/india-has-unique-tech-expertise-leverage-to-boost-manufacturing-exports-report--20261229125641",
           "source": "ianslive.in",
-          "published": "2026-12-29T09:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "FTAs central to India's global trade push, export competitiveness: PHDCCI",
-          "url": "https://www.tribuneindia.com/news/business/ftas-central-to-indias-global-trade-push-export-competitiveness-phdcci/",
-          "source": "tribuneindia.com",
           "published": "2026-12-29T09:30:00+00:00"
         },
         {
@@ -3469,147 +3605,67 @@
           "url": "https://news.webindia123.com/news/Articles/World/20261228/4537693.html",
           "source": "webindia123.com",
           "published": "2026-12-28T15:15:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "India Urges Restraint After US Strikes Facilities at Havana Port Amid Rising Tensions",
-          "url": "https://dailypioneer.com/india/india-reacts-us-strike-cuba-calls-for-restraint-dialogue",
-          "source": "dailypioneer.com",
-          "published": "2026-12-28T15:15:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "'Deeply concerning': India breaks silence on US strikes against Cuba, calls for diplomatic resolution",
-          "url": "https://www.moneycontrol.com/world/deeply-concerning-india-breaks-silence-on-us-strikes-against-cuba-calls-for-diplomatic-resolution-article-14112622.html",
-          "source": "moneycontrol.com",
-          "published": "2026-12-28T15:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "No Talks, No Trade, No Treaty: How India Maintained Pressure on Pakistan in 2026",
-          "url": "https://organiser.org/2026/12/28/434752/bharat/no-talks-no-trade-no-treaty-how-indias-silence-spoke-to-maintained-pressure-on-pakistan-in-2026/",
-          "source": "organiser.org",
-          "published": "2026-12-28T15:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "'Deeply concerning': India issues statement on US attack on Cuba, calls for restraint and dialogue",
-          "url": "https://www.newindianexpress.com/india/2026/Dec/28/deeply-concerning-india-issues-statement-on-us-attack-on-cuba-calls-for-restraint-and-dialogue",
-          "source": "newindianexpress.com",
-          "published": "2026-12-28T15:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "Azerbaijan\u2013India trade surges 2.6-fold as oil exports drive $469 million surplus",
-          "url": "https://www.azernews.az/business/270042.html",
-          "source": "azernews.az",
-          "published": "2026-12-28T15:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "US strikes on Cuba: India calls for respecting sovereignty and territorial integrity",
-          "url": "https://www.orissapost.com/us-strikes-on-cuba-india-calls-for-respecting-sovereignty-and-territorial-integrity/",
-          "source": "orissapost.com",
-          "published": "2026-12-28T15:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Cyber",
-          "title": "Cyber incidents puts India's banking defences to the test",
-          "url": "https://www.livemint.com/news/cyber-incidents-puts-indias-banking-defences-to-the-test-11798461211954.html",
-          "source": "livemint.com",
-          "published": "2026-12-28T15:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "India's Trade Diplomacy: 18 deals reshape global supply chains",
-          "url": "https://organiser.org/2026/12/28/434790/world/18-trade-deals-usd-862-8bn-exports-how-indias-trade-diplomacy-is-reshaping-global-manufacturing-supply-chains/",
-          "source": "organiser.org",
-          "published": "2026-12-28T15:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "Indian Consulate in San Francisco expresses concern over shooting at Gurudwara in San Joaquin county",
-          "url": "http://www.californiatelegraph.com/news/279529303/indian-consulate-in-san-francisco-expresses-concern-over-shooting-at-gurudwara-in-san-joaquin-county",
-          "source": "californiatelegraph.com",
-          "published": "2026-12-28T14:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "Congress ensured universal adult franchise in India, says Keralam Electricity Minister Sunny Joseph",
-          "url": "https://www.thehindu.com/news/national/kerala/congress-ensured-universal-adult-franchise-in-india-says-keralam-electricity-minister-sunny-joseph/article71865473.ece",
-          "source": "thehindu.com",
-          "published": "2026-12-28T14:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "Christians In India Face Christmas Attacks By Hindu Nationalists",
-          "url": "https://www.worthynews.com/120035-christians-india-christmas-attacks-hindu-nationalists",
-          "source": "worthynews.com",
-          "published": "2026-12-28T14:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "India issues security advisory for nationals in Bangladesh, urges caution amid unrest ahead of Hasina's planned return",
-          "url": "http://www.southeastasiapost.com/news/279529315/india-issues-security-advisory-for-nationals-in-bangladesh-urges-caution-amid-unrest-ahead-of-hasina-planned-return",
-          "source": "southeastasiapost.com",
-          "published": "2026-12-28T14:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "India issues security advisory for nationals in Bangladesh, urges caution amid unrest ahead of Hasin's planned return",
-          "url": "http://www.southeastasiapost.com/news/279529314/india-issues-security-advisory-for-nationals-in-bangladesh-urges-caution-amid-unrest-ahead-of-hasin-planned-return",
-          "source": "southeastasiapost.com",
-          "published": "2026-12-28T14:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "Tripura minister hopes for restoration of democracy, stronger India-Bangladesh ties",
-          "url": "https://neindia.com/tripura-minister-hopes-for-restoration-of-democracy-stronger-india-bangladesh-ties/",
-          "source": "neindia.com",
-          "published": "2026-12-28T14:15:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "Former Bangladesh prime minister Sheikh Hasina 'barred' from returning home from India \u2013 The Irish Times",
-          "url": "https://www.irishtimes.com/world/asia-pacific/2026/12/28/former-bangladesh-prime-minister-sheikh-hasina-barred-from-returning-home-from-india/",
-          "source": "irishtimes.com",
-          "published": "2026-12-28T14:15:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "Union Budget 2027: IEEMA Seeks \u20b925,000 Crore National Mission To Make India A Global Electrical Equipment Manufacturing Hub",
-          "url": "https://www.freepressjournal.in/business/union-budget-2027-ieema-seeks-25000-crore-national-mission-to-make-india-a-global-electrical-equipment-manufacturing-hub",
-          "source": "freepressjournal.in",
-          "published": "2026-12-28T14:00:00+00:00"
         }
       ]
     },
     "China": {
-      "updated": "2026-12-29T13:14:54.281658+00:00",
+      "updated": "2026-12-29T14:13:48.161399+00:00",
       "articles": [
         {
           "country": "China",
           "topic": "Conflict",
+          "title": "Tues Blogcast: Gov Polis in studio (for full 8AM hour); Trump strikes Cuba (yawn); China & chips | KOA 850 AM & 94.1 FM",
+          "url": "https://koacolorado.iheart.com/featured/ross-kaminsky/content/2026-12-28-tues-blogcast-gov-polis-in-studio-for-full-8am-hour-trump-strikes-cuba-yawn-china-chips/",
+          "source": "iheart.com",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "US Strikes on Cuba Spark Global Tensions: EU Calls for Restraint, China Condemns Attack",
+          "url": "https://openthemagazine.com/world/us-strikes-on-cuba-eu-urges-restraint-as-china-condemns-attack-and-havana-vows-to-respond",
+          "source": "openthemagazine.com",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+          "url": "https://www.ypradio.org/npr-news/2026-12-29/china-may-prioritize-relationship-despite-rhetoric-on-u-s-export-control-bills",
+          "source": "ypradio.org",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "Cuba to \"respond firmly\" to US military strikes, give \"no pretext to escalate\": Cuban Ambassador to China",
+          "url": "http://www.beijingbulletin.com/news/279531720/cuba-to-respond-firmly-to-us-military-strikes-give-no-pretext-to-escalate-cuban-ambassador-to-china",
+          "source": "beijingbulletin.com",
+          "published": "2026-12-29T14:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "Ukraine proposes $1bn investment in Ajaokuta plant as China considers new steel facility - Latest News In Nigeria, Nigeria News Today, Your Online Nigerian Newspaper",
+          "url": "https://www.nigerianeye.com/2026/12/ukraine-proposes-1bn-investment-in.html",
+          "source": "nigerianeye.com",
+          "published": "2026-12-29T14:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Political",
+          "title": "Chinese foreign minister hails 'historic' year in US ties",
+          "url": "https://www.naharnet.com/stories/en/324710-chinese-foreign-minister-hails-historic-year-in-us-ties",
+          "source": "naharnet.com",
+          "published": "2026-12-29T13:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
           "title": "Pentagon drops CXMT from list of Chinese military companies",
-          "url": "http://www.torontotelegraph.com/news/279530590/pentagon-drops-cxmt-from-list-of-chinese-military-companies",
-          "source": "torontotelegraph.com",
-          "published": "2026-12-29T13:15:00+00:00"
+          "url": "http://www.oklahomastar.com/news/279530590/pentagon-drops-cxmt-from-list-of-chinese-military-companies",
+          "source": "oklahomastar.com",
+          "published": "2026-12-29T13:30:00+00:00"
         },
         {
           "country": "China",
@@ -3633,14 +3689,6 @@
           "title": "China Completes U.S. Trade Probes but Holds Back Findings",
           "url": "https://www.chinamoneynetwork.com/2026/12/29/china-completes-u-s-trade-probes-but-holds-back-findings",
           "source": "chinamoneynetwork.com",
-          "published": "2026-12-29T13:00:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Economic",
-          "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
-          "url": "https://wysu.org/npr-national-news/2026-12-29/china-may-prioritize-relationship-despite-rhetoric-on-u-s-export-control-bills",
-          "source": "wysu.org",
           "published": "2026-12-29T13:00:00+00:00"
         },
         {
@@ -3805,14 +3853,6 @@
         },
         {
           "country": "China",
-          "topic": "Conflict",
-          "title": "Cuba to \"respond firmly\" to US military strikes, give \"no pretext to escalate\": Cuban Ambassador to China",
-          "url": "https://news.webindia123.com/news/Articles/World/20261229/4538094.html",
-          "source": "webindia123.com",
-          "published": "2026-12-29T11:30:00+00:00"
-        },
-        {
-          "country": "China",
           "topic": "Cyber",
           "title": "China Tells Firms to Boost Cybersecurity After AI Hacking",
           "url": "https://english.aawsat.com/business/5358030-china-tells-firms-boost-cybersecurity-after-ai-hacking",
@@ -3922,14 +3962,6 @@
           "url": "https://www.dailyexcelsior.com/china-opposes-use-of-force-against-cuba-foreign-minister/",
           "source": "dailyexcelsior.com",
           "published": "2026-12-29T10:15:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Political",
-          "title": "Chinese foreign minister hails 'historic' year in US ties",
-          "url": "https://www.naharnet.com:443/stories/en/324710-chinese-foreign-minister-hails-historic-year-in-us-ties",
-          "source": "naharnet.com",
-          "published": "2026-12-29T10:00:00+00:00"
         },
         {
           "country": "China",
@@ -5178,36 +5210,20 @@
           "url": "https://www.globaltimes.cn/page/202612/1377047.shtml",
           "source": "globaltimes.cn",
           "published": "2026-12-28T15:45:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Conflict",
-          "title": "Wall Street opens lower as China chip curbs, Cuba strikes weigh",
-          "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/wall-street-opens-lower-china-chip-curbs-cuba-strikes-weigh",
-          "source": "businesstimes.com.sg",
-          "published": "2026-12-28T15:30:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Conflict",
-          "title": "Trump strikes Cuba, but says Warsh's Fed threatens US more than Russia, China",
-          "url": "https://fortune.com/2026/12/28/trump-precision-strike-cuba-warsh-federal-reserve-interest-rates/",
-          "source": "fortune.com",
-          "published": "2026-12-28T15:30:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Conflict",
-          "title": "China condemns US strikes on Cuba | The Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/china-strongly-condemns-us-strike-on-cuba-urges-immediate-stop-to-military-operations",
-          "source": "straitstimes.com",
-          "published": "2026-12-28T15:30:00+00:00"
         }
       ]
     },
     "South Africa": {
-      "updated": "2026-12-29T13:14:54.281658+00:00",
+      "updated": "2026-12-29T14:13:48.161399+00:00",
       "articles": [
+        {
+          "country": "South Africa",
+          "topic": "Conflict",
+          "title": "Ghana, Brazil, South Africa and allies condemn U.S. strikes on Cuba",
+          "url": "https://hapakenya.com/2026/12/29/ghana-brazil-south-africa-and-allies-condemn-u-s-strikes-on-cuba/",
+          "source": "hapakenya.com",
+          "published": "2026-12-29T13:45:00+00:00"
+        },
         {
           "country": "South Africa",
           "topic": "Conflict",
@@ -5375,36 +5391,20 @@
           "url": "https://www.newstribune.com/news/2026/dec/28/south-africa-condemns-us-military-strikes-against-cuba-foreign-ministry-says/",
           "source": "newstribune.com",
           "published": "2026-12-28T14:30:00+00:00"
-        },
-        {
-          "country": "South Africa",
-          "topic": "Conflict",
-          "title": "South Africa demands urgent UN action after US attacks Cuba",
-          "url": "https://sundayworld.co.za/politics/south-africa-demands-urgent-un-action-after-us-attacks-cuba/",
-          "source": "sundayworld.co.za",
-          "published": "2026-12-28T14:00:00+00:00"
-        },
-        {
-          "country": "South Africa",
-          "topic": "Conflict",
-          "title": "South Africa's EFF Urges International Support for Cuba Amid U.S. Military Strikes",
-          "url": "https://chimpreports.com/south-africas-eff-urges-international-support-for-cuba-amid-u-s-military-strikes/",
-          "source": "chimpreports.com",
-          "published": "2026-12-28T13:45:00+00:00"
-        },
-        {
-          "country": "South Africa",
-          "topic": "Conflict",
-          "title": "Russia, Iran, South Africa Condemn US Strikes on Cuba",
-          "url": "https://www.theepochtimes.com/world/russia-iran-south-africa-condemn-us-strikes-on-cuba-6141981",
-          "source": "theepochtimes.com",
-          "published": "2026-12-28T13:30:00+00:00"
         }
       ]
     },
     "Egypt": {
-      "updated": "2026-12-29T13:14:54.281658+00:00",
+      "updated": "2026-12-29T14:13:48.161399+00:00",
       "articles": [
+        {
+          "country": "Egypt",
+          "topic": "Conflict",
+          "title": "Egypt eyes BrahMos missiles & joint production with India",
+          "url": "https://organiser.org/2026/12/29/435247/defence/egypt-eyes-brahmos-missiles-explores-joint-production-and-defence-technology-cooperation-with-india/",
+          "source": "organiser.org",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
         {
           "country": "Egypt",
           "topic": "Political",
@@ -5484,20 +5484,20 @@
           "url": "https://www.afghanislamicpress.com/en/index.php/news/108495",
           "source": "afghanislamicpress.com",
           "published": "2026-12-28T18:30:00+00:00"
-        },
-        {
-          "country": "Egypt",
-          "topic": "Political",
-          "title": "Syria sees Egypt as 'key partner' as top Egyptian diplomat visits Damascus",
-          "url": "https://aa.com.tr/en/middle-east/syria-sees-egypt-as-key-partner-as-top-egyptian-diplomat-visits-damascus/4173125",
-          "source": "aa.com.tr",
-          "published": "2026-12-28T13:30:00+00:00"
         }
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-29T13:14:54.281658+00:00",
+      "updated": "2026-12-29T14:13:48.161399+00:00",
       "articles": [
+        {
+          "country": "Ethiopia",
+          "topic": "Conflict",
+          "title": "Arab News | Explosions heard near Ethiopian military camp close to Sudanese border, witnesses say",
+          "url": "https://www.arabnews.com/world/explosions-heard-near-ethiopian-military-camp-close-to-sudanese-border-witnesses-say-3018164",
+          "source": "arabnews.com",
+          "published": "2026-12-29T14:00:00+00:00"
+        },
         {
           "country": "Ethiopia",
           "topic": "Conflict",
@@ -5609,20 +5609,36 @@
           "url": "https://www.klcc.org/npr-news/2026-12-28/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability",
           "source": "klcc.org",
           "published": "2026-12-28T19:00:00+00:00"
-        },
-        {
-          "country": "Ethiopia",
-          "topic": "Political",
-          "title": "IGAD Calls on Ethiopia and Sudan to Resume Diplomatic Talks Amid Border Closure",
-          "url": "https://kenya-today.com/report-igad-calls-on-ethiopia-and-sudan-to-resume-diplomatic-talks-amid-border-closure-48610/",
-          "source": "kenya-today.com",
-          "published": "2026-12-28T14:00:00+00:00"
         }
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-29T13:14:54.281658+00:00",
+      "updated": "2026-12-29T14:13:48.161399+00:00",
       "articles": [
+        {
+          "country": "Indonesia",
+          "topic": "Conflict",
+          "title": "M2.5 earthquake strikes near Tambolaka, Indonesia",
+          "url": "https://cedarnews.net/newstasks/1365547/m2-5-earthquake-strikes-near-tambolaka-indonesia-2/",
+          "source": "cedarnews.net",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
+        {
+          "country": "Indonesia",
+          "topic": "Political",
+          "title": "Indonesia needs domestic antivenom to curb snakebite deaths: Minister",
+          "url": "https://en.antaranews.com/news/451925/indonesia-needs-domestic-antivenom-to-curb-snakebite-deaths-minister",
+          "source": "antaranews.com",
+          "published": "2026-12-29T14:00:00+00:00"
+        },
+        {
+          "country": "Indonesia",
+          "topic": "Conflict",
+          "title": "Indonesia condemns use of force between states after US attack on Cuba",
+          "url": "https://en.antaranews.com/news/451910/indonesia-condemns-use-of-force-between-states-after-us-attack-on-cuba",
+          "source": "antaranews.com",
+          "published": "2026-12-29T14:00:00+00:00"
+        },
         {
           "country": "Indonesia",
           "topic": "Conflict",
@@ -5942,28 +5958,60 @@
           "url": "https://www.qatar-tribune.com/article/271781/latest-news/indonesias-mount-semeru-erupts-again-hurling-ash-nearly-1km-above-summit",
           "source": "qatar-tribune.com",
           "published": "2026-12-28T14:45:00+00:00"
-        },
-        {
-          "country": "Indonesia",
-          "topic": "Conflict",
-          "title": "M3.3 earthquake strikes near Pundong, Indonesia",
-          "url": "https://cedarnews.net/newstasks/1358635/m3-3-earthquake-strikes-near-pundong-indonesia/",
-          "source": "cedarnews.net",
-          "published": "2026-12-28T14:00:00+00:00"
-        },
-        {
-          "country": "Indonesia",
-          "topic": "Economic",
-          "title": "High borrowing costs threaten Indonesia's solar power ambitions - Economy",
-          "url": "http://www.thejakartapost.com/business/2026/12/28/high-borrowing-costs-threaten-indonesias-solar-power-ambitions",
-          "source": "thejakartapost.com",
-          "published": "2026-12-28T13:45:00+00:00"
         }
       ]
     },
     "Iran": {
-      "updated": "2026-12-29T13:14:54.281658+00:00",
+      "updated": "2026-12-29T14:13:48.161399+00:00",
       "articles": [
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Qatari LNG Tanker Damaged in Strait of Hormuz Days After Doha Accuses Iran of Earlier Attack",
+          "url": "https://peakoil.com/publicpolicy/qatari-lng-tanker-damaged-in-strait-of-hormuz-days-after-doha-accuses-iran-of-earlier-attack",
+          "source": "peakoil.com",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Striking Iran 'Within Minutes': Does Israel Need This Missile Corps?",
+          "url": "https://www.haaretz.com/israel-news/security-aviation/2026-12-29/ty-article/.premium/striking-iran-within-minutes-does-israel-need-this-missile-corps/000001a2-bbf2-da8c-a9e3-fbfed08d0000",
+          "source": "haaretz.com",
+          "published": "2026-12-29T14:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran FM Araghchi calls US attack on Cuba",
+          "url": "http://www.caribbeanherald.com/news/279531698/iran-fm-araghchi-calls-us-attack-on-cuba-illegitimate-signs-energy-diplomacy-mou-with-oil-ministry",
+          "source": "caribbeanherald.com",
+          "published": "2026-12-29T14:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Economic",
+          "title": "Iran's point-to-point inflation hits 94.9% in ninth month",
+          "url": "https://www.trend.az/iran/4262686.html",
+          "source": "trend.az",
+          "published": "2026-12-29T14:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "What the US strike on Cuba could mean for Iran",
+          "url": "https://www.jns.org/jns-tv/the-quad/what-the-us-strike-on-cuba-could-mean-for-iran",
+          "source": "jns.org",
+          "published": "2026-12-29T13:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Economic",
+          "title": "Iran's Sistan and Baluchestan exports rise 5% to $1.35B in nine months",
+          "url": "https://www.trend.az/iran/4262615.html",
+          "source": "trend.az",
+          "published": "2026-12-29T13:30:00+00:00"
+        },
         {
           "country": "Iran",
           "topic": "Conflict",
@@ -6194,14 +6242,6 @@
           "title": "War in Iran 'has added more than \u00a313bn to petrol and diesel bills in the UK' | Wilts and Gloucestershire Standard",
           "url": "https://www.wiltsglosstandard.co.uk/news/national/26850441.war-iran-has-added-gbp13bn-petrol-diesel-bills-uk/",
           "source": "wiltsglosstandard.co.uk",
-          "published": "2026-12-29T10:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Qatari LNG Tanker Damaged in Strait of Hormuz Days After Doha Accuses Iran of Earlier Attack",
-          "url": "https://themedialine.org/headlines/qatari-lng-tanker-damaged-in-strait-of-hormuz-days-after-doha-accuses-iran-of-earlier-attack/",
-          "source": "themedialine.org",
           "published": "2026-12-29T10:30:00+00:00"
         },
         {
@@ -7323,99 +7363,11 @@
           "url": "https://www.hellenicshippingnews.com/iran-crude-exports-fall-near-zero-amid-us-naval-blockade/",
           "source": "hellenicshippingnews.com",
           "published": "2026-12-28T14:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "About That Secret Report Which Claims the Air Force Was Unprepared for Iran War",
-          "url": "https://townhall.com/news/mattvespa/2026/12/28/about-that-secret-report-which-claims-the-air-force-was-unprepared-for-iran-war-n2688731",
-          "source": "townhall.com",
-          "published": "2026-12-28T13:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran condemns US 'military aggression' against Cuba",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-condemns-us-military-aggression-against-cuba",
-          "source": "middleeasteye.net",
-          "published": "2026-12-28T13:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US/Israel-Iran War: What UAE residents need to know today (Dec. 28, 2026)",
-          "url": "https://gulfnews.com/world/mena/usisrael-iran-war-10-things-uae-residents-need-to-know-today-dec-28-2026-1.500798058",
-          "source": "gulfnews.com",
-          "published": "2026-12-28T13:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran claims 'US defeat on Iran' behind attack on Cuba",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-claims-us-defeat-iran-behind-attack-cuba",
-          "source": "middleeasteye.net",
-          "published": "2026-12-28T13:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump's war with Iran poised to slog into the new year (Editorial)",
-          "url": "https://www.dailycamera.com/2026/12/28/trump-iran-war-continues-new-year/",
-          "source": "dailycamera.com",
-          "published": "2026-12-28T13:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran's FM says U.S. attack on Cuba \"illegal, unjustified\"-Xinhua",
-          "url": "https://english.news.cn/20261228/1084bc9547864813ba763e0e94663ebc/c.html",
-          "source": "english.news.cn",
-          "published": "2026-12-28T13:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Sanctions",
-          "title": "Iran says direct talks with US 'meaningless' without addressing sanctions",
-          "url": "https://aa.com.tr/en/middle-east/iran-says-direct-talks-with-us-meaningless-without-addressing-sanctions/4173462",
-          "source": "aa.com.tr",
-          "published": "2026-12-28T13:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Sanctions",
-          "title": "Iran cites sanctions, blockade to dim prospects of direct US talks",
-          "url": "https://www.dailysabah.com/world/mid-east/iran-cites-sanctions-blockade-to-dim-prospects-of-direct-us-talks",
-          "source": "dailysabah.com",
-          "published": "2026-12-28T13:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Russia, Iran, South Africa Condemn US Strikes on Cuba",
-          "url": "https://www.theepochtimes.com/world/russia-iran-south-africa-condemn-us-strikes-on-cuba-6141981",
-          "source": "theepochtimes.com",
-          "published": "2026-12-28T13:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Defence Secretary Hegseth Faces Calls to 'Impeach Whisky Pete' Over Reportedly Damning Iran War Report",
-          "url": "https://www.ibtimes.co.uk/defence-secretary-hegseth-faces-calls-impeach-whisky-pete-over-reportedly-damning-iran-war-report-1841286",
-          "source": "ibtimes.co.uk",
-          "published": "2026-12-28T13:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran's Foreign Minister Calls US Attack on Cuba Illegal, Cites Hegseth: 'Don't Quote Laws to Men With Swords'",
-          "url": "https://www.ibtimes.co.uk/iran-condemns-us-strike-cuba-1841321",
-          "source": "ibtimes.co.uk",
-          "published": "2026-12-28T13:15:00+00:00"
         }
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-29T13:14:54.281658+00:00",
+      "updated": "2026-12-29T14:13:48.161399+00:00",
       "articles": [
         {
           "country": "Saudi Arabia",
@@ -7528,19 +7480,11 @@
           "url": "https://sana.sy/en/politics/2372134/",
           "source": "sana.sy",
           "published": "2026-12-28T15:00:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Political",
-          "title": "Arab News | Saudi Arabia issues 'AI First' policy to boost productivity, improve services",
-          "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-issues-ai-first-policy-to-boost-productivity-improve-services-3018040",
-          "source": "arabnews.com",
-          "published": "2026-12-28T13:15:00+00:00"
         }
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-29T13:14:54.281658+00:00",
+      "updated": "2026-12-29T14:13:48.161399+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
@@ -7733,22 +7677,6 @@
           "url": "https://www.oneindia.com/india/secret-uae-meet-five-states-elections-captain-guruji-whats-brewing-8302235.html",
           "source": "oneindia.com",
           "published": "2026-12-28T14:15:00+00:00"
-        },
-        {
-          "country": "United Arab Emirates",
-          "topic": "Conflict",
-          "title": "US/Israel-Iran War: What UAE residents need to know today (Dec. 28, 2026)",
-          "url": "https://gulfnews.com/world/mena/usisrael-iran-war-10-things-uae-residents-need-to-know-today-dec-28-2026-1.500798058",
-          "source": "gulfnews.com",
-          "published": "2026-12-28T13:45:00+00:00"
-        },
-        {
-          "country": "United Arab Emirates",
-          "topic": "Political",
-          "title": "UAE: Dubai to host inaugural Global Readiness Summit in January",
-          "url": "https://www.gdnonline.com:443/Details/1417065",
-          "source": "gdnonline.com",
-          "published": "2026-12-28T13:30:00+00:00"
         }
       ]
     }
