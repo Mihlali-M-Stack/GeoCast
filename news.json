@@ -2,7 +2,7 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2026-12-31T11:54:31.950098+00:00",
+      "updated": "2026-12-31T13:10:44.552440+00:00",
       "articles": [
         {
           "country": "Brazil",
@@ -155,44 +155,92 @@
           "url": "http://www.venezuelastar.com/news/279532793/brazil-lula-phones-cuban-president-to-express-solidarity",
           "source": "venezuelastar.com",
           "published": "2026-12-30T13:15:00+00:00"
-        },
-        {
-          "country": "Brazil",
-          "topic": "Economic",
-          "title": "Brazil's November Debt Dips to 69.6% of GDP",
-          "url": "https://www.riotimesonline.com/brazil-net-debt-to-gdp-november-2026/",
-          "source": "riotimesonline.com",
-          "published": "2026-12-30T12:30:00+00:00"
-        },
-        {
-          "country": "Brazil",
-          "topic": "Political",
-          "title": "Brazil's Supreme Court Seat Stays Empty",
-          "url": "https://www.riotimesonline.com/brazil-supreme-court-vacancy-stalls-agency-appointments/",
-          "source": "riotimesonline.com",
-          "published": "2026-12-30T12:30:00+00:00"
-        },
-        {
-          "country": "Brazil",
-          "topic": "Conflict",
-          "title": "Lula Ally Attacks Brazil's Budget Earmarks",
-          "url": "https://www.riotimesonline.com/padre-joao-congress-budget-amendments-aberration/",
-          "source": "riotimesonline.com",
-          "published": "2026-12-30T12:30:00+00:00"
-        },
-        {
-          "country": "Brazil",
-          "topic": "Conflict",
-          "title": "Concrete Dreams, Closed Doors: The Secret War for Brazil's Skyline",
-          "url": "https://pravdareport.com/news/world/178657-brazil-real-estate-credit-gap/",
-          "source": "pravdareport.com",
-          "published": "2026-12-30T12:00:00+00:00"
         }
       ]
     },
     "Russia": {
-      "updated": "2026-12-31T11:54:31.950098+00:00",
+      "updated": "2026-12-31T13:10:44.552440+00:00",
       "articles": [
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "\"In 2027 the war will reach us\": Germany and France in shock, terror over 50 Kinzhal missiles - Russia's next ultimatum is Zaporizhia",
+          "url": "https://www.bankingnews.gr/diethni/articles/920202/in-2027-the-war-will-reach-us-germany-and-france-in-shock-terror-over-50-kinzhal-missiles-russias-next-ultimatum-is-zaporizhia",
+          "source": "bankingnews.gr",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Hundreds of miners trapped after Russian attacks",
+          "url": "http://www.nepalnational.com/news/279534095/hundreds-of-miners-trapped-after-russian-attacks",
+          "source": "nepalnational.com",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Political",
+          "title": "Xi says \"historic\" China-US-Russia summit boosted global stability in New Year address",
+          "url": "https://news.webindia123.com/news/Articles/World/20261231/4539015.html",
+          "source": "webindia123.com",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia fired North Korean missiles in night attack on Ukraine energy sites: Kyiv",
+          "url": "https://www.nknews.org/2026/12/russia-fired-north-korean-missiles-in-night-attack-on-ukraine-energy-sites-kyiv/",
+          "source": "nknews.org",
+          "published": "2026-12-31T13:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "China Is Reportedly Buying Russian Military Refueling Aircraft. The Deal Could Extend Beijing's Air Power Far Beyond Its Borders.",
+          "url": "https://www.ibtimes.com/china-reportedly-orders-russian-il-78-tankers-3811402",
+          "source": "ibtimes.com",
+          "published": "2026-12-31T13:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "'India stands for peace': EAM Jaishankar highlights diplomatic efforts to resolve Russia-Ukraine war",
+          "url": "https://theshillongtimes.com/2026/12/31/india-stands-for-peace-eam-jaishankar-highlights-diplomatic-efforts-to-resolve-russia-ukraine-war/",
+          "source": "theshillongtimes.com",
+          "published": "2026-12-31T13:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia accuses US of seeking military dominance in space, urges ban on space weapons",
+          "url": "https://aa.com.tr/en/russia-ukraine-war/russia-accuses-us-of-seeking-military-dominance-in-space-urges-ban-on-space-weapons/4177003",
+          "source": "aa.com.tr",
+          "published": "2026-12-31T12:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Sanctions",
+          "title": "Europe's New Russia Sanctions Reveal a Deeper Security Fear",
+          "url": "https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html",
+          "source": "oilprice.com",
+          "published": "2026-12-31T12:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russia & Ukraine Exchange Prisoners of War Under 350 for 350 Formula",
+          "url": "https://sputnikglobe.com/20261231/russia--ukraine-exchange-prisoners-of-war-under-350-for-350-formula---russian-mod-1125332904.html",
+          "source": "sputnikglobe.com",
+          "published": "2026-12-31T12:15:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Five killed in attacks on Russia's Belgorod region, says governor",
+          "url": "http://www.bignewsnetwork.com/news/279535397/five-killed-in-attacks-on-russia-belgorod-region-says-governor",
+          "source": "bignewsnetwork.com",
+          "published": "2026-12-31T12:15:00+00:00"
+        },
         {
           "country": "Russia",
           "topic": "Conflict",
@@ -212,25 +260,9 @@
         {
           "country": "Russia",
           "topic": "Conflict",
-          "title": "Hundreds of miners trapped after Russian attacks",
-          "url": "http://www.mexicostar.com/news/279534095/hundreds-of-miners-trapped-after-russian-attacks",
-          "source": "mexicostar.com",
-          "published": "2026-12-31T11:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
           "title": "Russia strikes Ukraine's energy infrastructure before ceasefire",
           "url": "http://www.shanghainews.net/news/279534095/russia-strikes-ukraine-s-energy-infrastructure-before-ceasefire",
           "source": "shanghainews.net",
-          "published": "2026-12-31T11:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "'India stands for peace': EAM Jaishankar highlights diplomatic efforts to resolve Russia-Ukraine war",
-          "url": "https://ianslive.in/india-stands-for-peace-eam-jaishankar-highlights-diplomatic-efforts-to-resolve-russia-ukraine-war--20261231134453",
-          "source": "ianslive.in",
           "published": "2026-12-31T11:30:00+00:00"
         },
         {
@@ -1608,187 +1640,195 @@
           "url": "https://en.interfax.com.ua/news/general/1259749.html",
           "source": "interfax.com.ua",
           "published": "2026-12-30T13:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia concludes investigation into college attack, orders arrest of three Ukrainian military officials in absentia",
-          "url": "https://en.apa.az/cis-countries/russia-concludes-investigation-into-college-attack-orders-arrest-of-three-ukrainian-military-officials-in-absentia-545431",
-          "source": "en.apa.az",
-          "published": "2026-12-30T13:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Ukrainian army strikes Russia's Kursk region, killing 10",
-          "url": "https://en.apa.az/cis-countries/ukrainian-army-strikes-russias-kursk-region-killing-10-updated-545414",
-          "source": "en.apa.az",
-          "published": "2026-12-30T13:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia fires missiles on Kiev hours before New Year truce",
-          "url": "https://www.hurriyetdailynews.com/russia-fires-missiles-on-kiev-hours-before-new-year-truce-231200",
-          "source": "hurriyetdailynews.com",
-          "published": "2026-12-30T13:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "From Ballet To The Battlefield: How Kyrgyz Men End Up In Russia's War",
-          "url": "http://www.europesun.com/news/279533109/from-ballet-to-the-battlefield-how-kyrgyz-men-end-up-in-russia-war",
-          "source": "europesun.com",
-          "published": "2026-12-30T13:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Political",
-          "title": "Russian Federation Council Chairwoman congratulates Azerbaijani President Ilham Aliyev on his birthday",
-          "url": "https://en.apa.az/official-news/russian-federation-council-chairwoman-congratulates-azerbaijani-president-ilham-aliyev-on-his-birthday-545437",
-          "source": "en.apa.az",
-          "published": "2026-12-30T13:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Zelenskyy: Over 420,000 families left without power in Ukraine following massive Russian attack",
-          "url": "https://en.apa.az/europe/zelenskyy-over-420000-families-left-without-power-in-ukraine-following-massive-russian-attack-545417",
-          "source": "en.apa.az",
-          "published": "2026-12-30T13:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia bombards Kyiv with missiles hours before 2nd holiday ceasefire \u2013 KTBB News, Weather, Talk",
-          "url": "https://ktbb.com/post/?p=1571297",
-          "source": "ktbb.com",
-          "published": "2026-12-30T12:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia strikes Ukrainian sites hours before POW swap, brief truce",
-          "url": "https://article.wn.com/view/2026/12/30/Russia_strikes_Ukrainian_sites_hours_before_POW_swap_brief_t/",
-          "source": "wn.com",
-          "published": "2026-12-30T12:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Top DPRK leader says to continue full political, military support for Russia-Xinhua",
-          "url": "https://english.news.cn/asiapacific/20261230/df78e6e988944839aeba35914fc03537/c.html",
-          "source": "english.news.cn",
-          "published": "2026-12-30T12:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "French Talk of Intercepting Russian Missiles Over Ukraine Escalates Tensions, Kremlin Warns",
-          "url": "https://sputnikglobe.com/20261230/french-military-remark-on-intercepting-russia-missiles-over-ukraine-is-escalating---kremlin-1125327099.html",
-          "source": "sputnikglobe.com",
-          "published": "2026-12-30T12:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says",
-          "url": "https://lufkindailynews.com/news_reuters/top_news/russia-launches-around-55-missiles-and-350-drones-at-ukraine-zelenskiy-says/article_4ecf8800-224f-56aa-9a53-55d652378fb6.html",
-          "source": "lufkindailynews.com",
-          "published": "2026-12-30T12:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian strikes hit Ukraine ahead of New Year truce, trap 223 miners underground",
-          "url": "https://thelinkpaper.ca/russian-strikes-hit-ukraine-ahead-of-new-year-truce-trap-223-miners-underground/",
-          "source": "thelinkpaper.ca",
-          "published": "2026-12-30T12:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Putin acknowledges Russia's responsibility for missile shot down over Finland - Philippine Canadian Inquirer Nationwide Filipino Newspaper",
-          "url": "https://canadianinquirer.net/2026/12/30/putin-acknowledges-russias-responsibility-for-missile-shot-down-over-finland/",
-          "source": "canadianinquirer.net",
-          "published": "2026-12-30T12:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Turkey removes Russian missile defense systems amid efforts to acquire U.S. fighter jets",
-          "url": "https://cphpost.dk/2026-12-30/global/turkey-removes-russian-missile-defense-systems-amid-efforts-to-acquire-u-s-fighter-jets/",
-          "source": "cphpost.dk",
-          "published": "2026-12-30T12:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian attacks trap 223 miners in Ukraine before ceasefire takes effect",
-          "url": "https://www.breakingnews.ie/world/russian-attacks-trap-223-miners-in-ukraine-before-ceasefire-takes-effect-1163382399.html",
-          "source": "breakingnews.ie",
-          "published": "2026-12-30T12:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "World News: Ten people killed in Ukrainian attack on Russia's Kursk region, governor says",
-          "url": "https://www.gdnonline.com:443/Details/1417243",
-          "source": "gdnonline.com",
-          "published": "2026-12-30T12:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian and Ukrainian attacks leave four dead ahead of New Year's ceasefire",
-          "url": "https://cphpost.dk/2026-12-30/global/russian-and-ukrainian-attacks-leave-four-dead-ahead-of-new-years-ceasefire/",
-          "source": "cphpost.dk",
-          "published": "2026-12-30T12:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Turkey removes Russian S-400 missiles, eyes US F-35 jets",
-          "url": "https://www.wokv.com/news/business/turkey-says-its/UZQB3KMX4A5UPDGXYW4K2W5LEM/",
-          "source": "wokv.com",
-          "published": "2026-12-30T12:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia Fires Missiles on Kyiv, Hours Before New Year Truce",
-          "url": "https://english.aawsat.com/world/5358393-russia-fires-missiles-kyiv-hours-new-year-truce",
-          "source": "aawsat.com",
-          "published": "2026-12-30T12:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Economic",
-          "title": "Russian Crude Oil Export Growth: Refining Capacity Decline Forces Export Volume Increases",
-          "url": "https://pravdareport.com/news/business/178663-russia-oil-extraction-export-forecast-2027/",
-          "source": "pravdareport.com",
-          "published": "2026-12-30T12:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Training Military Personnel and Diplomats in Russia... Syrian Political Pragmatism?",
-          "url": "https://english.aawsat.com/features/5358361-training-military-personnel-and-diplomats-russia-syrian-political-pragmatism",
-          "source": "aawsat.com",
-          "published": "2026-12-30T12:00:00+00:00"
         }
       ]
     },
     "India": {
-      "updated": "2026-12-31T11:54:31.950098+00:00",
+      "updated": "2026-12-31T13:10:44.552440+00:00",
       "articles": [
         {
           "country": "India",
           "topic": "Political",
+          "title": "\"Indian tourists very important to us\": Maldives Tourism Minister Mohamed Ameen hails ties with New Delhi",
+          "url": "http://www.newyorktelegraph.com/news/279535202/indian-tourists-very-important-to-us-maldives-tourism-minister-mohamed-ameen-hails-ties-with-new-delhi",
+          "source": "newyorktelegraph.com",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India's FY22 GDP growth revised to 11.9% under new GDP back series, fastest in over seven decades",
+          "url": "http://www.indiagazette.com/news/279535500/india-fy22-gdp-growth-revised-to-119-under-new-gdp-back-series-fastest-in-over-seven-decades",
+          "source": "indiagazette.com",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Not in interest of Maldives for Muizzu to 'continually pick fights with India': Former President Nasheed",
+          "url": "https://ianslive.in/not-in-interest-of-maldives-for-muizzu-to-continually-pick-fights-with-india-former-president-nasheed--20261231163053",
+          "source": "ianslive.in",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India notifies fresh duty concessions on wine, honey and fruits under New Zealand trade deal",
+          "url": "http://www.calcuttanews.net/news/279535421/india-notifies-fresh-duty-concessions-on-wine-honey-and-fruits-under-new-zealand-trade-deal",
+          "source": "calcuttanews.net",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
           "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-          "url": "https://www.kunr.org/world-headlines/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
-          "source": "kunr.org",
-          "published": "2026-12-31T12:00:00+00:00"
+          "url": "https://news.prairiepublic.org/news-from-npr/2026-12-31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir",
+          "source": "prairiepublic.org",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India's GDP deflator inflation fell to 0.7% in FY26, lowest in 50 years, new back series shows",
+          "url": "https://www.moneycontrol.com/news/business/economy/india-s-gdp-deflator-inflation-fell-to-0-7-in-fy26-lowest-in-50-years-new-back-series-shows-14114667.html",
+          "source": "moneycontrol.com",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "India's Bangladesh Policy Is Backfiring",
+          "url": "https://www.rediff.com/news/column/indias-bangladesh-policy-is-backfiring/20261231.htm",
+          "source": "rediff.com",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "After India-EU FTA signing, focus shifts to investment pact and rules for investors",
+          "url": "http://www.hongkongherald.com/news/279535081/after-india-eu-fta-signing-focus-shifts-to-investment-pact-and-rules-for-investors",
+          "source": "hongkongherald.com",
+          "published": "2026-12-31T13:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Union Minister for Finance and Corporate Affairs Smt. Nirmala Sitharaman releases My Stamp to mark five decades of Indian Civil Accounts Service (ICAS) today, New Delhi - India Education | Latest Education News | Global Educational News",
+          "url": "https://indiaeducationdiary.in/union-minister-for-finance-and-corporate-affairs-smt-nirmala-sitharaman-releases-my-stamp-to-mark-five-decades-of-indian-civil-accounts-service-icas-today-new-delhi/",
+          "source": "indiaeducationdiary.in",
+          "published": "2026-12-31T13:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India's Central Bank Releases Second-Quarter Invisibles Data",
+          "url": "https://econotimes.com/India-s-Central-Bank-Releases-Second-Quarter-Invisibles-Data-1791117",
+          "source": "econotimes.com",
+          "published": "2026-12-31T13:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India's fixed investment surged 35% in two years after Covid, GDP back series shows",
+          "url": "https://www.moneycontrol.com/news/business/economy/india-s-fixed-investment-surged-35-in-two-years-after-covid-gdp-back-series-shows-14114655.html",
+          "source": "moneycontrol.com",
+          "published": "2026-12-31T13:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India implements 3rd tranche of tariff cuts under EFTA trade pact",
+          "url": "https://www.prokerala.com/news/articles/a1855828.html",
+          "source": "prokerala.com",
+          "published": "2026-12-31T13:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Prime Minister expresses grief over loss of lives due to avalanche in Bandipora district of Jammu and Kashmir - India Education | Latest Education News | Global Educational News",
+          "url": "https://indiaeducationdiary.in/prime-minister-expresses-grief-over-loss-of-lives-due-to-avalanche-in-bandipora-district-of-jammu-and-kashmir/",
+          "source": "indiaeducationdiary.in",
+          "published": "2026-12-31T13:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "'India stands for peace': EAM Jaishankar highlights diplomatic efforts to resolve Russia-Ukraine war",
+          "url": "https://theshillongtimes.com/2026/12/31/india-stands-for-peace-eam-jaishankar-highlights-diplomatic-efforts-to-resolve-russia-ukraine-war/",
+          "source": "theshillongtimes.com",
+          "published": "2026-12-31T13:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India's GDP growth for 2021-22 revised to 70-year high of 11.9 per cent",
+          "url": "https://www.prokerala.com/news/articles/a1855836.html",
+          "source": "prokerala.com",
+          "published": "2026-12-31T13:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir \u2013 Ghanamma.com",
+          "url": "https://www.ghanamma.com/2026/12/31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir-3/",
+          "source": "ghanamma.com",
+          "published": "2026-12-31T13:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India recorded double digit GDP growth in FY23 and FY22",
+          "url": "https://www.businesstoday.in/latest/economy/story/india-recorded-double-digit-gdp-growth-in-fy23-and-fy22-576673-2026-12-31",
+          "source": "businesstoday.in",
+          "published": "2026-12-31T12:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India's GDP growth to reach 7.8%, exports to hit USD 1.25 trillion in FY28: ASSOCHAM",
+          "url": "https://news.webindia123.com/news/Articles/Business/20261231/4538993.html",
+          "source": "webindia123.com",
+          "published": "2026-12-31T12:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "\"Silly for Maldivian President to assume India a problem\": Former Prez Mohamed Nasheed",
+          "url": "http://www.nepalnational.com/news/279535264/silly-for-maldivian-president-to-assume-india-a-problem-former-prez-mohamed-nasheed",
+          "source": "nepalnational.com",
+          "published": "2026-12-31T12:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Islami Andolan Bangladesh ends protest march in Dhaka after police barricade blocks route to Indian High Commission",
+          "url": "http://www.nepalnational.com/news/279535124/islami-andolan-bangladesh-ends-protest-march-in-dhaka-after-police-barricade-blocks-route-to-indian-high-commission",
+          "source": "nepalnational.com",
+          "published": "2026-12-31T12:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India notifies 2nd phase of UK trade pact concessions from Jan 1; cuts tariffs on whisky, beer, gin",
+          "url": "https://dailypioneer.com/business/india-notifies-2nd-phase-of-uk-trade-pact-concessions-from-jan-1-cuts-tariffs-on-whisky-beer-gin",
+          "source": "dailypioneer.com",
+          "published": "2026-12-31T12:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Political",
+          "title": "Meet Pooja Kapur, diplomat who can become India's next high commissioner to Canada as Dinesh Patnaik prepares to retire",
+          "url": "https://www.livemint.com/news/india/meet-pooja-kapur-diplomat-who-can-become-india-s-next-high-commissioner-to-canada-as-dinesh-patnaik-prepares-to-retire-11798712502180.html",
+          "source": "livemint.com",
+          "published": "2026-12-31T12:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "India Debt Capital Market Summit Sets the Stage for a Stronger Debt Market to Drive India's Growth",
+          "url": "https://www.moneycontrol.com/news/brand-connect/india-debt-capital-market-summit-sets-the-stage-for-a-stronger-debt-market-to-drive-india-s-growth-14114639.html",
+          "source": "moneycontrol.com",
+          "published": "2026-12-31T12:15:00+00:00"
         },
         {
           "country": "India",
@@ -1804,14 +1844,6 @@
           "title": "The View from India | U.S. strikes on Cuba: What is Trump's endgame?",
           "url": "https://www.thehindu.com/podcast/the-view-from-india-us-strikes-on-cuba-what-is-trumps-endgame/article71876437.ece",
           "source": "thehindu.com",
-          "published": "2026-12-31T12:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir \u2013 Ghanamma.com",
-          "url": "https://www.ghanamma.com/2026/12/31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir/",
-          "source": "ghanamma.com",
           "published": "2026-12-31T12:00:00+00:00"
         },
         {
@@ -1857,25 +1889,9 @@
         {
           "country": "India",
           "topic": "Economic",
-          "title": "After India-EU FTA signing, focus shifts to investment pact and rules for investors",
-          "url": "http://www.mexicostar.com/news/279535081/after-india-eu-fta-signing-focus-shifts-to-investment-pact-and-rules-for-investors",
-          "source": "mexicostar.com",
-          "published": "2026-12-31T11:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
           "title": "RBI Cautions Against Rising Consumption Loans As India's Household Debt Rises To 45.9% Of GDP",
           "url": "https://www.freepressjournal.in/business/rbi-cautions-against-rising-consumption-loans-as-indias-household-debt-rises-to-459-of-gdp",
           "source": "freepressjournal.in",
-          "published": "2026-12-31T11:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "\"Indian tourists very important to us\": Maldives Tourism Minister Mohamed Ameen hails ties with New Delhi",
-          "url": "http://www.shanghainews.net/news/279535202/indian-tourists-very-important-to-us-maldives-tourism-minister-mohamed-ameen-hails-ties-with-new-delhi",
-          "source": "shanghainews.net",
           "published": "2026-12-31T11:30:00+00:00"
         },
         {
@@ -1904,14 +1920,6 @@
         },
         {
           "country": "India",
-          "topic": "Conflict",
-          "title": "'India stands for peace': EAM Jaishankar highlights diplomatic efforts to resolve Russia-Ukraine war",
-          "url": "https://ianslive.in/india-stands-for-peace-eam-jaishankar-highlights-diplomatic-efforts-to-resolve-russia-ukraine-war--20261231134453",
-          "source": "ianslive.in",
-          "published": "2026-12-31T11:30:00+00:00"
-        },
-        {
-          "country": "India",
           "topic": "Economic",
           "title": "India to gain from shift in global investments away from US AI stocks in 2027: SBI Funds",
           "url": "http://www.sanantoniopost.com/news/279534997/india-to-gain-from-shift-in-global-investments-away-from-us-ai-stocks-in-2027-sbi-funds",
@@ -1925,22 +1933,6 @@
           "url": "https://bdnews24.com/bangladesh/pldpp3xnfa",
           "source": "bdnews24.com",
           "published": "2026-12-31T11:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "India notifies 2nd phase of UK trade pact concessions from Jan 1; cuts tariffs on whisky, beer, gin",
-          "url": "https://www.hindustantimes.com/india-news/india-notifies-2nd-phase-of-uk-trade-pact-concessions-from-jan-1-cuts-tariffs-on-whisky-beer-gin-101798713879625.html",
-          "source": "hindustantimes.com",
-          "published": "2026-12-31T11:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "\"Silly for Maldivian President to assume India a problem\": Former Prez Mohamed Nasheed",
-          "url": "https://news.webindia123.com/news/Articles/World/20261231/4538973.html",
-          "source": "webindia123.com",
-          "published": "2026-12-31T11:15:00+00:00"
         },
         {
           "country": "India",
@@ -2100,14 +2092,6 @@
           "title": "Drone strikes passenger bus in Lebanon \u2013 The Indian Awaaz",
           "url": "https://theindianawaaz.com/drone-strikes-passenger-bus-in-lebanon/",
           "source": "theindianawaaz.com",
-          "published": "2026-12-31T09:15:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "Islami Andolan Bangladesh ends protest march in Dhaka after police barricade blocks route to Indian High Commission",
-          "url": "http://www.bangladeshsun.com/news/279535124/islami-andolan-bangladesh-ends-protest-march-in-dhaka-after-police-barricade-blocks-route-to-indian-high-commission",
-          "source": "bangladeshsun.com",
           "published": "2026-12-31T09:15:00+00:00"
         },
         {
@@ -2989,92 +2973,100 @@
           "url": "https://en.shafaqna.com/503744/india-banks-cyberattack-simulations/",
           "source": "shafaqna.com",
           "published": "2026-12-30T13:15:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "India-Argentina trade hits record $7 billion in 2026: Report",
-          "url": "https://ianslive.in/india-argentina-trade-hits-record-7-billion-in-2026-report--20261230161732",
-          "source": "ianslive.in",
-          "published": "2026-12-30T13:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "All Digital Services Operating In India Must Comply With Indian Laws, Says Union IT Minister Ashwini Vaishnaw",
-          "url": "https://www.freepressjournal.in/tech/all-digital-services-operating-in-india-must-comply-with-indian-laws-says-union-it-minister-ashwini-vaishnaw",
-          "source": "freepressjournal.in",
-          "published": "2026-12-30T13:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "If digital service is provided in India, Indian laws must be obeyed: IT Minister Vaishnaw",
-          "url": "https://ianslive.in/if-digital-service-is-provided-in-india-indian-laws-must-be-obeyed-vaishnaw--20261230152102",
-          "source": "ianslive.in",
-          "published": "2026-12-30T13:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "Political unrest in Bangladesh intensifies with anti-Hasina protests and India Bangladesh diplomatic tensions",
-          "url": "https://article.wn.com/view/2026/12/30/Political_unrest_in_Bangladesh_intensifies_with_antiHasina_p/",
-          "source": "wn.com",
-          "published": "2026-12-30T12:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Cyber",
-          "title": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
-          "url": "https://tribune.com.pk/story/2648116/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say",
-          "source": "tribune.com.pk",
-          "published": "2026-12-30T12:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Cyber",
-          "title": "Cyber Fraud Hits Bank of India: Rs 5.22 Crore Stolen from 67 Customers in 175 Transactions",
-          "url": "https://dailypioneer.com/india/cyber-fraud-alert-67-bank-of-india-customers-lose-rs-522-cr-in-175-transactions",
-          "source": "dailypioneer.com",
-          "published": "2026-12-30T12:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Cyber",
-          "title": "From SBI To Axis Bank: A Roundup Of Cybersecurity Incidents That Hit 14 Indian Banks In Last Three Months",
-          "url": "https://www.freepressjournal.in/tech/from-sbi-to-axis-bank-a-roundup-of-cybersecurity-incidents-that-hit-14-indian-banks-in-last-three-months",
-          "source": "freepressjournal.in",
-          "published": "2026-12-30T12:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "India denounces deadly drone attack on vessel in Hormuz, calls for safe navigation",
-          "url": "https://www.sentinelassam.com/more-news/national-news/india-denounces-deadly-drone-attack-on-vessel-in-hormuz-calls-for-safe-navigation",
-          "source": "sentinelassam.com",
-          "published": "2026-12-30T12:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "China's Support For Pakistan Post Pahalgam Attack Undercut Effort To Improve Relations With India: Pentagon Report",
-          "url": "https://www.freepressjournal.in/world/chinas-support-for-pakistan-post-pahalgam-attack-undercut-effort-to-improve-relations-with-india-pentagon-report",
-          "source": "freepressjournal.in",
-          "published": "2026-12-30T12:15:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "From trade to investment, US-India partnership delivered historic results in 2026, says Sergio Gor",
-          "url": "https://www.morungexpress.com/from-trade-to-investment-us-india-partnership-delivered-historic-results-in-2026-says-sergio-gor",
-          "source": "morungexpress.com",
-          "published": "2026-12-30T12:00:00+00:00"
         }
       ]
     },
     "China": {
-      "updated": "2026-12-31T11:54:31.950098+00:00",
+      "updated": "2026-12-31T13:10:44.552440+00:00",
       "articles": [
+        {
+          "country": "China",
+          "topic": "Political",
+          "title": "Xi says \"historic\" China-US-Russia summit boosted global stability in New Year address",
+          "url": "https://news.webindia123.com/news/Articles/World/20261231/4539015.html",
+          "source": "webindia123.com",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "China's LNG Imports Set For Eight-Year Low as War Curbs Demand",
+          "url": "https://gcaptain.com/chinas-lng-imports-set-for-eight-year-low-as-war-curbs-demand/",
+          "source": "gcaptain.com",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Political",
+          "title": "Chinese intelligence agencies target EU policy experts for insider information: Report",
+          "url": "https://ianslive.in/chinese-intelligence-agencies-target-eu-policy-experts-for-insider-information-report--20261231164208",
+          "source": "ianslive.in",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "Economic Watch: Launch in China first: global brands tap into debut economy  -Xinhua",
+          "url": "https://english.news.cn/20261231/4f07ba31b49148c29072373545cd3822/c.html",
+          "source": "english.news.cn",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "Fertilizer Price Investigation and U.S.-China Trade Progress - AG INFORMATION NETWORK OF THE WEST",
+          "url": "https://www.aginfo.net/report/66723/The-Agribusiness-Update/Fertilizer-Price-Investigation-and-U-S-China-Trade-Progress",
+          "source": "aginfo.net",
+          "published": "2026-12-31T13:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "China Is Reportedly Buying Russian Military Refueling Aircraft. The Deal Could Extend Beijing's Air Power Far Beyond Its Borders.",
+          "url": "https://www.ibtimes.com/china-reportedly-orders-russian-il-78-tankers-3811402",
+          "source": "ibtimes.com",
+          "published": "2026-12-31T13:00:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Political",
+          "title": "CIA: New scandal with Chinese star lawyer-spy: Senior US diplomats caught in her sexual web",
+          "url": "https://www.bankingnews.gr/diethni/articles/920192/cia-new-scandal-with-chinese-star-lawyer-spy-senior-us-diplomats-caught-in-her-sexual-web",
+          "source": "bankingnews.gr",
+          "published": "2026-12-31T12:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "Did China's mineral dominance play a role in Trump's Cuba strikes?",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/31/did-chinas-mineral-dominance-play-a-role-in-trumps-cuba-strikes",
+          "source": "thestar.com.my",
+          "published": "2026-12-31T12:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Cyber",
+          "title": "How Cyberport connects the Gulf, Asia, and mainland China through innovation",
+          "url": "https://gulfnews.com/business/how-cyberport-connects-the-gulf-asia-and-mainland-china-through-innovation-1.500784328",
+          "source": "gulfnews.com",
+          "published": "2026-12-31T12:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "Why China still uses WWII T-34/85 tanks and Cold War J-8 jets in training drills",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/31/why-china-still-uses-wwii-t-3485-tanks-and-cold-war-j-8-jets-in-training-drills",
+          "source": "thestar.com.my",
+          "published": "2026-12-31T12:15:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "China extends tariff suspension on certain Canadian imports through 20287",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/31/china-extends-tariff-suspension-on-certain-canadian-imports-through-20287",
+          "source": "thestar.com.my",
+          "published": "2026-12-31T12:15:00+00:00"
+        },
         {
           "country": "China",
           "topic": "Conflict",
@@ -4058,92 +4050,76 @@
           "url": "https://www.ghanamma.com/2026/12/30/record-trade-lopsided-gains-what-is-africa-getting-from-china/",
           "source": "ghanamma.com",
           "published": "2026-12-30T13:15:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Conflict",
-          "title": "Pentagon says China increased its military capability for forced Taiwan unification",
-          "url": "https://www.wdbo.com/news/world/pentagon-says-china/F4I5EWABPI3LZGOQ5SCTCXMI4M/",
-          "source": "wdbo.com",
-          "published": "2026-12-30T13:00:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Conflict",
-          "title": "Pentagon says China has advanced its military capabilities \u2013 NBC New York",
-          "url": "https://www.nbcnewyork.com/news/national-international/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan/6589794/",
-          "source": "nbcnewyork.com",
-          "published": "2026-12-30T13:00:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Political",
-          "title": "Chinese President Xi Jinping to deliver 2027 New Year message",
-          "url": "http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16508618.html",
-          "source": "chinamil.com.cn",
-          "published": "2026-12-30T13:00:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Conflict",
-          "title": "China and North Korea criticise US attack on Cuba as US allies hold back condemnation",
-          "url": "https://www.euronews.com/2026/12/30/china-and-north-korea-criticise-us-attack-on-cuba-as-us-allies-hold-back-condemnation",
-          "source": "euronews.com",
-          "published": "2026-12-30T12:45:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Economic",
-          "title": "China Buys U.S. Corn and Florida Grapefruit Exports Sluggish - AG INFORMATION NETWORK OF THE WEST",
-          "url": "https://www.aginfo.net/report/66722/The-Agribusiness-Update/China-Buys-U-S-Corn-and-Florida-Grapefruit-Exports-Sluggish",
-          "source": "aginfo.net",
-          "published": "2026-12-30T12:30:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Political",
-          "title": "China appoints veteran diplomat Hong Lei as vice foreign minister",
-          "url": "https://www.thenews.com.pk/latest/1429628-china-appoints-veteran-diplomat-hong-lei-as-vice-foreign-minister",
-          "source": "thenews.com.pk",
-          "published": "2026-12-30T12:30:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Conflict",
-          "title": "China's Support For Pakistan Post Pahalgam Attack Undercut Effort To Improve Relations With India: Pentagon Report",
-          "url": "https://www.freepressjournal.in/world/chinas-support-for-pakistan-post-pahalgam-attack-undercut-effort-to-improve-relations-with-india-pentagon-report",
-          "source": "freepressjournal.in",
-          "published": "2026-12-30T12:15:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Economic",
-          "title": "China's diesel exports to surge in January, gasoline to dip, sources say",
-          "url": "https://www.asiaone.com:443/china/chinas-diesel-exports-surge-january-gasoline-dip-sources-say",
-          "source": "asiaone.com",
-          "published": "2026-12-30T12:15:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Cyber",
-          "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
-          "url": "https://www.asiaone.com:443/china/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say",
-          "source": "asiaone.com",
-          "published": "2026-12-30T12:15:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Political",
-          "title": "China names Hong Lei as vice foreign minister",
-          "url": "https://www.asiaone.com:443/china/china-names-hong-lei-vice-foreign-minister",
-          "source": "asiaone.com",
-          "published": "2026-12-30T12:15:00+00:00"
         }
       ]
     },
     "South Africa": {
-      "updated": "2026-12-31T11:54:31.950098+00:00",
+      "updated": "2026-12-31T13:10:44.552440+00:00",
       "articles": [
+        {
+          "country": "South Africa",
+          "topic": "Political",
+          "title": "President Ramaphosa Urges South Africans to Enter 2027 With Hope and Determination",
+          "url": "https://allafrica.com/stories/202612310398.html",
+          "source": "allAfrica.com",
+          "published": "2026-12-31T13:10:44.153446+00:00"
+        },
+        {
+          "country": "South Africa",
+          "topic": "Economic",
+          "title": "Trump Removes Rwanda, South Africa From AGOA Trade Deal",
+          "url": "https://allafrica.com/stories/202612310433.html",
+          "source": "allAfrica.com",
+          "published": "2026-12-31T13:10:44.153446+00:00"
+        },
+        {
+          "country": "South Africa",
+          "topic": "Economic",
+          "title": "Trump Removes Rwanda, South Africa From AGOA Trade Programme",
+          "url": "https://allafrica.com/stories/202612310383.html",
+          "source": "allAfrica.com",
+          "published": "2026-12-31T13:10:44.153446+00:00"
+        },
+        {
+          "country": "South Africa",
+          "topic": "Economic",
+          "title": "Trump removes South Africa, Rwanda from Africa trade deal - myRepublica - The New York Times Partner, Latest news of Nepal in English, Latest News Articles",
+          "url": "https://myrepublica.com/news/trump-removes-south-africa-rwanda-from-africa-trade-deal-22-32.html",
+          "source": "myrepublica.com",
+          "published": "2026-12-31T12:45:00+00:00"
+        },
+        {
+          "country": "South Africa",
+          "topic": "Political",
+          "title": "South African president calls for inclusive growth, improved livelihoods in 2027-Xinhua",
+          "url": "https://english.news.cn/africa/20261231/8148bbd50dea47a7b6d9f5cf0801e1c1/c.html",
+          "source": "english.news.cn",
+          "published": "2026-12-31T12:30:00+00:00"
+        },
+        {
+          "country": "South Africa",
+          "topic": "Economic",
+          "title": "Rwanda: Trump Removes Rwanda, South Africa From AGOA Trade Programme",
+          "url": "https://allafrica.com/stories/202612310383.html",
+          "source": "allafrica.com",
+          "published": "2026-12-31T12:30:00+00:00"
+        },
+        {
+          "country": "South Africa",
+          "topic": "Economic",
+          "title": "SA's economy in 'better shape', says Ramaphosa in New Year's address",
+          "url": "https://www.citizen.co.za/news/south-africa/sas-economy-in-better-shape-says-ramaphosa-in-new-years-address/",
+          "source": "citizen.co.za",
+          "published": "2026-12-31T12:30:00+00:00"
+        },
+        {
+          "country": "South Africa",
+          "topic": "Conflict",
+          "title": "Cuba strike was far away from 192 South Africa medical students: Motsoaledi",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-31-cuba-strike-was-far-away-from-192-south-africa-medical-students-motsoaledi/",
+          "source": "timeslive.co.za",
+          "published": "2026-12-31T12:15:00+00:00"
+        },
         {
           "country": "South Africa",
           "topic": "Economic",
@@ -4447,20 +4423,20 @@
           "url": "https://allafrica.com/stories/202612300217.html",
           "source": "allAfrica.com",
           "published": "2026-12-30T13:12:24.225074+00:00"
-        },
-        {
-          "country": "South Africa",
-          "topic": "Political",
-          "title": "Government dispatches staffer to check on 192 South African students in Cuba",
-          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-30-government-dispatches-staffer-to-check-on-192-south-african-students-in-cuba/",
-          "source": "timeslive.co.za",
-          "published": "2026-12-30T12:15:00+00:00"
         }
       ]
     },
     "Egypt": {
-      "updated": "2026-12-31T11:54:31.950098+00:00",
+      "updated": "2026-12-31T13:10:44.552440+00:00",
       "articles": [
+        {
+          "country": "Egypt",
+          "topic": "Economic",
+          "title": "Egypt Debt Draws US$3.24B on 30 December",
+          "url": "https://www.riotimesonline.com/egypt-treasury-bills-foreign-buying-december-2026/",
+          "source": "riotimesonline.com",
+          "published": "2026-12-31T12:15:00+00:00"
+        },
         {
           "country": "Egypt",
           "topic": "Economic",
@@ -4584,15 +4560,15 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2026-12-31T11:54:31.950098+00:00",
+      "updated": "2026-12-31T13:10:44.552440+00:00",
       "articles": [
         {
           "country": "Ethiopia",
           "topic": "Conflict",
           "title": "Sudan Raises Alarm Over Ethiopia Border Attacks, Seeks Ghana's Support \u2013 Ghanamma.com",
-          "url": "https://www.ghanamma.com/2026/12/31/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-106/",
+          "url": "https://www.ghanamma.com/2026/12/31/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-111/",
           "source": "ghanamma.com",
-          "published": "2026-12-31T12:00:00+00:00"
+          "published": "2026-12-31T13:15:00+00:00"
         },
         {
           "country": "Ethiopia",
@@ -4945,19 +4921,11 @@
           "url": "https://allafrica.com/stories/202612300228.html",
           "source": "allAfrica.com",
           "published": "2026-12-30T13:12:24.416545+00:00"
-        },
-        {
-          "country": "Ethiopia",
-          "topic": "Conflict",
-          "title": "Ethiopia accuses Sudan's army of trying to drag it into civil war as thousands flee border fighting | International",
-          "url": "https://www.wboc.com/news/international/ethiopia-accuses-sudan-s-army-of-trying-to-drag-it-into-civil-war-as-thousands/article_9470e986-f88b-573e-ad25-0084d5ba3de6.html",
-          "source": "wboc.com",
-          "published": "2026-12-30T13:00:00+00:00"
         }
       ]
     },
     "Indonesia": {
-      "updated": "2026-12-31T11:54:31.950098+00:00",
+      "updated": "2026-12-31T13:10:44.552440+00:00",
       "articles": [
         {
           "country": "Indonesia",
@@ -5134,36 +5102,300 @@
           "url": "https://en.antaranews.com/news/452057/indonesia-sees-2026-energy-subsidies-doubling-budget-to-rp900t",
           "source": "antaranews.com",
           "published": "2026-12-30T15:00:00+00:00"
-        },
-        {
-          "country": "Indonesia",
-          "topic": "Economic",
-          "title": "Indonesia clarifies Nvidia AI chips in local data centers are not re-exported",
-          "url": "https://www.thenews.com.pk/latest/1429632-indonesia-clarifies-nvidia-ai-chips-in-local-data-centers-are-not-re-exported",
-          "source": "thenews.com.pk",
-          "published": "2026-12-30T12:30:00+00:00"
-        },
-        {
-          "country": "Indonesia",
-          "topic": "Economic",
-          "title": "Indonesia says it does not re-export Nvidia chips",
-          "url": "https://www.asiaone.com:443/asia/indonesia-says-it-does-not-re-export-nvidia-chips",
-          "source": "asiaone.com",
-          "published": "2026-12-30T12:15:00+00:00"
-        },
-        {
-          "country": "Indonesia",
-          "topic": "Economic",
-          "title": "Nvidia news: Indonesia says it does not re-export chips",
-          "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/30/indonesia-says-it-does-not-re-export-nvidia-chips/",
-          "source": "bnnbloomberg.ca",
-          "published": "2026-12-30T12:00:00+00:00"
         }
       ]
     },
     "Iran": {
-      "updated": "2026-12-31T11:54:31.950098+00:00",
+      "updated": "2026-12-31T13:10:44.552440+00:00",
       "articles": [
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes",
+          "url": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/",
+          "source": "gcaptain.com",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran's foreign minister says his country is ready for war, and other Mideast news | National AP",
+          "url": "https://www.yankton.net/news/national_ap/article_32a4541e-199c-530a-946b-163b7fc1ec08.html",
+          "source": "yankton.net",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+          "source": "bbc.co.uk",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran's foreign minister says his country is ready for war, and other Mideast news",
+          "url": "http://www.bozemandailychronicle.com/wire/news/iran-s-foreign-minister-says-his-country-is-ready-for-war-and-other-mideast-news/article_016780e9-567a-5d9e-849f-a8f07d11b32e.html",
+          "source": "bozemandailychronicle.com",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Israel Katz: Israel must strike Iran as soon as possible",
+          "url": "https://www.israelnationalnews.com/flashes/702136",
+          "source": "israelnationalnews.com",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Report: Iran puts military on alert, prepares for renewed war",
+          "url": "https://www.israelnationalnews.com/flashes/702138",
+          "source": "israelnationalnews.com",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran's foreign minister says his country is ready for war, and other Mideast news | National",
+          "url": "https://www.dailygazette.com/ade/ap/national/iran-s-foreign-minister-says-his-country-is-ready-for-war-and-other-mideast-news/article_c2c0decc-8303-5f58-9f2e-fdcefa4acff3.html",
+          "source": "dailygazette.com",
+          "published": "2026-12-31T13:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran says 'loaded, locked' against threat of renewed US attacks",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/iran-says-loaded-locked-against-threat-of-renewed-us-attacks",
+          "source": "freemalaysiatoday.com",
+          "published": "2026-12-31T13:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Media Monitor: CBC reports Trump insulated by praise amid Cuba strike criticism; Iran warns of return to war",
+          "url": "https://newsroomamerica.com/a/MZEa2u7JyqmXGGmlM7In7Dw5iVt/media-monitor-cbc-reports-trump-insulated-by-praise-amid-cuba-strike-criticism.html",
+          "source": "newsroomamerica.com",
+          "published": "2026-12-31T13:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "U.S. considering renewed attacks on Iran",
+          "url": "https://nationalpost.com/news/world/trump-reportedly-mulling-new-attacks-on-iran/",
+          "source": "nationalpost.com",
+          "published": "2026-12-31T13:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Economic",
+          "title": "Iran's Economy Keeps Grappling Under the U.S. Blockade. It is Now Seeking Alternative Import Routes.",
+          "url": "https://www.ibtimes.com/iran-cuts-rail-freight-amid-trade-disruptions-3811398",
+          "source": "ibtimes.com",
+          "published": "2026-12-31T13:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump is Weighing Resuming Strikes Against Iran. Oil Prices Are Jumping Again.",
+          "url": "https://www.ibtimes.com/oil-prices-surge-trump-weighs-strikes-iran-3811460",
+          "source": "ibtimes.com",
+          "published": "2026-12-31T13:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Oil up 6% after report US is weighing new Iran strikes",
+          "url": "https://www.rte.ie/news/business/2026/1231/1604391-world-oil-prices/",
+          "source": "rte.ie",
+          "published": "2026-12-31T13:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Amid fears of war with Iran: Two Israeli cities open bomb shelters for weekend",
+          "url": "https://www.jpost.com:443/israel-news/defense-news/article-919929",
+          "source": "jpost.com",
+          "published": "2026-12-31T12:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran 'ready for war,' has capabilities that will surprise adversaries, foreign minister warns",
+          "url": "https://aa.com.tr/en/us-israel-iran-war/iran-ready-for-war-has-capabilities-that-will-surprise-adversaries-foreign-minister-warns/4176696",
+          "source": "aa.com.tr",
+          "published": "2026-12-31T12:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran warns of wider conflict as Trump weighs new US strikes",
+          "url": "https://article.wn.com/view/2026/12/31/Iran_warns_of_wider_conflict_as_Trump_weighs_new_US_strikes/",
+          "source": "wn.com",
+          "published": "2026-12-31T12:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump weighs possibility of renewed military action against Iran, holds third meeting in four days",
+          "url": "https://article.wn.com/view/2026/12/31/Trump_weighs_possibility_of_renewed_military_action_against_/",
+          "source": "wn.com",
+          "published": "2026-12-31T12:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Israel braces for possible Iranian missile attacks as Donald Trump weighs new strikes",
+          "url": "https://www.jpost.com:443/israel-news/defense-news/article-919941",
+          "source": "jpost.com",
+          "published": "2026-12-31T12:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran's foreign minister says his country is ready for war, and other Mideast news | Nation/World",
+          "url": "http://www.gazettextra.com/news/nation_world/iran-s-foreign-minister-says-his-country-is-ready-for-war-and-other-mideast-news/article_9eff1f4f-617a-526c-b678-0a9660b99d73.html",
+          "source": "gazettextra.com",
+          "published": "2026-12-31T12:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Dow Jones Futures Fall As Oil Prices, Yields Jump As Trump Reportedly Mulls New Iran Attacks",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-oil-prices-treasury-yields-trump-iran-attacks/",
+          "source": "investors.com",
+          "published": "2026-12-31T12:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Could Trump's military strikes on Cuba lead to a renewed US offensive in Iran?",
+          "url": "https://www.jpost.com:443/middle-east/iran-news/article-919951",
+          "source": "jpost.com",
+          "published": "2026-12-31T12:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Israel on high alert amid prospect of US strikes on Iran within days: Reports",
+          "url": "https://aa.com.tr/en/middle-east/israel-on-high-alert-amid-prospect-of-us-strikes-on-iran-within-days-reports/4176902",
+          "source": "aa.com.tr",
+          "published": "2026-12-31T12:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "2 Israeli cities open public shelters amid reports of possible renewed US strikes on Iran",
+          "url": "https://aa.com.tr/en/us-israel-iran-war/2-israeli-cities-open-public-shelters-amid-reports-of-possible-renewed-us-strikes-on-iran/4176912",
+          "source": "aa.com.tr",
+          "published": "2026-12-31T12:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Donald Trump weighs new Iran strikes as Israel's top judge urges action on extremism",
+          "url": "https://www.jpost.com:443/podcast/jpost-headlines/article-919939",
+          "source": "jpost.com",
+          "published": "2026-12-31T12:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Political",
+          "title": "Gadi Eisenkot convenes cabinet security cabinet as Donald Trump considers striking Iran",
+          "url": "https://www.jpost.com:443/israel-news/defense-news/article-919912",
+          "source": "jpost.com",
+          "published": "2026-12-31T12:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump Weighs New Military Strikes Against Iran; Israel  On High Alert",
+          "url": "https://1190talkradio.iheart.com/content/2026-12-31-trump-weighs-new-military-strikes-against-iran-as-israel-remains-on-high-alert/",
+          "source": "iheart.com",
+          "published": "2026-12-31T12:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "'Do not threaten us': Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+          "url": "https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890",
+          "source": "cbc.ca",
+          "published": "2026-12-31T12:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Hegseth pushing Trump towards new Iran strikes: Tucker Carlson",
+          "url": "https://www.siasat.com/hegseth-pushing-trump-towards-new-iran-strikes-tucker-carlson-3611208/",
+          "source": "siasat.com",
+          "published": "2026-12-31T12:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran's foreign minister says his country is ready for war, and other Mideast news | International",
+          "url": "https://www.wboc.com/news/international/iran-s-foreign-minister-says-his-country-is-ready-for-war-and-other-mideast-news/article_0182ec0a-1ebf-5413-ab1a-7596247ba0de.html",
+          "source": "wboc.com",
+          "published": "2026-12-31T12:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump Weighs New Military Strikes Against Iran; Israel  On High Alert | NewsRadio 740 KTRH",
+          "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-31-trump-weighs-new-military-strikes-against-iran-as-israel-remains-on-high-alert/",
+          "source": "iheart.com",
+          "published": "2026-12-31T12:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran's foreign minister says his country is ready for war, and other Mideast news | National & World",
+          "url": "http://www.dailyadvance.com/news/national/iran-s-foreign-minister-says-his-country-is-ready-for-war-and-other-mideast-news/article_84a9a06b-ea4a-5e34-8bd1-14dc830982a5.html",
+          "source": "dailyadvance.com",
+          "published": "2026-12-31T12:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran's foreign minister says his country is ready for war, and other Mideast news :: WRAL.com",
+          "url": "https://www.wral.com/news/ap/a1b7e-iran-s-foreign-minister-says-his-country-is-ready-for-war-and-other-mideast-news/",
+          "source": "wral.com",
+          "published": "2026-12-31T12:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran Warns US: 'Loaded and Locked' Amid Fresh Attack Threats",
+          "url": "https://gulfnews.com/world/mena/iran-warns-us-it-is-loaded-and-locked-for-fresh-attacks-1.500801633",
+          "source": "gulfnews.com",
+          "published": "2026-12-31T12:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Middle East Tensions: Iran strike fears send oil prices soaring",
+          "url": "https://www.israelnationalnews.com/news/440094",
+          "source": "israelnationalnews.com",
+          "published": "2026-12-31T12:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump mulling new attacks on Iran: Axios and NYT",
+          "url": "https://timesofmalta.com/article/trump-mulling-new-attacks-iran-axios-nyt.1139277",
+          "source": "timesofmalta.com",
+          "published": "2026-12-31T12:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran says new US attack would threaten the whole region",
+          "url": "https://cyprus-mail.com/2026/12/31/iran-says-new-us-attack-would-threaten-the-whole-region",
+          "source": "cyprus-mail.com",
+          "published": "2026-12-31T12:15:00+00:00"
+        },
         {
           "country": "Iran",
           "topic": "Conflict",
@@ -5207,58 +5439,10 @@
         {
           "country": "Iran",
           "topic": "Conflict",
-          "title": "Israel braces for possible Iranian missile attacks as Donald Trump weighs new strikes",
-          "url": "https://www.jpost.com/israel-news/defense-news/article-919941",
-          "source": "jpost.com",
-          "published": "2026-12-31T11:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran's foreign minister says his country is ready for war, and other Mideast news | National",
-          "url": "https://www.dailygazette.com/hv360/ap/national/iran-s-foreign-minister-says-his-country-is-ready-for-war-and-other-mideast-news/article_c2c0decc-8303-5f58-9f2e-fdcefa4acff3.html",
-          "source": "dailygazette.com",
-          "published": "2026-12-31T11:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
           "title": "Iran's foreign minister says his country is ready for war, and other Mideast developments.",
           "url": "https://www.wgauradio.com/news/world/irans-foreign/IYAP7PIOAQ23FABBMRRCSN2MCM/",
           "source": "wgauradio.com",
           "published": "2026-12-31T11:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran Says New US Attack Would Threaten the Whole Region",
-          "url": "https://english.aawsat.com/world/5358777-iran-says-new-us-attack-would-threaten-whole-region",
-          "source": "aawsat.com",
-          "published": "2026-12-31T11:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
-          "url": "https://www.channelnewsasia.com/world/iran-warns-ready-war-trump-mull-resuming-strikes-6744566",
-          "source": "channelnewsasia.com",
-          "published": "2026-12-31T11:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran's foreign minister says his country is ready for war, and other Mideast news | International",
-          "url": "https://www.winknews.com/news/international/iran-s-foreign-minister-says-his-country-is-ready-for-war-and-other-mideast-news/article_ebcb8d35-4d3a-5aca-b5cb-cdbfe5de4dc1.html",
-          "source": "winknews.com",
-          "published": "2026-12-31T11:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran's foreign minister says his country is ready for war, and other Mideast news",
-          "url": "http://www.idahostatejournal.com/news/national/iran-s-foreign-minister-says-his-country-is-ready-for-war-and-other-mideast-news/article_a9240c50-e5ee-5025-8564-cebcf458b3c2.html",
-          "source": "idahostatejournal.com",
-          "published": "2026-12-31T11:30:00+00:00"
         },
         {
           "country": "Iran",
@@ -5311,14 +5495,6 @@
         {
           "country": "Iran",
           "topic": "Conflict",
-          "title": "Amid fears of war with Iran: Two Israeli cities open bomb shelters for weekend",
-          "url": "https://www.jpost.com/israel-news/defense-news/article-919929",
-          "source": "jpost.com",
-          "published": "2026-12-31T11:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
           "title": "Iran warns US it is ready to respond to any renewed attacks",
           "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554",
           "source": "dw.com",
@@ -5358,14 +5534,6 @@
         },
         {
           "country": "Iran",
-          "topic": "Political",
-          "title": "Gadi Eisenkot convenes cabinet security cabinet as Donald Trump considers striking Iran",
-          "url": "https://www.jpost.com/israel-news/defense-news/article-919912",
-          "source": "jpost.com",
-          "published": "2026-12-31T11:15:00+00:00"
-        },
-        {
-          "country": "Iran",
           "topic": "Conflict",
           "title": "Times Square: New Year's Eve Under Tight Security Amid The Threat Of Renewed War With Iran",
           "url": "https://www.i24news.tv/en/news/international/americas/artc-times-square-new-year-s-eve-under-tight-security-amid-the-threat-of-renewed-war-with-iran",
@@ -5378,14 +5546,6 @@
           "title": "Israel On High Alert As Trump 'seriously Considering' Strike On Iran, Source Tells I24NEWS",
           "url": "https://www.i24news.tv/en/news/israel/defense/artc-israel-on-high-alert-as-trump-seriously-considering-strike-on-iran-source-tells-i24news",
           "source": "i24news.tv",
-          "published": "2026-12-31T11:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran says 'loaded, locked' against threat of renewed US attacks",
-          "url": "https://www.manilatimes.net/2026/12/31/world/iran-says-loaded-locked-against-threat-of-renewed-us-attacks/2499513",
-          "source": "manilatimes.net",
           "published": "2026-12-31T11:00:00+00:00"
         },
         {
@@ -5547,14 +5707,6 @@
           "url": "https://www.businessday.co.za/markets/2026-12-31-oil-prices-up-nearly-4-after-report-us-is-weighing-new-iran-strikes/",
           "source": "businessday.co.za",
           "published": "2026-12-31T10:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump mulling new attacks on Iran: Axios and NYT",
-          "url": "https://article.wn.com/view/2026/12/31/Trump_mulling_new_attacks_on_Iran_Axios_and_NYT_k/",
-          "source": "wn.com",
-          "published": "2026-12-31T10:00:00+00:00"
         },
         {
           "country": "Iran",
@@ -6555,220 +6707,20 @@
           "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba",
           "source": "aljazeera.com",
           "published": "2026-12-30T19:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "How the Iran War Changed the World",
-          "url": "https://foreignpolicy.com/2026/12/29/iran-war-top-reads-us-israel-geopolitics-energy/?tpcc=recirc_trending062921",
-          "source": "foreignpolicy.com",
-          "published": "2026-12-30T19:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Cleared for publication: Israel preparing for possible joint Iranian and Hezbollah attack",
-          "url": "https://www.israelnationalnews.com/flashes/702050",
-          "source": "israelnationalnews.com",
-          "published": "2026-12-30T19:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump misled Americans about 'nearly every element of Iran war,' damning report says",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-iran-war-report-americans-misled-b3110244.html",
-          "source": "independent.co.uk",
-          "published": "2026-12-30T19:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "5 Most Explosive Bits From Report on Trump's Iran War Chaos",
-          "url": "https://www.mediaite.com/media/news/the-5-most-explosive-bits-from-wapos-deep-dive-into-trumps-deceptive-war-on-iran/",
-          "source": "mediaite.com",
-          "published": "2026-12-30T19:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Qatar's Cabinet condemns Iranian attack on LNG tanker Al Shamal",
-          "url": "https://article.wn.com/view/2026/12/30/Qatars_Cabinet_condemns_Iranian_attack_on_LNG_tanker_Al_Sham/",
-          "source": "wn.com",
-          "published": "2026-12-30T19:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Political",
-          "title": "There is no agreement regarding negotiations with the US: Deputy Speaker of the Iranian Parliament",
-          "url": "https://nt.am/en/news/366087/",
-          "source": "nt.am",
-          "published": "2026-12-30T19:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Donald Trump Claims Iran Is 'Desperate to Make a Deal' to End War",
-          "url": "https://radaronline.com/p/donald-trump-iran-desperate-make-deal-end-war-turns-blame-democrats/",
-          "source": "radaronline.com",
-          "published": "2026-12-30T18:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump's residence, Mar-a-Lago, is being targeted by Iranian drones, claims Israeli intelligence.",
-          "url": "https://dailythepatriot.com/trumps-residence-mar-a-lago-is-being-targeted-by-iranian-drones-claims-israeli-intelligence/",
-          "source": "dailythepatriot.com",
-          "published": "2026-12-30T18:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump's Cuba Strikes Even Less Popular Than Iran War, Poll Reveals",
-          "url": "https://www.themainewire.com/2026/12/trumps-cuba-strikes-even-less-popular-than-iran-war-poll-reveals/",
-          "source": "themainewire.com",
-          "published": "2026-12-30T18:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "In 2026, China weathered Iran war, deepened Gulf military ties",
-          "url": "https://www.al-monitor.com/originals/2026/12/2026-china-weathered-iran-war-deepened-gulf-military-ties",
-          "source": "al-monitor.com",
-          "published": "2026-12-30T18:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Washington Post Investigation Challenges Trump's Claims on Iran War",
-          "url": "https://econotimes.com/Washington-Post-Investigation-Challenges-Trump-s-Claims-on-Iran-War-1790858",
-          "source": "econotimes.com",
-          "published": "2026-12-30T18:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
-          "url": "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks/",
-          "source": "gcaptain.com",
-          "published": "2026-12-30T18:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US overstated gains in Iran war: Report",
-          "url": "https://www.prokerala.com/news/articles/a1855531.html",
-          "source": "prokerala.com",
-          "published": "2026-12-30T18:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Steve Kerr Refuses to Stand With Cubans Against Communism\u2014 Attacks Trump and Defends Iran Instead",
-          "url": "https://twitchy.com/justmindy/2026/12/30/steve-kerr-back-to-stumping-for-china-n2435918",
-          "source": "twitchy.com",
-          "published": "2026-12-30T17:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Political",
-          "title": "\"Disruption serves no one\": Iran's President Masoud Pezeshkian calls for regional stability around Hormuz",
-          "url": "http://www.iranherald.com/news/279533313/disruption-serves-no-one-iran-president-masoud-pezeshkian-calls-for-regional-stability-around-hormuz",
-          "source": "iranherald.com",
-          "published": "2026-12-30T17:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US-Iran war, Hormuz turmoil, OPEC fractures: 2026 in review",
-          "url": "https://www.al-monitor.com/originals/2026/12/us-iran-war-hormuz-turmoil-opec-fractures-2026-review",
-          "source": "al-monitor.com",
-          "published": "2026-12-30T17:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Economic",
-          "title": "Iran's Official Inflation Nears 100% as Tehran Runs Out of Economic Options",
-          "url": "https://www.ncr-iran.org/en/news/economy/irans-inflation-nears-100-as-tehran-runs-out-of-economic-options/",
-          "source": "ncr-iran.org",
-          "published": "2026-12-30T17:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Secret Report Reveals Iran Is Even Stronger Despite Trump's War",
-          "url": "https://newrepublic.com/post/219439/secret-report-iran-even-stronger-donald-trump-war",
-          "source": "newrepublic.com",
-          "published": "2026-12-30T17:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump Weighs Renewed Iran Attack as US Probes Cuba Ties; Tehran Fuels Hezbollah Protests | CBN",
-          "url": "https://news.crossmap.com/2026/12/30/trump-weighs-renewed-iran-attack-as-us-probes-cuba-ties-tehran-fuels-hezbollah-protests-cbn/",
-          "source": "crossmap.com",
-          "published": "2026-12-30T16:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran war drives more than $16B in extra fuel costs for UK drivers, businesses in ...",
-          "url": "https://article.wn.com/view/2026/12/30/Iran_war_drives_more_than_16B_in_extra_fuel_costs_for_UK_dri/",
-          "source": "wn.com",
-          "published": "2026-12-30T16:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US vice president to meet Israeli security adviser for talks on renewed war against Iran: Report",
-          "url": "https://article.wn.com/view/2026/12/30/US_vice_president_to_meet_Israeli_security_adviser_for_talks/",
-          "source": "wn.com",
-          "published": "2026-12-30T16:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Mark Kelly: Cuba strikes 'like Iran all over again'",
-          "url": "https://article.wn.com/view/2026/12/30/mark_kelly_cuba_strikes_8216like_iran_all_over_again_8217/",
-          "source": "wn.com",
-          "published": "2026-12-30T16:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Economic",
-          "title": "US, Iran trade accusations over Thailand tourists",
-          "url": "https://www.geo.tv/latest/697043-us-iran-trade-accusations-over-thailand-tourists",
-          "source": "geo.tv",
-          "published": "2026-12-30T16:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "How mistrust fueled by war could lead to a crackdown on Iranian films",
-          "url": "https://www.recorderonline.com/features/entertainment_news/how-mistrust-fueled-by-war-could-lead-to-a-crackdown-on-iranian-films/article_0cd1f45c-630f-5455-8682-3f03f181d517.html",
-          "source": "recorderonline.com",
-          "published": "2026-12-30T16:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "'Completely fake news': Netanyahu rejects claims he warned Trump of Iranian drone threat from Cuba",
-          "url": "https://www.moneycontrol.com/world/completely-fake-news-netanyahu-rejects-claims-he-warned-trump-of-iranian-drone-threat-from-cuba-article-14114049.html",
-          "source": "moneycontrol.com",
-          "published": "2026-12-30T16:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "The end of the American umbrella? How the Iran war redrew the Gulf's geopolitical map | Saad Guerraoui",
-          "url": "https://middle-east-online.com/en/end-american-umbrella-how-iran-war-redrew-gulf%e2%80%99s-geopolitical-map",
-          "source": "middle-east-online.com",
-          "published": "2026-12-30T16:00:00+00:00"
         }
       ]
     },
     "Saudi Arabia": {
-      "updated": "2026-12-31T11:54:31.950098+00:00",
+      "updated": "2026-12-31T13:10:44.552440+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Arab News | Saudi Arabia condemns Israeli attacks in southern Syria",
+          "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-condemns-israeli-attacks-in-southern-syria-3018418",
+          "source": "arabnews.com",
+          "published": "2026-12-31T12:45:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Conflict",
@@ -7144,60 +7096,20 @@
           "url": "https://www.arabnews.com/saudi-arabia/saudi-entities-win-digital-government-awards-3018279",
           "source": "arabnews.com",
           "published": "2026-12-30T14:15:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Houthis Order Saudi Red Sea Ports Evacuated After Mocha Strike",
-          "url": "https://www.hngn.com/articles/274278/20261230/houthis-order-saudi-red-sea-ports-evacuated-after-mocha-strike.htm",
-          "source": "hngn.com",
-          "published": "2026-12-30T13:00:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Cabinet condemns attacks on Nakilat tanker, Saudi Arabia and Kuwait",
-          "url": "https://www.qatar-tribune.com/article/272101/latest-news/cabinet-condemns-attacks-on-nakilat-tanker-saudi-arabia-and-kuwait",
-          "source": "qatar-tribune.com",
-          "published": "2026-12-30T12:45:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Saudi strikes in Yemen leave at least 35 dead, Houthis say | The Arkansas Democrat-Gazette",
-          "url": "https://www.arkansasonline.com/news/2026/dec/30/saudi-strikes-in-yemen-leave-at-least-35-dead/",
-          "source": "arkansasonline.com",
-          "published": "2026-12-30T12:30:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html",
-          "source": "oilprice.com",
-          "published": "2026-12-30T12:30:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Economic",
-          "title": "PM welcomes Saudi Arabia's approval to Pakistan-GCC free trade deal",
-          "url": "https://www.samaa.tv/2087363104-pm-welcomes-saudi-arabia-s-approval-to-pakistan-gcc-free-trade-deal",
-          "source": "samaa.tv",
-          "published": "2026-12-30T12:30:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Coalition Destroys Houthi Drones, Missiles Fired at Saudi Arabia, Vows Retaliation",
-          "url": "https://english.aawsat.com/gulf/5358396-coalition-destroys-houthi-drones-missiles-fired-saudi-arabia-vows-retaliation",
-          "source": "aawsat.com",
-          "published": "2026-12-30T12:00:00+00:00"
         }
       ]
     },
     "United Arab Emirates": {
-      "updated": "2026-12-31T11:54:31.950098+00:00",
+      "updated": "2026-12-31T13:10:44.552440+00:00",
       "articles": [
+        {
+          "country": "United Arab Emirates",
+          "topic": "Conflict",
+          "title": "UAE New Year 2027: Fireworks, Drone Shows, and Celebration Highlights Across Seven Emirates",
+          "url": "https://gulfnews.com/uae/uae-new-year-2027-countdown-uae-set-to-light-up-the-skies-with-fireworks-and-drones-1.500801459",
+          "source": "gulfnews.com",
+          "published": "2026-12-31T12:15:00+00:00"
+        },
         {
           "country": "United Arab Emirates",
           "topic": "Political",
@@ -7333,22 +7245,6 @@
           "url": "https://www.orissapost.com/vessel-catches-fire-after-unidentified-projectile-strike-off-uae-coast/",
           "source": "orissapost.com",
           "published": "2026-12-30T14:15:00+00:00"
-        },
-        {
-          "country": "United Arab Emirates",
-          "topic": "Political",
-          "title": "UAE President congratulates Azerbaijani President Ilham Aliyev on his birthday",
-          "url": "https://en.apa.az/official-news/uae-president-congratulates-azerbaijani-president-ilham-aliyev-on-his-birthday-545425",
-          "source": "en.apa.az",
-          "published": "2026-12-30T13:00:00+00:00"
-        },
-        {
-          "country": "United Arab Emirates",
-          "topic": "Cyber",
-          "title": "Pakistan Banks Tighten Security Amid Cyberattack Threats: Impact on UAE Expats' Savings and Transfers",
-          "url": "https://gulfnews.com/business/banking/pakistan-banks-face-cyberattack-threats-are-uae-expats-savings-and-money-transfers-safe-1.500800557",
-          "source": "gulfnews.com",
-          "published": "2026-12-30T12:45:00+00:00"
         }
       ]
     }
