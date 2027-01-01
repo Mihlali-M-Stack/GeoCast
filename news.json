@@ -2,8 +2,16 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2027-01-01T19:00:28.062810+00:00",
+      "updated": "2027-01-01T19:55:00.345218+00:00",
       "articles": [
+        {
+          "country": "Brazil",
+          "topic": "Economic",
+          "title": "U.S. Airlines Push Back Against Proposed Brazilian Aircraft Tariffs",
+          "url": "https://avweb.com/aviation-news/airlines-push-back-brazilian-tariffs/",
+          "source": "avweb.com",
+          "published": "2027-01-01T19:45:00+00:00"
+        },
         {
           "country": "Brazil",
           "topic": "Climate",
@@ -63,8 +71,40 @@
       ]
     },
     "Russia": {
-      "updated": "2027-01-01T19:00:28.062810+00:00",
+      "updated": "2027-01-01T19:55:00.345218+00:00",
       "articles": [
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
+          "url": "https://www.the-star.co.ke/news/world/2027-01-01-russian-attacks-kill-six-in-ukraine-during-new-year-ceasefire-kyiv-says",
+          "source": "the-star.co.ke",
+          "published": "2027-01-01T20:00:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violation",
+          "url": "https://newschannel9.com/news/nation-world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violation-01-01-2027",
+          "source": "newschannel9.com",
+          "published": "2027-01-01T19:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine war: Russian attack kills 6, both sides say ceasefire violated",
+          "url": "https://www.siasat.com/ukraine-war-russian-attack-kills-6-both-sides-say-ceasefire-violated-3611957/",
+          "source": "siasat.com",
+          "published": "2027-01-01T19:30:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Conflict",
+          "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
+          "url": "http://www.thegazette.com/news/world/ukraine-says-russian-attacks-killed-6-as-both-sides-trade-accusations-of-ceasefire-violations/article_45121081-fc56-5ed9-99da-ebabf2dc71d7.html",
+          "source": "thegazette.com",
+          "published": "2027-01-01T19:30:00+00:00"
+        },
         {
           "country": "Russia",
           "topic": "Conflict",
@@ -107,26 +147,10 @@
         },
         {
           "country": "Russia",
-          "topic": "Conflict",
-          "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
-          "url": "http://www.reflector.com/news/national/ukraine-says-russian-attacks-killed-6-as-both-sides-trade-accusations-of-ceasefire-violations/article_fd55012c-2fb5-5586-8556-3b08578168a1.html",
-          "source": "reflector.com",
-          "published": "2027-01-01T18:15:00+00:00"
-        },
-        {
-          "country": "Russia",
           "topic": "Economic",
           "title": "China and Russia push into the Arctic: melting ice opens a new sea route for Ocean giants that could reshape global trade",
           "url": "https://www.cronista.com/en/today/china-and-russia-push-into-the-arctic-melting-ice-opens-a-new-sea-route-for-ocean-giants-that-could-reshape-global-trade/",
           "source": "cronista.com",
-          "published": "2027-01-01T18:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violation",
-          "url": "https://krcgtv.com/news/nation-world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violation",
-          "source": "krcgtv.com",
           "published": "2027-01-01T18:00:00+00:00"
         },
         {
@@ -176,14 +200,6 @@
           "url": "https://www.newsweek.com/russia-suffers-worst-year-of-war-with-record-500000-casualties-12908595",
           "source": "newsweek.com",
           "published": "2027-01-01T16:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
-          "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o",
-          "source": "bbc.co.uk",
-          "published": "2027-01-01T16:00:00+00:00"
         },
         {
           "country": "Russia",
@@ -720,43 +736,43 @@
           "url": "https://www.ibtimes.com/estonia-warns-russia-restoring-airfields-near-nato-border-3811479",
           "source": "ibtimes.com",
           "published": "2026-12-31T20:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
-          "url": "https://www.eldoradonews.com/news/2026/dec/30/russia-and-ukraine-swap-more-prisoners-despite/",
-          "source": "eldoradonews.com",
-          "published": "2026-12-31T19:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "US strikes on Cuba spotlight Russia's intelligence, military presence",
-          "url": "https://www.voanews.com/a/us-strikes-on-cuba-spotlight-russia-s-intelligence-military-presence/8242311.html",
-          "source": "voanews.com",
-          "published": "2026-12-31T19:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "News Review: Russia-Ukraine ceasefire after deadly strikes",
-          "url": "https://www.presstv.co.uk/Detail/2026/12/31/784546/russia-ukraine-ceasefire-after-deadly-strikes",
-          "source": "presstv.co.uk",
-          "published": "2026-12-31T19:30:00+00:00"
         }
       ]
     },
     "India": {
-      "updated": "2027-01-01T19:00:28.062810+00:00",
+      "updated": "2027-01-01T19:55:00.345218+00:00",
       "articles": [
         {
           "country": "India",
           "topic": "Conflict",
           "title": "\"Any war against Cuba will have regional implications\": Cuban Ambassador to India warns after US strikes on Havana",
-          "url": "http://www.calcuttanews.net/news/279537650/any-war-against-cuba-will-have-regional-implications-cuban-ambassador-to-india-warns-after-us-strikes-on-havana",
-          "source": "calcuttanews.net",
-          "published": "2027-01-01T19:00:00+00:00"
+          "url": "http://www.kenyastar.com/news/279537650/any-war-against-cuba-will-have-regional-implications-cuban-ambassador-to-india-warns-after-us-strikes-on-havana",
+          "source": "kenyastar.com",
+          "published": "2027-01-01T20:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "India calls for restraint, dialogue days after US attacks Cuba",
+          "url": "http://www.batonrougepost.com/news/279537480/india-calls-for-restraint-dialogue-days-after-us-attacks-cuba",
+          "source": "batonrougepost.com",
+          "published": "2027-01-01T20:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Pakistan rejects India's criticism of Afghanistan strikes",
+          "url": "https://www.pakistantoday.com.pk/2027/01/01/pakistan-rejects-indias-criticism-of-afghanistan-strikes-accuses-it-of-selective-outrage",
+          "source": "pakistantoday.com.pk",
+          "published": "2027-01-01T19:15:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "Audi India to Raise Car Prices by 2% Despite India-EU Trade Deal: Here's Why",
+          "url": "https://dailypioneer.com/automobile/why-audi-india-is-raising-car-prices-by-up-to-2-despite-india-eu-trade-deal",
+          "source": "dailypioneer.com",
+          "published": "2027-01-01T19:15:00+00:00"
         },
         {
           "country": "India",
@@ -764,14 +780,6 @@
           "title": "Imported Scotch whisky, vodka, & gin to cost less? India slashes duties on UK liquor as Phase 2 of trade deal kicks in",
           "url": "https://www.livemint.com/economy/imported-scotch-whisky-vodka-gin-to-cost-less-india-slashes-duties-on-uk-liquor-as-phase-2-of-trade-deal-kicks-in-11798823831043.html",
           "source": "livemint.com",
-          "published": "2027-01-01T18:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "India calls for restraint, dialogue days after US attacks Cuba",
-          "url": "http://www.brazilsun.com/news/279537480/india-calls-for-restraint-dialogue-days-after-us-attacks-cuba",
-          "source": "brazilsun.com",
           "published": "2027-01-01T18:45:00+00:00"
         },
         {
@@ -1765,44 +1773,44 @@
           "url": "http://www.floridastatesman.com/news/279535789/piyush-goyal-pitches-india-business-potential-to-wharton-students-amid-progress-on-india-us-trade-pact",
           "source": "floridastatesman.com",
           "published": "2026-12-31T20:15:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "Indian Army Seeks Container-Based Drone Training Lab in Meerut",
-          "url": "https://idrw.org/indian-army-seeks-container-based-drone-training-lab-in-meerut/",
-          "source": "idrw.org",
-          "published": "2026-12-31T19:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "Maldives President faces backlash over remarks against 'neighbour' seemingly aimed at India",
-          "url": "https://www.thehindu.com/news/international/maldives-president-faces-backlash-over-remarks-against-neighbour-seemingly-aimed-at-india/article71877855.ece",
-          "source": "thehindu.com",
-          "published": "2026-12-31T19:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "Robust demand lifts Indian coffee exports to a new high in 2026",
-          "url": "https://www.thehindubusinessline.com/economy/agri-business/robust-demand-lifts-indian-coffee-exports-to-a-new-high-in-2026/article71876817.ece",
-          "source": "thehindubusinessline.com",
-          "published": "2026-12-31T19:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "Trade pacts, export diversification to shape India's trade growth in 2027 amid widening deficit",
-          "url": "http://www.indiagazette.com/news/279535643/trade-pacts-export-diversification-to-shape-india-trade-growth-in-2027-amid-widening-deficit",
-          "source": "indiagazette.com",
-          "published": "2026-12-31T19:30:00+00:00"
         }
       ]
     },
     "China": {
-      "updated": "2027-01-01T19:00:28.062810+00:00",
+      "updated": "2027-01-01T19:55:00.345218+00:00",
       "articles": [
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "US Intelligence Flags China's Drone Support to Cuba",
+          "url": "https://diplomat.so/articles/1753/US-Intelligence-Flags-Chinas-Drone-Support-to-Cuba",
+          "source": "diplomat.so",
+          "published": "2027-01-01T19:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+          "url": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+          "source": "cnbc.com",
+          "published": "2027-01-01T19:45:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Political",
+          "title": "Xi Jinping warns corruption could bring down Chinese regime",
+          "url": "https://www.aol.com/articles/xi-jinping-warns-corruption-could-161528000.html",
+          "source": "aol.com",
+          "published": "2027-01-01T19:30:00+00:00"
+        },
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "Trump Officials Say China Helping Cuba with Drones",
+          "url": "https://politicalwire.com/2027/01/01/trump-officials-say-china-helping-cuba-with-drones/",
+          "source": "politicalwire.com",
+          "published": "2027-01-01T19:15:00+00:00"
+        },
         {
           "country": "China",
           "topic": "Conflict",
@@ -1853,14 +1861,6 @@
         },
         {
           "country": "China",
-          "topic": "Conflict",
-          "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-          "url": "https://www.internazionale.it/ultime-notizie-reuters/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says",
-          "source": "internazionale.it",
-          "published": "2027-01-01T18:30:00+00:00"
-        },
-        {
-          "country": "China",
           "topic": "Economic",
           "title": "China and Russia push into the Arctic: melting ice opens a new sea route for Ocean giants that could reshape global trade",
           "url": "https://www.cronista.com/en/today/china-and-russia-push-into-the-arctic-melting-ice-opens-a-new-sea-route-for-ocean-giants-that-could-reshape-global-trade/",
@@ -1873,14 +1873,6 @@
           "title": "Taiwan's Lai calls for preservation of status quo as China's President Xi calls for reunification",
           "url": "https://www.wsbradio.com/news/world/taiwans-lai-calls/3NHBJD3A2Q2L7FYOKYUYDO7PCQ/",
           "source": "wsbradio.com",
-          "published": "2027-01-01T17:45:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Political",
-          "title": "Xi Jinping Warns Corruption Could Bring Down Chinese Regime",
-          "url": "https://www.newsweek.com/xi-jinping-warns-corruption-could-bring-down-chinese-regime-12909092",
-          "source": "newsweek.com",
           "published": "2027-01-01T17:45:00+00:00"
         },
         {
@@ -2490,20 +2482,28 @@
           "url": "http://www.chinanationalnews.com/news/279535564/china-sichuan-bamboo-economy-cn",
           "source": "chinanationalnews.com",
           "published": "2026-12-31T20:00:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Economic",
-          "title": "Developers warn Albanese government tariffs on Chinese steel mesh will push up new home prices",
-          "url": "https://www.afr.com/policy/foreign-affairs/developers-warn-chinese-steel-tariffs-will-push-up-new-home-prices-20261231-p61pby",
-          "source": "afr.com",
-          "published": "2026-12-31T19:30:00+00:00"
         }
       ]
     },
     "South Africa": {
-      "updated": "2027-01-01T19:00:28.062810+00:00",
+      "updated": "2027-01-01T19:55:00.345218+00:00",
       "articles": [
+        {
+          "country": "South Africa",
+          "topic": "Conflict",
+          "title": "South Africans turn to drones to help tackle sky-high crime rate",
+          "url": "https://www.the-star.co.ke/news/africa/2027-01-01-south-africans-turn-to-drones-to-help-tackle-sky-high-crime-rate",
+          "source": "the-star.co.ke",
+          "published": "2027-01-01T20:00:00+00:00"
+        },
+        {
+          "country": "South Africa",
+          "topic": "Conflict",
+          "title": "Fidelity Services Group drones spot 100,000 suspects in South Africa \u2013 The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
+          "url": "https://thestatesmanonline.com/fidelity-services-group-drones-spot-100000-suspects-in-south-africa/",
+          "source": "thestatesmanonline.com",
+          "published": "2027-01-01T19:30:00+00:00"
+        },
         {
           "country": "South Africa",
           "topic": "Economic",
@@ -2567,14 +2567,6 @@
           "url": "https://www.riotimesonline.com/eskom-ends-2026-without-load-shedding-full-year/",
           "source": "riotimesonline.com",
           "published": "2027-01-01T14:45:00+00:00"
-        },
-        {
-          "country": "South Africa",
-          "topic": "Conflict",
-          "title": "South Africans turn to drones to help tackle sky-high crime rate",
-          "url": "https://www.myjoyonline.com/south-africans-turn-to-drones-to-help-tackle-sky-high-crime-rate/",
-          "source": "myjoyonline.com",
-          "published": "2027-01-01T14:15:00+00:00"
         },
         {
           "country": "South Africa",
@@ -2731,8 +2723,16 @@
       ]
     },
     "Egypt": {
-      "updated": "2027-01-01T19:00:28.062810+00:00",
+      "updated": "2027-01-01T19:55:00.345218+00:00",
       "articles": [
+        {
+          "country": "Egypt",
+          "topic": "Political",
+          "title": "Iran to host foreign ministers of Pakistan, T\u00fcrkiye, Egypt",
+          "url": "https://www.pakistantoday.com.pk/2027/01/01/iran-to-host-foreign-ministers-of-pakistan-turkiye-egypt-saudi-arabia-and-qatar-on-sunday",
+          "source": "pakistantoday.com.pk",
+          "published": "2027-01-01T19:15:00+00:00"
+        },
         {
           "country": "Egypt",
           "topic": "Conflict",
@@ -2848,15 +2848,15 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2027-01-01T19:00:28.062810+00:00",
+      "updated": "2027-01-01T19:55:00.345218+00:00",
       "articles": [
         {
           "country": "Ethiopia",
           "topic": "Conflict",
           "title": "Sudan Raises Alarm Over Ethiopia Border Attacks, Seeks Ghana's Support \u2013 Ghanamma.com",
-          "url": "https://www.ghanamma.com/2027/01/01/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-229/",
+          "url": "https://www.ghanamma.com/2027/01/01/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-233/",
           "source": "ghanamma.com",
-          "published": "2027-01-01T19:00:00+00:00"
+          "published": "2027-01-01T20:00:00+00:00"
         },
         {
           "country": "Ethiopia",
@@ -3029,22 +3029,30 @@
       ]
     },
     "Indonesia": {
-      "updated": "2027-01-01T19:00:28.062810+00:00",
+      "updated": "2027-01-01T19:55:00.345218+00:00",
       "articles": [
+        {
+          "country": "Indonesia",
+          "topic": "Economic",
+          "title": "Indonesia, European Union act to reduce trade barriers",
+          "url": "https://www.standard.net.au/story/9416277/indonesia-european-union-act-to-reduce-trade-barriers/",
+          "source": "standard.net.au",
+          "published": "2027-01-01T19:45:00+00:00"
+        },
+        {
+          "country": "Indonesia",
+          "topic": "Climate",
+          "title": "UAE expresses solidarity with Indonesia, conveys condolences to flood victims in Central Sulawesi Province",
+          "url": "http://www.middleeaststar.com/news/279537539/uae-expresses-solidarity-with-indonesia-conveys-condolences-to-flood-victims-in-central-sulawesi-province",
+          "source": "middleeaststar.com",
+          "published": "2027-01-01T19:30:00+00:00"
+        },
         {
           "country": "Indonesia",
           "topic": "Economic",
           "title": "EU\u2013Indonesia Tariff Cuts Begin for Clothing, Footwear and More",
           "url": "https://www.inferse.com/871877/eu-indonesia-trade-deal-tariff-cuts/",
           "source": "inferse.com",
-          "published": "2027-01-01T18:30:00+00:00"
-        },
-        {
-          "country": "Indonesia",
-          "topic": "Climate",
-          "title": "UAE expresses solidarity with Indonesia, conveys condolences to flood victims in Central Sulawesi Province",
-          "url": "http://www.laosnews.net/news/279537539/uae-expresses-solidarity-with-indonesia-conveys-condolences-to-flood-victims-in-central-sulawesi-province",
-          "source": "laosnews.net",
           "published": "2027-01-01T18:30:00+00:00"
         },
         {
@@ -3346,15 +3354,95 @@
       ]
     },
     "Iran": {
-      "updated": "2027-01-01T19:00:28.062810+00:00",
+      "updated": "2027-01-01T19:55:00.345218+00:00",
       "articles": [
         {
           "country": "Iran",
           "topic": "Conflict",
+          "title": "'Absolute Lie': Iran Rejects US Claim That It Gave Military Aid To Cuba",
+          "url": "https://www.cinaradio.com/2027/01/01/absolute-lie-iran-rejects-us-claim-that-it-gave-military-aid-to-cuba/",
+          "source": "cinaradio.com",
+          "published": "2027-01-01T20:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
           "title": "Trump Says New Strikes Against Iran Are Not Imminent but Leaves Military Options Open",
-          "url": "https://www.wcoapensacola.com/2027/01/01/trump-says-new-strikes-against-iran-are-not-imminent-but-leaves-military-options-open/",
-          "source": "wcoapensacola.com",
-          "published": "2027-01-01T19:00:00+00:00"
+          "url": "https://www.myeaglecountry.com/2027/01/01/trump-says-new-strikes-against-iran-are-not-imminent-but-leaves-military-options-open/",
+          "source": "myeaglecountry.com",
+          "published": "2027-01-01T20:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead \u2013 Ghanamma.com",
+          "url": "https://www.ghanamma.com/2027/01/01/trump-weighs-new-attacks-on-iran-and-what-the-world-can-expect-for-the-year-ahead-15/",
+          "source": "ghanamma.com",
+          "published": "2027-01-01T20:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran speaks on supplying military aid to Cuba - Blueprint Newspapers Limited",
+          "url": "https://blueprint.ng/iran-speaks-on-supplying-military-aid-to-cuba/",
+          "source": "blueprint.ng",
+          "published": "2027-01-01T20:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump says no 'imminent' plans to strike Iran but warns regime is 'misbehaving'",
+          "url": "https://tert.am/en/news/2027/01/01/President%20Donald%20Trump/4296074",
+          "source": "tert.am",
+          "published": "2027-01-01T19:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Economic",
+          "title": "Iran's 2027 Budget: $4.7 Billion for Defense, While Borrowing and Inflation Shift the Burden to the Public",
+          "url": "https://irannewsupdate.com/news/economy/irans-2027-budget-4-7-billion-for-defense-while-borrowing-and-inflation-shift-the-burden-to-the-public/",
+          "source": "irannewsupdate.com",
+          "published": "2027-01-01T19:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "The erosion of US power: How US-Israeli war on Iran is reshaping West Asia",
+          "url": "https://www.presstv.co.uk/Detail/2027/01/01/784581/a-shaken-security-umbrella-decline-of-american-influence",
+          "source": "presstv.co.uk",
+          "published": "2027-01-01T19:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Political",
+          "title": "UK temporarily withdraws diplomatic staff from Iran",
+          "url": "https://www.afr.com/politics/federal/cuba-depending-on-china-for-drone-systems-us-intelligence-says-20270102-p61pp9",
+          "source": "afr.com",
+          "published": "2027-01-01T19:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran Ends 2026 With Spate of Claims of Attacks on Tankers",
+          "url": "https://maritime-executive.com/article/iran-ends-2026-with-spate-of-claims-of-attacks-on-tankers",
+          "source": "maritime-executive.com",
+          "published": "2027-01-01T19:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Political",
+          "title": "Iran to host foreign ministers of Pakistan, T\u00fcrkiye, Egypt",
+          "url": "https://www.pakistantoday.com.pk/2027/01/01/iran-to-host-foreign-ministers-of-pakistan-turkiye-egypt-saudi-arabia-and-qatar-on-sunday",
+          "source": "pakistantoday.com.pk",
+          "published": "2027-01-01T19:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Britain evacuates staff from Iran after Donald Trump teases fresh round of US strikes",
+          "url": "https://www.dailymail.com/news/article-16406055/Britain-evacuates-staff-Iran-Donald-Trump-teases-US-strikes.html",
+          "source": "dailymail.com",
+          "published": "2027-01-01T19:15:00+00:00"
         },
         {
           "country": "Iran",
@@ -3362,14 +3450,6 @@
           "title": "UK rushes to evacuate staff from Iran as war fears explode",
           "url": "https://www.express.co.uk/news/world/2278449/uk-rushes-evacuate-staff-iran-war",
           "source": "express.co.uk",
-          "published": "2027-01-01T19:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead \u2013 Ghanamma.com",
-          "url": "https://www.ghanamma.com/2027/01/01/trump-weighs-new-attacks-on-iran-and-what-the-world-can-expect-for-the-year-ahead-13/",
-          "source": "ghanamma.com",
           "published": "2027-01-01T19:00:00+00:00"
         },
         {
@@ -3547,14 +3627,6 @@
           "url": "https://news.az/news/trump-says-no-new-strikes-on-iran-are-imminent",
           "source": "news.az",
           "published": "2027-01-01T16:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump says no 'imminent' plans to strike Iran but warns regime is 'misbehaving'",
-          "url": "https://www.wxii12.com/article/trump-iran-stikes-plan-warns-misbehaviour/74826355",
-          "source": "wxii12.com",
-          "published": "2027-01-01T16:30:00+00:00"
         },
         {
           "country": "Iran",
@@ -4883,76 +4955,20 @@
           "url": "https://newsradiori.iheart.com/content/2026-12-31-oil-prices-surge-amid-rising-tensions-with-iran/",
           "source": "iheart.com",
           "published": "2027-01-01T01:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Economic",
-          "title": "Oil Prices Surge Amid Rising Tensions With Iran | News Talk 99.5 WRNO",
-          "url": "https://wrno.iheart.com/content/2026-12-31-oil-prices-surge-amid-rising-tensions-with-iran/",
-          "source": "iheart.com",
-          "published": "2027-01-01T01:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Economic",
-          "title": "Oil Prices Surge Amid Rising Tensions With Iran | Talk Radio 98.3 WLAC",
-          "url": "https://wlac.iheart.com/content/2026-12-31-oil-prices-surge-amid-rising-tensions-with-iran/",
-          "source": "iheart.com",
-          "published": "2027-01-01T01:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Economic",
-          "title": "Oil Prices Surge Amid Rising Tensions With Iran | News Radio 830 KHVH",
-          "url": "https://khvhradio.iheart.com/content/2026-12-31-oil-prices-surge-amid-rising-tensions-with-iran/",
-          "source": "iheart.com",
-          "published": "2027-01-01T01:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Economic",
-          "title": "Oil Prices Surge Amid Rising Tensions With Iran | News Radio 1400 WRAK",
-          "url": "https://wrak.iheart.com/content/2026-12-31-oil-prices-surge-amid-rising-tensions-with-iran/",
-          "source": "iheart.com",
-          "published": "2027-01-01T01:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iranian foreign minister says Tehran 'ready for war' as US mulls next steps | US-Israel war on Iran News",
-          "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
-          "source": "aljazeera.com",
-          "published": "2027-01-01T01:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Israel Raised Alert Over Fears Iran Might Attack by Miscalculation, Official Says",
-          "url": "https://themedialine.org/headlines/israel-raised-alert-over-fears-iran-might-attack-by-miscalculation-official-says/",
-          "source": "themedialine.org",
-          "published": "2027-01-01T00:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "President Trump Confirms Israeli Intelligence Warning of Iranian Drone Threat to Mar-a-Lago",
-          "url": "https://themedialine.org/headlines/president-trump-confirms-israeli-intelligence-warning-of-iranian-drone-threat-to-mar-a-lago/",
-          "source": "themedialine.org",
-          "published": "2027-01-01T00:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "'No American strikes in Iran tonight,' CENTCOM officials tell Jerusalem Post",
-          "url": "https://www.jpost.com:443/middle-east/iran-news/article-920017",
-          "source": "jpost.com",
-          "published": "2027-01-01T00:45:00+00:00"
         }
       ]
     },
     "Saudi Arabia": {
-      "updated": "2027-01-01T19:00:28.062810+00:00",
+      "updated": "2027-01-01T19:55:00.345218+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Economic",
+          "title": "GCC-Pakistan Trade Deal: Saudi Approval, Not Yet Signed",
+          "url": "https://www.theislamicmonthly.com/guides/business-news/gcc-pakistan-free-trade-agreement-saudi-cabinet/",
+          "source": "theislamicmonthly.com",
+          "published": "2027-01-01T20:00:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Political",
@@ -5112,35 +5128,19 @@
           "url": "https://sana.sy/en/syria/2372868/",
           "source": "sana.sy",
           "published": "2026-12-31T20:00:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Political",
-          "title": "Saudi-Led coalition says Houthis are laying naval mines in Red Sea",
-          "url": "https://middle-east-online.com/en/saudi-led-coalition-says-houthis-are-laying-naval-mines-red-sea",
-          "source": "middle-east-online.com",
-          "published": "2026-12-31T19:45:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Saudi Arabia Condemns Israeli Attacks on Syria's Daraa and Quneitra Countrysides",
-          "url": "https://english.aawsat.com/gulf/5358972-saudi-arabia-condemns-israeli-attacks-syria%E2%80%99s-daraa-and-quneitra-countrysides",
-          "source": "aawsat.com",
-          "published": "2026-12-31T19:30:00+00:00"
         }
       ]
     },
     "United Arab Emirates": {
-      "updated": "2027-01-01T19:00:28.062810+00:00",
+      "updated": "2027-01-01T19:55:00.345218+00:00",
       "articles": [
         {
           "country": "United Arab Emirates",
           "topic": "Climate",
           "title": "UAE expresses solidarity with Indonesia, conveys condolences to flood victims in Central Sulawesi Province",
-          "url": "http://www.laosnews.net/news/279537539/uae-expresses-solidarity-with-indonesia-conveys-condolences-to-flood-victims-in-central-sulawesi-province",
-          "source": "laosnews.net",
-          "published": "2027-01-01T18:30:00+00:00"
+          "url": "http://www.middleeaststar.com/news/279537539/uae-expresses-solidarity-with-indonesia-conveys-condolences-to-flood-victims-in-central-sulawesi-province",
+          "source": "middleeaststar.com",
+          "published": "2027-01-01T19:30:00+00:00"
         },
         {
           "country": "United Arab Emirates",
