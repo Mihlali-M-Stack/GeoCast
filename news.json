@@ -2,7 +2,7 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2027-01-01T20:53:17.984082+00:00",
+      "updated": "2027-01-01T21:48:10.482015+00:00",
       "articles": [
         {
           "country": "Brazil",
@@ -51,20 +51,28 @@
           "url": "https://www.theyeshivaworld.com/news/general/2643655/airline-pushback-u-s-carriers-warn-proposed-brazilian-aircraft-tariff-could-raise-costs.html",
           "source": "theyeshivaworld.com",
           "published": "2026-12-31T22:30:00+00:00"
-        },
-        {
-          "country": "Brazil",
-          "topic": "Economic",
-          "title": "US airlines push back against proposed 10% tariff on Brazilian aircraft",
-          "url": "https://www.flightglobal.com/airlines/2026/12/us-airlines-push-back-against-proposed-10-brazilian-aircraft-tariff/",
-          "source": "flightglobal.com",
-          "published": "2026-12-31T21:15:00+00:00"
         }
       ]
     },
     "Russia": {
-      "updated": "2027-01-01T20:53:17.984082+00:00",
+      "updated": "2027-01-01T21:48:10.482015+00:00",
       "articles": [
+        {
+          "country": "Russia",
+          "topic": "Economic",
+          "title": "Russia and Ukraine trade accusations of ceasefire violations",
+          "url": "https://www.chicagotribune.com/2027/01/01/russia-ukraine-ceasefire-violations/",
+          "source": "chicagotribune.com",
+          "published": "2027-01-01T21:45:00+00:00"
+        },
+        {
+          "country": "Russia",
+          "topic": "Political",
+          "title": "European Union Ends Russian LNG Imports, Marking Major Shift in Energy Policy",
+          "url": "https://gulfnews.com/business/energy/eu-ends-russian-lng-imports-in-fresh-blow-to-moscow-1.500802118",
+          "source": "gulfnews.com",
+          "published": "2027-01-01T21:15:00+00:00"
+        },
         {
           "country": "Russia",
           "topic": "Conflict",
@@ -680,28 +688,36 @@
           "url": "https://www.gdnonline.com:443/Details/1417372",
           "source": "gdnonline.com",
           "published": "2026-12-31T22:45:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Kyiv Up Close After Russian Air Strike On Eve Of New Year's Truce",
-          "url": "http://www.russiaherald.com/news/279535712/kyiv-up-close-after-russian-air-strike-on-eve-of-new-year-truce",
-          "source": "russiaherald.com",
-          "published": "2026-12-31T21:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "German Prosecutors Say Russia Was Behind Planned Arson Attack\u00a0on Drone Parts Maker",
-          "url": "https://www.theepochtimes.com/world/german-prosecutors-say-russia-was-behind-planned-arson-attack-on-drone-parts-maker-6142994",
-          "source": "theepochtimes.com",
-          "published": "2026-12-31T21:15:00+00:00"
         }
       ]
     },
     "India": {
-      "updated": "2027-01-01T20:53:17.984082+00:00",
+      "updated": "2027-01-01T21:48:10.482015+00:00",
       "articles": [
+        {
+          "country": "India",
+          "topic": "Cyber",
+          "title": "AA Edit | India's Triple Threat: Debt, Cyberattacks and AI Stress",
+          "url": "https://www.asianage.com/opinion/edit/aa-edit-indias-triple-threat-debt-cyberattacks-and-ai-stress-2019282",
+          "source": "asianage.com",
+          "published": "2027-01-01T21:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "China Likely Considered Military Bases Near India: Pentagon",
+          "url": "https://indiawest.com/china-explored-military-footholds-near-india-pentagon-report-says/",
+          "source": "indiawest.com",
+          "published": "2027-01-01T21:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Cyber",
+          "title": "DC Edit | India's Triple Threat: Debt, Cyberattacks and AI Stress",
+          "url": "https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-indias-triple-threat-debt-cyberattacks-and-ai-stress-2019288",
+          "source": "deccanchronicle.com",
+          "published": "2027-01-01T21:15:00+00:00"
+        },
         {
           "country": "India",
           "topic": "Economic",
@@ -1677,28 +1693,20 @@
           "url": "http://www.indiagazette.com/news/279535873/india-semiconductor-and-ai-investments-gather-pace-in-2026-focus-shifts-to-execution-in-2027",
           "source": "indiagazette.com",
           "published": "2026-12-31T22:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "Crude oil prices retreat from highs, India's fuel price relief hinges on 2027 outlook",
-          "url": "http://www.newyorkstatesman.com/news/279535822/crude-oil-prices-retreat-from-highs-india-fuel-price-relief-hinges-on-2027-outlook",
-          "source": "newyorkstatesman.com",
-          "published": "2026-12-31T21:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "President Muizzu's veiled dig at India sparks Opposition backlash in Maldives",
-          "url": "https://article.wn.com/view/2026/12/31/President_Muizzus_veiled_dig_at_India_sparks_Opposition_back/",
-          "source": "wn.com",
-          "published": "2026-12-31T21:15:00+00:00"
         }
       ]
     },
     "China": {
-      "updated": "2027-01-01T20:53:17.984082+00:00",
+      "updated": "2027-01-01T21:48:10.482015+00:00",
       "articles": [
+        {
+          "country": "China",
+          "topic": "Conflict",
+          "title": "China Likely Considered Military Bases Near India: Pentagon",
+          "url": "https://indiawest.com/china-explored-military-footholds-near-india-pentagon-report-says/",
+          "source": "indiawest.com",
+          "published": "2027-01-01T21:30:00+00:00"
+        },
         {
           "country": "China",
           "topic": "Conflict",
@@ -2338,60 +2346,20 @@
           "url": "https://www.thecattlesite.com/news/china-extends-tariff-relief-for-canadian-farm-goods",
           "source": "thecattlesite.com",
           "published": "2026-12-31T22:00:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Political",
-          "title": "President Trump Signs Chinese Auto Ban - The Last Refuge",
-          "url": "https://theconservativetreehouse.com/blog/2026/12/31/president-trump-signs-chinese-auto-ban/comment-page-1/",
-          "source": "theconservativetreehouse.com",
-          "published": "2026-12-31T21:45:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Political",
-          "title": "President Trump Signs 15-Year Ban On Chinese Cars Entering United States | Talk Radio 105.9",
-          "url": "https://knrs.iheart.com/content/2026-12-31-president-trump-signs-15-year-ban-on-chinese-cars-entering-united-states/",
-          "source": "iheart.com",
-          "published": "2026-12-31T21:30:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Political",
-          "title": "President Trump Signs 15-Year Ban On Chinese Cars Entering United States",
-          "url": "https://khow.iheart.com/content/2026-12-31-president-trump-signs-15-year-ban-on-chinese-cars-entering-united-states/",
-          "source": "iheart.com",
-          "published": "2026-12-31T21:30:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Economic",
-          "title": "Chinese company writes to PM Shehbaz about bureaucratic obstacles to Gwadar exports",
-          "url": "https://tribune.com.pk/story/2648331/chinese-company-writes-to-pm-shehbaz-about-bureaucratic-obstacles-to-gwadar-exports",
-          "source": "tribune.com.pk",
-          "published": "2026-12-31T21:30:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Conflict",
-          "title": "Pentagon flags China's Taiwan invasion drills: Winds of war gathering?",
-          "url": "https://tribune.net.ph/2026/12/31/pentagon-flags-chinas-taiwan-invasion-drills-winds-of-war-gathering",
-          "source": "tribune.net.ph",
-          "published": "2026-12-31T21:15:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Political",
-          "title": "President Trump signs bill banning Chinese autos from U.S. for at least 15 years",
-          "url": "https://www.waka.com/2026/12/31/president-trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years/",
-          "source": "waka.com",
-          "published": "2026-12-31T21:00:00+00:00"
         }
       ]
     },
     "South Africa": {
-      "updated": "2027-01-01T20:53:17.984082+00:00",
+      "updated": "2027-01-01T21:48:10.482015+00:00",
       "articles": [
+        {
+          "country": "South Africa",
+          "topic": "Economic",
+          "title": "Trump ends preferential trade benefits for South Africa, Rwanda",
+          "url": "https://signalscv.com/2027/01/trump-ends-preferential-trade-benefits-for-south-africa-rwanda/",
+          "source": "signalscv.com",
+          "published": "2027-01-01T21:15:00+00:00"
+        },
         {
           "country": "South Africa",
           "topic": "Conflict",
@@ -2423,14 +2391,6 @@
           "url": "https://sundayworld.co.za/news/trump-removes-south-africa-rwanda-from-duty-free-trade-programme/",
           "source": "sundayworld.co.za",
           "published": "2027-01-01T16:00:00+00:00"
-        },
-        {
-          "country": "South Africa",
-          "topic": "Economic",
-          "title": "Trump Ends Preferential Trade Benefits for South Africa, Rwanda",
-          "url": "https://www.theepochtimes.com/us/trump-ends-preferential-trade-benefits-for-south-africa-rwanda-6143600",
-          "source": "theepochtimes.com",
-          "published": "2027-01-01T15:15:00+00:00"
         },
         {
           "country": "South Africa",
@@ -2619,7 +2579,7 @@
       ]
     },
     "Egypt": {
-      "updated": "2027-01-01T20:53:17.984082+00:00",
+      "updated": "2027-01-01T21:48:10.482015+00:00",
       "articles": [
         {
           "country": "Egypt",
@@ -2716,35 +2676,19 @@
           "url": "https://english.news.cn/africa/20270101/743ac4c19fea4f05bcf8308857a75df3/c.html",
           "source": "english.news.cn",
           "published": "2026-12-31T23:30:00+00:00"
-        },
-        {
-          "country": "Egypt",
-          "topic": "Economic",
-          "title": "Egypt's cabinet reviews seven new free zones targeting $7.2bln in investment",
-          "url": "https://www.zawya.com/en/economy/construction/egypts-cabinet-reviews-seven-new-free-zones-targeting-7.2bln-in-investment-3380873",
-          "source": "zawya.com",
-          "published": "2026-12-31T21:30:00+00:00"
-        },
-        {
-          "country": "Egypt",
-          "topic": "Economic",
-          "title": "Egypt Debt Draws US$5.4B in December",
-          "url": "https://www.riotimesonline.com/egypt-treasury-bills-december-2026-foreign-inflows/",
-          "source": "riotimesonline.com",
-          "published": "2026-12-31T21:30:00+00:00"
         }
       ]
     },
     "Ethiopia": {
-      "updated": "2027-01-01T20:53:17.984082+00:00",
+      "updated": "2027-01-01T21:48:10.482015+00:00",
       "articles": [
         {
           "country": "Ethiopia",
           "topic": "Conflict",
           "title": "Sudan Raises Alarm Over Ethiopia Border Attacks, Seeks Ghana's Support \u2013 Ghanamma.com",
-          "url": "https://www.ghanamma.com/2027/01/01/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-237/",
+          "url": "https://www.ghanamma.com/2027/01/01/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-240/",
           "source": "ghanamma.com",
-          "published": "2027-01-01T21:00:00+00:00"
+          "published": "2027-01-01T21:45:00+00:00"
         },
         {
           "country": "Ethiopia",
@@ -2913,27 +2857,19 @@
           "url": "https://aa.com.tr/en/africa/sudan-envoy-urges-un-action-over-alleged-attacks-from-ethiopia/4177534",
           "source": "aa.com.tr",
           "published": "2026-12-31T22:30:00+00:00"
-        },
-        {
-          "country": "Ethiopia",
-          "topic": "Political",
-          "title": "Ethiopia's New Finance and Defence Ministers",
-          "url": "https://www.riotimesonline.com/ethiopia-new-finance-defence-ministers-cabinet/",
-          "source": "riotimesonline.com",
-          "published": "2026-12-31T21:30:00+00:00"
         }
       ]
     },
     "Indonesia": {
-      "updated": "2027-01-01T20:53:17.984082+00:00",
+      "updated": "2027-01-01T21:48:10.482015+00:00",
       "articles": [
         {
           "country": "Indonesia",
           "topic": "Economic",
           "title": "Indonesia, European Union act to reduce trade barriers",
-          "url": "https://www.bordermail.com.au/story/9416277/indonesia-european-union-act-to-reduce-trade-barriers/",
-          "source": "bordermail.com.au",
-          "published": "2027-01-01T21:00:00+00:00"
+          "url": "https://www.illawarramercury.com.au/story/9416277/indonesia-european-union-act-to-reduce-trade-barriers/",
+          "source": "illawarramercury.com.au",
+          "published": "2027-01-01T21:15:00+00:00"
         },
         {
           "country": "Indonesia",
@@ -3250,15 +3186,135 @@
       ]
     },
     "Iran": {
-      "updated": "2027-01-01T20:53:17.984082+00:00",
+      "updated": "2027-01-01T21:48:10.482015+00:00",
       "articles": [
+        {
+          "country": "Iran",
+          "topic": "Political",
+          "title": "Iran will meet with regional foreign ministers as tensions rise, and other Mideast news",
+          "url": "http://www.theitem.com/stories/iran-will-meet-with-regional-foreign-ministers-as-tensions-rise-and-other-mideast-news,449953",
+          "source": "theitem.com",
+          "published": "2027-01-01T21:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Exclusive | Trump expected to green light more strikes on Iran: sources",
+          "url": "https://nypost.com/2027/01/01/world-news/trump-expected-to-green-light-more-strikes-on-iran-source/",
+          "source": "nypost.com",
+          "published": "2027-01-01T21:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump, Israel's Eisenkot talked Iran as US weighs new strikes: Report",
+          "url": "https://aa.com.tr/en/americas/trump-israels-eisenkot-talked-iran-as-us-weighs-new-strikes-report/4178288",
+          "source": "aa.com.tr",
+          "published": "2027-01-01T21:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran warns against new attacks as tensions with the US rise, and other Mideast developments",
+          "url": "http://www.hngnews.com/nation_world/iran-warns-against-new-attacks-as-tensions-with-the-us-rise-and-other-mideast-developments/article_c6ed22d3-173a-50ec-b13b-59a767952b22.html",
+          "source": "hngnews.com",
+          "published": "2027-01-01T21:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Israel on 'maximal alert' as Trump weighs renewed strikes on Iran, says Times of Israel",
+          "url": "https://aa.com.tr/en/middle-east/israel-on-maximal-alert-as-trump-weighs-renewed-strikes-on-iran-says-times-of-israel/4178297",
+          "source": "aa.com.tr",
+          "published": "2027-01-01T21:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Israel's military action against Iran hinges on US decision: Report",
+          "url": "https://aa.com.tr/en/middle-east/israel-s-military-action-against-iran-hinges-on-us-decision-report/4178274",
+          "source": "aa.com.tr",
+          "published": "2027-01-01T21:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Israel drafts special school plan for possible war with Iran",
+          "url": "https://aa.com.tr/en/middle-east/israel-drafts-special-school-plan-for-possible-war-with-iran/4178321",
+          "source": "aa.com.tr",
+          "published": "2027-01-01T21:45:00+00:00"
+        },
         {
           "country": "Iran",
           "topic": "Conflict",
           "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead \u2013 Ghanamma.com",
-          "url": "https://www.ghanamma.com/2027/01/01/trump-weighs-new-attacks-on-iran-and-what-the-world-can-expect-for-the-year-ahead-17/",
+          "url": "https://www.ghanamma.com/2027/01/01/trump-weighs-new-attacks-on-iran-and-what-the-world-can-expect-for-the-year-ahead-18/",
           "source": "ghanamma.com",
-          "published": "2027-01-01T21:00:00+00:00"
+          "published": "2027-01-01T21:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "REPORT: Trump to Decide 'Within Days' On Iran Strikes | News Radio 1200 WOAI",
+          "url": "https://woai.iheart.com/featured/san-antonios-first-news/content/2027-01-01-report-trump-to-decide-within-days-on-iran-strikes/",
+          "source": "iheart.com",
+          "published": "2027-01-01T21:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Himes: 'Right Out of the Box' Dems Will Eliminate Tariffs, End Iran War",
+          "url": "https://www.breitbart.com/clips/2027/01/01/himes-right-out-of-the-box-dems-will-eliminate-tariffs-end-iran-war/",
+          "source": "breitbart.com",
+          "published": "2027-01-01T21:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Economic",
+          "title": "My predictions for Israel in 2027: The budget, Iran, dicey deals, and aliyah",
+          "url": "https://www.jpost.com/opinion/article-919962",
+          "source": "jpost.com",
+          "published": "2027-01-01T21:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Senior Iranian official threatens unprecedented military response if US renews strikes",
+          "url": "https://www.israelnationalnews.com/flashes/702286",
+          "source": "israelnationalnews.com",
+          "published": "2027-01-01T21:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Oil Set at $90 As Trump Rings In 2027 With Possible Resumption Of Iran Strikes \u2014 Ship & Bunker",
+          "url": "https://shipandbunker.com/news/world/692499-oil-set-at-90-as-trump-rings-in-2027-with-possible-resumption-of-iran-strikes",
+          "source": "shipandbunker.com",
+          "published": "2027-01-01T21:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "More Threats from Iran: Top Diplomat Says 'Prepared for War' with U.S.",
+          "url": "https://www.breitbart.com/national-security/2026/12/31/more-threats-iran-top-diplomat-says-prepared-war-with-u-s/",
+          "source": "breitbart.com",
+          "published": "2027-01-01T21:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+          "source": "theguardian.com",
+          "published": "2027-01-01T21:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump Considers New Strikes on Iran Amid Rising Tensions and Tehran's Retaliation Threats",
+          "url": "https://gulfnews.com/world/mena/trump-weighs-fresh-strikes-on-iran-as-tehran-warns-of-retaliation-what-is-driving-the-decision-1.500802775",
+          "source": "gulfnews.com",
+          "published": "2027-01-01T21:15:00+00:00"
         },
         {
           "country": "Iran",
@@ -3458,14 +3514,6 @@
           "title": "Trump celebrates New Year at Mar-a-Lago by complaining Iran military official stole his war term",
           "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-new-year-mar-a-lago-iran-b3111075.html",
           "source": "independent.co.uk",
-          "published": "2027-01-01T18:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Political",
-          "title": "Iran will meet with regional foreign ministers as tensions rise, and other Mideast news",
-          "url": "https://www.newsday.com/news/nation/mideast-gaza-january-1-2027-y92247",
-          "source": "newsday.com",
           "published": "2027-01-01T18:45:00+00:00"
         },
         {
@@ -4739,124 +4787,20 @@
           "url": "http://www.iranherald.com/news/279536263/us-stocks-sink-as-oil-surges-on-reports-of-possible-strikes-on-iran",
           "source": "iranherald.com",
           "published": "2027-01-01T02:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Economic",
-          "title": "Oil Prices Surge Amid Rising Tensions With Iran | NewsRadio WKCY",
-          "url": "https://newsradiowkcy.iheart.com/content/2026-12-31-oil-prices-surge-amid-rising-tensions-with-iran/",
-          "source": "iheart.com",
-          "published": "2027-01-01T02:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "World News: US explores fresh Iran strikes",
-          "url": "https://www.gdnonline.com:443/Details/1417376",
-          "source": "gdnonline.com",
-          "published": "2027-01-01T02:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Economic",
-          "title": "Oil Prices Surge Amid Rising Tensions With Iran | Newsradio WOOD 1300 and 106.9 FM",
-          "url": "https://woodradio.iheart.com/content/2026-12-31-oil-prices-surge-amid-rising-tensions-with-iran/",
-          "source": "iheart.com",
-          "published": "2027-01-01T02:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Economic",
-          "title": "Oil Prices Surge Amid Rising Tensions With Iran | Talk Radio 105.9",
-          "url": "https://knrs.iheart.com/content/2026-12-31-oil-prices-surge-amid-rising-tensions-with-iran/",
-          "source": "iheart.com",
-          "published": "2027-01-01T02:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Economic",
-          "title": "Oil Prices Surge Amid Rising Tensions With Iran | PowerTalk 1360 KFIV",
-          "url": "https://powertalk1360.iheart.com/content/2026-12-31-oil-prices-surge-amid-rising-tensions-with-iran/",
-          "source": "iheart.com",
-          "published": "2027-01-01T02:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Report: Trump to Decide on Iran Strikes 'Within Days'",
-          "url": "https://www.breitbart.com/politics/2026/12/31/report-trump-to-decide-within-days-on-iran-strikes-tehran-warns-its-forces-are-locked-and-loaded/",
-          "source": "breitbart.com",
-          "published": "2027-01-01T02:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Tucker Carlson Accuses Pete Hegseth of Using Natalie Harp To Push Iran War",
-          "url": "https://drudge.com/news/296389/tucker-carlson-accuses-pete-hegseth-using",
-          "source": "drudge.com",
-          "published": "2027-01-01T02:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Qatar's Emir urges diplomacy as Trump weighs renewed strikes on Iran",
-          "url": "https://www.israelnationalnews.com/news/440159",
-          "source": "israelnationalnews.com",
-          "published": "2027-01-01T02:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "U.S. Considers Another Strike On Iran As Media Warns Of Cost Of Continued War - Analysis",
-          "url": "https://www.eurasiareview.com/01012027-u-s-considers-another-strike-on-iran-as-media-warns-of-cost-of-continued-war-analysis/",
-          "source": "eurasiareview.com",
-          "published": "2027-01-01T02:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Economic",
-          "title": "Oil Prices Surge Amid Rising Tensions With Iran | Newsradio 92.7 WBEX",
-          "url": "https://wbex.iheart.com/content/2026-12-31-oil-prices-surge-amid-rising-tensions-with-iran/",
-          "source": "iheart.com",
-          "published": "2027-01-01T02:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "'We are more ready than any time before': Iran dares Trump as threat of new strikes looms",
-          "url": "https://www.sbs.com.au/news/article/we-are-more-ready-than-any-time-before-iran-dares-trump-as-threat-of-new-strikes-looms/g4x9cgx1q",
-          "source": "sbs.com.au",
-          "published": "2027-01-01T01:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran denies reports of strikes on Bandar Abbas Airport, other areas in south",
-          "url": "https://aa.com.tr/en/middle-east/iran-denies-reports-of-strikes-on-bandar-abbas-airport-other-areas-in-south/4177602",
-          "source": "aa.com.tr",
-          "published": "2027-01-01T01:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Economic",
-          "title": "Oil Prices Surge Amid Rising Tensions With Iran | News Talk 1090 WKBZ-AM",
-          "url": "https://newstalk1090.iheart.com/content/2026-12-31-oil-prices-surge-amid-rising-tensions-with-iran/",
-          "source": "iheart.com",
-          "published": "2027-01-01T01:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Mideast war risk spikes on speculation over new Iran strikes",
-          "url": "https://www.yumasun.com/news/national_news/mideast-war-risk-spikes-on-speculation-over-new-iran-strikes/article_7eade9c3-68c0-5ce8-93f7-4ba7c61a4ba0.html",
-          "source": "yumasun.com",
-          "published": "2027-01-01T01:45:00+00:00"
         }
       ]
     },
     "Saudi Arabia": {
-      "updated": "2027-01-01T20:53:17.984082+00:00",
+      "updated": "2027-01-01T21:48:10.482015+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Political",
+          "title": "Saudi-led coalition says it destroyed Houthi explosives-laden boat in southern Red Sea",
+          "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-houthi-explosives-laden-boat-in-southern-red-sea/4178309",
+          "source": "aa.com.tr",
+          "published": "2027-01-01T21:45:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Political",
@@ -5000,44 +4944,20 @@
           "url": "https://www.qatar-tribune.com/article/272266/latest-news/prime-minister-saudi-fm-discuss-bilateral-ties-regional-de-escalation-and-maritime-security",
           "source": "qatar-tribune.com",
           "published": "2026-12-31T22:15:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Economic",
-          "title": "Saudi Arabia's services exports soar to hit $15bln in Q3 2026",
-          "url": "https://www.zawya.com/en/economy/saudi-arabias-services-exports-soar-to-hit-15bln-in-q3-2026-3380822",
-          "source": "zawya.com",
-          "published": "2026-12-31T21:30:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Political",
-          "title": "Saudi-led coalition says Houthis are laying mines in Red Sea",
-          "url": "https://horseedmedia.net/en/coalition-houthis-mines-red-sea/429880/",
-          "source": "horseedmedia.net",
-          "published": "2026-12-31T21:15:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Political",
-          "title": "Arab News | Saudi chief of staff meets Yemen's defense minister in Riyadh",
-          "url": "https://www.arabnews.com/saudi-arabia/saudi-chief-of-staff-meets-yemens-defense-minister-in-riyadh-3018453",
-          "source": "arabnews.com",
-          "published": "2026-12-31T21:15:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Report: Saudi Arabia seeks to prevent renewed US military action against Iran",
-          "url": "https://www.israelnationalnews.com/news/440147",
-          "source": "israelnationalnews.com",
-          "published": "2026-12-31T21:00:00+00:00"
         }
       ]
     },
     "United Arab Emirates": {
-      "updated": "2027-01-01T20:53:17.984082+00:00",
+      "updated": "2027-01-01T21:48:10.482015+00:00",
       "articles": [
+        {
+          "country": "United Arab Emirates",
+          "topic": "Climate",
+          "title": "UAE Rain Alert: Flash Flood Warnings Issued as Heavy Showers Flood Roads in Ras Al Khaimah",
+          "url": "https://gulfnews.com/uae/weather/uae-rain-alert-flash-flood-alerts-as-heavy-showers-flood-roads-in-ras-al-khaimah-1.500802845",
+          "source": "gulfnews.com",
+          "published": "2027-01-01T21:15:00+00:00"
+        },
         {
           "country": "United Arab Emirates",
           "topic": "Climate",
