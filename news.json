@@ -2,7 +2,7 @@
   "attribution": "Source: The GDELT Project (https://www.gdeltproject.org/)",
   "countries": {
     "Brazil": {
-      "updated": "2027-01-02T04:58:11.218787+00:00",
+      "updated": "2027-01-02T05:53:42.438801+00:00",
       "articles": [
         {
           "country": "Brazil",
@@ -63,8 +63,16 @@
       ]
     },
     "Russia": {
-      "updated": "2027-01-02T04:58:11.218787+00:00",
+      "updated": "2027-01-02T05:53:42.438801+00:00",
       "articles": [
+        {
+          "country": "Russia",
+          "topic": "Economic",
+          "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
+          "url": "https://www.asiaone.com:443/world/north-korean-economy-supported-russia-and-china-ties-gains-are-uneven",
+          "source": "asiaone.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
         {
           "country": "Russia",
           "topic": "Conflict",
@@ -592,59 +600,83 @@
           "url": "https://www.thehindu.com/news/national/maharashtra/supriya-sule-seeks-centres-intervention-over-maharashtra-man-recruited-into-russian-military/article71879077.ece",
           "source": "thehindu.com",
           "published": "2027-01-01T06:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russian attacks trap 223 miners in Ukraine on eve of New Year's truce",
-          "url": "http://bworldonline.com/world/2026/12/30/803988/russian-attacks-trap-223-miners-in-ukraine-on-eve-of-new-years-truce/",
-          "source": "bworldonline.com",
-          "published": "2027-01-01T05:30:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Russia-Ukraine War: Prisoner Swaps Continue Amid Fragile New Year 2027 Ceasefire",
-          "url": "https://openthemagazine.com/world/russia-ukraine-war-1400-prisoners-swapped-as-new-year-2027-truce-frays-why-no-peace-deal",
-          "source": "openthemagazine.com",
-          "published": "2027-01-01T05:15:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Ukraine\u2026Russia War\u2026 Midday\u2026Day Number 1773",
-          "url": "https://politicaldog101.com/tag/ukrainerussia-war-midday-day-number-1773/",
-          "source": "politicaldog101.com",
-          "published": "2027-01-01T05:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "Ukraine\u2026Russia War\u2026 Midday\u2026Day Number 1,773\u2026Cease-Fire partially Holds\u2026.",
-          "url": "https://politicaldog101.com/2026/12/ukrainerussia-war-midday-day-number-1773-cease-fire-partially-holds/",
-          "source": "politicaldog101.com",
-          "published": "2027-01-01T05:00:00+00:00"
-        },
-        {
-          "country": "Russia",
-          "topic": "Conflict",
-          "title": "2026 Russian lack of War Gains",
-          "url": "https://politicaldog101.com/tag/2026-russian-lack-of-war-gains/",
-          "source": "politicaldog101.com",
-          "published": "2027-01-01T05:00:00+00:00"
         }
       ]
     },
     "India": {
-      "updated": "2027-01-02T04:58:11.218787+00:00",
+      "updated": "2027-01-02T05:53:42.438801+00:00",
       "articles": [
         {
           "country": "India",
           "topic": "Conflict",
           "title": "Air India, IndiGo flights face disruptions as US-Israel strikes resume on Iran",
-          "url": "https://www.prokerala.com/news/articles/a1856347.html",
-          "source": "prokerala.com",
-          "published": "2027-01-02T05:00:00+00:00"
+          "url": "https://www.morungexpress.com/air-india-indigo-flights-face-disruptions-as-us-israel-strikes-resume-on-iran",
+          "source": "morungexpress.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "Trump Highlights India Trade Deal Among US Achievements in 2026",
+          "url": "https://www.siliconindia.com/news/general/trump-highlights-india-trade-deal-among-us-achievements-in-2026-nid-243659-cid-1.html",
+          "source": "siliconindia.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "New COVID variant, Ebola, Yellow Fever: What India's airport rules say, and where they clash",
+          "url": "http://www.governancenow.com/views/columns/new-covid-variant-ebola-yellow-fever-what-indias-airport-rules-say-and-where-they-clash",
+          "source": "governancenow.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Indian killed, 2 injured as debris from air defence interception hits Dubai building amid Iran strikes",
+          "url": "https://www.moneycontrol.com/world/indian-killed-2-injured-as-debris-from-air-defence-interception-hits-dubai-building-amid-iran-strikes-article-14115245.html",
+          "source": "moneycontrol.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "Iran strikes back at Israeli, US bases; Indian Embassies in Tehran, Israel advise nationals to remain indoors",
+          "url": "http://www.batonrougepost.com/news/279538460/iran-strikes-back-at-israeli-us-bases-indian-embassies-in-tehran-israel-advise-nationals-to-remain-indoors",
+          "source": "batonrougepost.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Economic",
+          "title": "'We secured new trade deals': Trump names India among his biggest wins of 2026",
+          "url": "https://www.moneycontrol.com/news/business/we-secured-new-trade-deals-trump-names-india-among-his-biggest-wins-of-2026-14115208.html",
+          "source": "moneycontrol.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "How Iran War Disrupts Dubai Flights: Impact on Air India, IndiGo, and Indian Passengers",
+          "url": "https://openthemagazine.com/business/explained-iran-war-disrupts-dubai-flights-why-are-air-india-and-indigo-passengers-so-vulnerable-to-west-asias-airspace-closures",
+          "source": "openthemagazine.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "LIVE! US, Israel strike Iran's Fordow nuclear site - Rediff.com India News",
+          "url": "https://m.rediff.com/news/commentary/2027/jan/02/liveupdates.htm",
+          "source": "rediff.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "India",
+          "topic": "Conflict",
+          "title": "US strikes on Iran disrupts flights, Air India warns of delays and cancellations",
+          "url": "https://www.thehindubusinessline.com/economy/logistics/us-strikes-on-iran-disrupts-flights-air-india-warns-of-delays-and-cancellations/article71882567.ece",
+          "source": "thehindubusinessline.com",
+          "published": "2027-01-02T05:15:00+00:00"
         },
         {
           "country": "India",
@@ -1533,84 +1565,20 @@
           "url": "https://tv.rediff.com/news/two-indians-missing-after-attack-on-oil-tanker-with-13-nationals-in-hormuz/421083",
           "source": "rediff.com",
           "published": "2027-01-01T06:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "India's growth seen moderating to 7% in 2027, inflation may ease to 4.5-5% by December: HSBC MF",
-          "url": "http://www.middleeaststar.com/news/279536542/india-growth-seen-moderating-to-7-in-2027-inflation-may-ease-to-45-5-by-december-hsbc-mf",
-          "source": "middleeaststar.com",
-          "published": "2027-01-01T05:45:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Cyber",
-          "title": "Cyberstalking Cases In India: India Records 1,200+ Cyberstalking and Cyberbullying Cases Annually as Govt Seeks Stronger Online Safety, ETTelecom",
-          "url": "https://telecom.economictimes.indiatimes.com/news/internet/india-records-over-1200-cyberstalking-and-cyberbullying-cases-annually-govt-seeks-stronger-online-safeguards/137213987",
-          "source": "indiatimes.com",
-          "published": "2027-01-01T05:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "US Imposes 15%  Copper Tariff, India Faces Minimal Export Impact",
-          "url": "https://www.siliconindia.com/news/general/us-imposes-15-copper-tariff-india-faces-minimal-export-impact-nid-243656-cid-1.html",
-          "source": "siliconindia.com",
-          "published": "2027-01-01T05:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "Meerut Father Kills Son To Avoid Debt, Seeks Sympathy - Rediff.com India News",
-          "url": "https://www.rediff.com/news/report/up-man-kills-10-year-old-son-over-debt-pressure/20270101.htm",
-          "source": "rediff.com",
-          "published": "2027-01-01T05:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "Two Indians missing after attack on oil tanker with 13 nationals in Hormuz",
-          "url": "https://www.rediff.com/news/report/two-indians-missing-after-attack-on-oil-tanker-with-13-nationals-in-hormuz/20270101.htm",
-          "source": "rediff.com",
-          "published": "2027-01-01T05:30:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Political",
-          "title": "Sri Lankan media calls India's R-Day invite for President Anura Dissanayake \"a proud moment\"",
-          "url": "https://news.webindia123.com/news/Articles/World/20270101/4539223.html",
-          "source": "webindia123.com",
-          "published": "2027-01-01T05:15:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "Two Indian Seafarers Among 3 Missing After Liberia-Flagged Oil Tanker Carrying 13 Indians Attacked In Strait Of Hormuz",
-          "url": "https://www.freepressjournal.in/world/two-indian-seafarers-among-3-missing-after-liberia-flagged-oil-tanker-carrying-13-indians-attacked-in-strait-of-hormuz",
-          "source": "freepressjournal.in",
-          "published": "2027-01-01T05:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Conflict",
-          "title": "Two Indian seafarers missing after tanker attack in Strait of Hormuz",
-          "url": "https://www.siasat.com/two-indian-seafarers-missing-after-tanker-attack-in-strait-of-hormuz-3611440/",
-          "source": "siasat.com",
-          "published": "2027-01-01T05:00:00+00:00"
-        },
-        {
-          "country": "India",
-          "topic": "Economic",
-          "title": "India's Economic Growth To Moderate To 7% In 2027, Inflation May Ease To 4.5-5% By December",
-          "url": "https://www.freepressjournal.in/business/indias-economic-growth-to-moderate-to-7-in-2027-inflation-may-ease-to-45-5-by-december",
-          "source": "freepressjournal.in",
-          "published": "2027-01-01T05:00:00+00:00"
         }
       ]
     },
     "China": {
-      "updated": "2027-01-02T04:58:11.218787+00:00",
+      "updated": "2027-01-02T05:53:42.438801+00:00",
       "articles": [
+        {
+          "country": "China",
+          "topic": "Economic",
+          "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
+          "url": "https://www.asiaone.com:443/world/north-korean-economy-supported-russia-and-china-ties-gains-are-uneven",
+          "source": "asiaone.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
         {
           "country": "China",
           "topic": "Economic",
@@ -2218,20 +2186,20 @@
           "url": "https://www.asiaone.com:443/asia/taiwan-president-says-taiwan-taiwan-china-china-after-trump-remark",
           "source": "asiaone.com",
           "published": "2027-01-01T06:00:00+00:00"
-        },
-        {
-          "country": "China",
-          "topic": "Economic",
-          "title": "China's new trade rules from January 1, 2027: Which sectors and stocks could gain or lose? | Full list",
-          "url": "https://www.livemint.com/market/stock-market-news/chinas-new-trade-rules-from-january-1-2027-which-sectors-and-stocks-could-be-affected-check-winners-losers-l-11798772566055.html",
-          "source": "livemint.com",
-          "published": "2027-01-01T05:15:00+00:00"
         }
       ]
     },
     "South Africa": {
-      "updated": "2027-01-02T04:58:11.218787+00:00",
+      "updated": "2027-01-02T05:53:42.438801+00:00",
       "articles": [
+        {
+          "country": "South Africa",
+          "topic": "Economic",
+          "title": "South Africa and Rwanda Lose AGOA: What Changes for Exporters and American Buyers",
+          "url": "https://www.latintimes.com/south-africa-rwanda-lose-agoa-trade-preferences-603798",
+          "source": "latintimes.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
         {
           "country": "South Africa",
           "topic": "Economic",
@@ -2427,7 +2395,7 @@
       ]
     },
     "Egypt": {
-      "updated": "2027-01-02T04:58:11.218787+00:00",
+      "updated": "2027-01-02T05:53:42.438801+00:00",
       "articles": [
         {
           "country": "Egypt",
@@ -2504,15 +2472,15 @@
       ]
     },
     "Ethiopia": {
-      "updated": "2027-01-02T04:58:11.218787+00:00",
+      "updated": "2027-01-02T05:53:42.438801+00:00",
       "articles": [
         {
           "country": "Ethiopia",
           "topic": "Conflict",
           "title": "Sudan Raises Alarm Over Ethiopia Border Attacks, Seeks Ghana's Support \u2013 Ghanamma.com",
-          "url": "https://www.ghanamma.com/2027/01/02/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-268/",
+          "url": "https://www.ghanamma.com/2027/01/02/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-272/",
           "source": "ghanamma.com",
-          "published": "2027-01-02T05:00:00+00:00"
+          "published": "2027-01-02T06:00:00+00:00"
         },
         {
           "country": "Ethiopia",
@@ -2693,8 +2661,24 @@
       ]
     },
     "Indonesia": {
-      "updated": "2027-01-02T04:58:11.218787+00:00",
+      "updated": "2027-01-02T05:53:42.438801+00:00",
       "articles": [
+        {
+          "country": "Indonesia",
+          "topic": "Economic",
+          "title": "Indonesia's 2027 Coal Export Fees: Impact of Danantara DSI",
+          "url": "https://www.indonesia-investments.com/business/business-columns/indonesia-s-new-2027-coal-export-tariffs-how-danantara-s-fees-affect-miners/item10086",
+          "source": "indonesia-investments.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Indonesia",
+          "topic": "Conflict",
+          "title": "US-Israel Strikes on Iran Spark Middle East Escalation: What It Means for Indonesia",
+          "url": "https://www.indonesia-investments.com/news/todays-headlines/us-israel-strikes-on-iran-spark-middle-east-escalation-what-it-means-for-indonesia/item10085",
+          "source": "indonesia-investments.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
         {
           "country": "Indonesia",
           "topic": "Economic",
@@ -3026,30 +3010,1358 @@
       ]
     },
     "Iran": {
-      "updated": "2027-01-02T04:58:11.218787+00:00",
+      "updated": "2027-01-02T05:53:42.438801+00:00",
       "articles": [
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US, Israel Launch Joint Attack on Iran, Which Launched Missiles at Israel in Retaliation",
+          "url": "https://jewishtimes.com/us-israel-launch-joint-attack-on-iran-which-launched-missiles-at-israel-in-retaliation/",
+          "source": "jewishtimes.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump warns Iranian strikes not finished amid Burnham's appeal for restraint",
+          "url": "https://www.wimbledonguardian.co.uk/news/national/26860073.trump-warns-iranian-strikes-not-finished-amid-burnhams-appeal-restraint/",
+          "source": "wimbledonguardian.co.uk",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump: Iranian Leaders May Have Died In U.S. Strike",
+          "url": "https://1360kktx.iheart.com/content/2027-01-02-trump-iranian-leaders-may-have-died-in-us-strike/",
+          "source": "iheart.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "The Latest: US and Israel launch new round of strikes on Iran",
+          "url": "https://www.wgauradio.com/news/world/latest-iran-war/TPQ2SKYFOY4F7P5ADYLRJOWVB4/",
+          "source": "wgauradio.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "The U.S. and Israel renew strikes on Iran",
+          "url": "https://www.wcbe.org/2027-01-01/the-u-s-and-israel-renew-strikes-on-iran",
+          "source": "wcbe.org",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "\"Strikes will go on for long\": Trump says US likely to attack Pickaxe Mountain in Iran",
+          "url": "http://www.iranherald.com/news/279538360/strikes-will-go-on-for-long-trump-says-us-likely-to-attack-pickaxe-mountain-in-iran",
+          "source": "iranherald.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump cites chemical weapons threat for new Iran strikes",
+          "url": "https://www.wgauradio.com/news/politics/trump-cites-threat/QMKVHNIH5Q7FHMFRR6CIOO4ME4/",
+          "source": "wgauradio.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump cites Iran chemical weapons threat in strikes",
+          "url": "https://www.wyff4.com/article/trump-iran-strikes-chemical-weapons-fentanyl/74828851",
+          "source": "wyff4.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "\ud83c\udfa5US military shows they dropped  'mother of all bombs' on Iran",
+          "url": "https://greatbendpost.com/posts/b43019eb-36cf-4186-a543-0b933c475159",
+          "source": "greatbendpost.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "War powers resolutions could halt Trump on Iran, Cuba",
+          "url": "https://www.northerndailyleader.com.au/story/9416316/war-powers-resolutions-could-halt-trump-on-iran-cuba/",
+          "source": "northerndailyleader.com.au",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "U.S. And Israel Launch Strikes Against Iran | NewsRadio 570 WKBN",
+          "url": "https://570wkbn.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+          "source": "iheart.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "As US strikes Iran, White House claims Tehran's assassination plot against Trump, senior officials",
+          "url": "http://www.parisguardian.com/news/279538326/as-us-strikes-iran-white-house-claims-tehran-assassination-plot-against-trump-senior-officials",
+          "source": "parisguardian.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "TIMELINE: Key moments in the Iran war as US and Israel resume strikes",
+          "url": "https://wsbt.com/news/nation-world/timeline-key-moments-iran-war-first-strikes-collapsed-deal-operation-epic-fury-strait-of-hormuz-ayotollah-khamenei-memorandum-of-understanding-israel-middle-east-economy-fighting",
+          "source": "wsbt.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Air India, IndiGo flights face disruptions as US-Israel strikes resume on Iran",
+          "url": "https://www.morungexpress.com/air-india-indigo-flights-face-disruptions-as-us-israel-strikes-resume-on-iran",
+          "source": "morungexpress.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "U.S., Israel renew Iran strikes, citing nuclear push, chemical weapons plots",
+          "url": "https://www.thedigitalcourier.com/news/national/u-s-israel-renew-iran-strikes-citing-nuclear-push-chemical-weapons-plots/article_1ea96cf6-721d-5137-95da-b90894241668.html",
+          "source": "thedigitalcourier.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "U.S. Strikes Iran as Democrats Challenge Trump",
+          "url": "https://eurweb.com/u-s-strikes-iran/",
+          "source": "eurweb.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Here's where things stand as US and Israel attack Iran and Tehran responds",
+          "url": "http://www.hngnews.com/nation_world/heres-where-things-stand-as-us-and-israel-attack-iran-and-tehran-responds/article_3cb24572-9c50-520d-8466-da2981531840.html",
+          "source": "hngnews.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "The Latest: Iran war reignited with new strikes from US and Israel",
+          "url": "http://www.hngnews.com/nation_world/the-latest-iran-war-reignited-with-new-strikes-from-us-and-israel/article_c79bfc69-aa99-5eb4-8b80-cd2a41886f41.html",
+          "source": "hngnews.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US and Israel attack Iran again: What we know so far",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+          "source": "aljazeera.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Missile threats as Iran vows retaliation for US attacks",
+          "url": "https://www.northerndailyleader.com.au/story/9416285/missile-threats-as-iran-vows-retaliation-for-us-attacks/",
+          "source": "northerndailyleader.com.au",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "A look at the 'mother of all bombs' that the US military says it used against Iran | National",
+          "url": "https://www.couriernews.com/news/national/a-look-at-the-mother-of-all-bombs-that-the-us-military-says-it-used/article_b7499770-9b6a-577c-8a23-e18b40e6f436.html",
+          "source": "couriernews.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "(SpotNews) ISRAEL-TEL AVIV-SIRENS-IRAN-STRIKES",
+          "url": "http://www.iranherald.com/news/279538397/spotnews-israel-tel-aviv-sirens-iran-strikes",
+          "source": "iranherald.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "U.S. And Israel Launch Strikes Against Iran | Newsradio 92.7 WBEX",
+          "url": "https://wbex.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+          "source": "iheart.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "The U.S. and Israel have launched new strikes against Iran \u2013 Ghanamma.com",
+          "url": "https://www.ghanamma.com/2027/01/02/the-u-s-and-israel-have-launched-new-strikes-against-iran-11/",
+          "source": "ghanamma.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iranian atomic energy organization says Iran's Fordo nuclear facility was struck in US-Israeli attack \u2013 Daily Local",
+          "url": "https://www.dailylocal.com/2027/01/01/iranian-atomic-energy-organization-says-irans-fordo-nuclear-facility-was-struck-in-us-israeli-attack/",
+          "source": "dailylocal.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Explosions reported across Middle East after latest US-Israel attack on Iran",
+          "url": "http://www.china.org.cn/2027-01/02/content_118836764.shtml",
+          "source": "china.org.cn",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "1 killed, 2 injured as debris hits building in Dubai during Iranian missile attack",
+          "url": "https://bnonews.com/index.php/2027/01/1-killed-2-injured-as-debris-hits-building-in-dubai-during-iranian-missile-attack/",
+          "source": "bnonews.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran responds with missiles as US and Israel launch fresh strikes \u2013 Ghanamma.com",
+          "url": "https://www.ghanamma.com/2027/01/02/iran-responds-with-missiles-as-us-and-israel-launch-fresh-strikes-7/",
+          "source": "ghanamma.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump warns Iranian strikes not finished amid Burnham's appeal for restraint | Harwich and Manningtree Standard",
+          "url": "https://www.harwichandmanningtreestandard.co.uk/news/national/26860073.trump-warns-iranian-strikes-not-finished-amid-burnhams-appeal-restraint/",
+          "source": "harwichandmanningtreestandard.co.uk",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Political",
+          "title": "Iran will bury its enemies, avenge innocent blood of our brothers: Parliament Speaker Ghalibaf",
+          "url": "https://www.morungexpress.com/iran-will-bury-its-enemies-avenge-innocent-blood-of-our-brothers-parliament-speaker-ghalibaf",
+          "source": "morungexpress.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Ex-Foreign Minister Ali Bagheri Kani killed in US-Israeli strikes: Iranian media",
+          "url": "https://www.morungexpress.com/ex-foreign-minister-ali-bagheri-kani-killed-in-us-israeli-strikes-iranian-media",
+          "source": "morungexpress.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran's top hardliner Saeed Jalili killed with family in US-Israeli attack: Report",
+          "url": "https://www.morungexpress.com/irans-top-hardliner-saeed-jalili-killed-with-family-in-us-israeli-attack-report",
+          "source": "morungexpress.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran's parliament speaker threatens retaliation beyond Middle East after U.S. strikes",
+          "url": "https://bnonews.com/index.php/2027/01/irans-parliament-speaker-threatens-retaliation-beyond-middle-east-after-u-s-strikes/",
+          "source": "bnonews.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran fires missiles towards Israel after Trump restarts U.S.-Israel war",
+          "url": "http://www.parisguardian.com/news/279538120/iran-fires-missiles-towards-israel-after-trump-restarts-u-s-israel-war",
+          "source": "parisguardian.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iranian atomic energy organization says Iran's Fordo nuclear facility was struck in US-Israeli attack \u2013 Daily Freeman",
+          "url": "https://www.dailyfreeman.com/2027/01/01/iranian-atomic-energy-organization-says-irans-fordo-nuclear-facility-was-struck-in-us-israeli-attack/",
+          "source": "dailyfreeman.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US drops 'Mother of all Bombs' amid fresh strikes over Iran: Report",
+          "url": "http://www.iranherald.com/news/279538256/us-drops-mother-of-all-bombs-amid-fresh-strikes-over-iran-report",
+          "source": "iranherald.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "U.S. And Israel Launch Strikes Against Iran",
+          "url": "https://wjdx.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+          "source": "iheart.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump: Iranian Leaders May Have Died In U.S. Strike | News Talk 1090 WKBZ-AM",
+          "url": "https://newstalk1090.iheart.com/content/2027-01-02-trump-iranian-leaders-may-have-died-in-us-strike/",
+          "source": "iheart.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump orders renewed strikes on Iran, citing weapons and assassination plots",
+          "url": "https://www.stripes.com/theaters/middle_east/2027-01-01/us-israel-renew-iran-strikes-23924196.html",
+          "source": "stripes.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran says Fordow nuclear facility hit in renewed U.S.-Israeli strikes",
+          "url": "https://bnonews.com/index.php/2027/01/iran-says-fordow-nuclear-facility-hit-in-renewed-u-s-israeli-strikes/",
+          "source": "bnonews.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran's effort to weaponize fentanyl\u00a0started after February US-Israeli attacks, sources say",
+          "url": "https://lufkindailynews.com/news_reuters/top_news/irans-effort-to-weaponize-fentanyl-started-after-february-us-israeli-attacks-sources-say/article_f156ff57-b5a1-5241-9a75-88239235301e.html",
+          "source": "lufkindailynews.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Congressional leaders divided on latest Iran strikes along partisan lines",
+          "url": "https://www.thedigitalcourier.com/news/national/congressional-leaders-divided-on-latest-iran-strikes-along-partisan-lines/article_e29c66db-d723-5d6f-8912-50b358be4a7f.html",
+          "source": "thedigitalcourier.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "\"Will defend ourselves with all our might\": Iran Foreign Minister Araghchi promises fightback from Tehran after strikes",
+          "url": "http://www.iranherald.com/news/279538367/will-defend-ourselves-with-all-our-might-iran-foreign-minister-araghchi-promises-fightback-from-tehran-after-strikes",
+          "source": "iranherald.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "U.S. aircraft drops MOAB on Iran as renewed strikes set to last days",
+          "url": "https://www.thedigitalcourier.com/news/national/u-s-aircraft-drops-moab-on-iran-as-renewed-strikes-set-to-last-days/article_03ad1c70-9c5d-5ee3-afa5-c779d2f92263.html",
+          "source": "thedigitalcourier.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump cites fentanyl threat to justify new Iran strikes",
+          "url": "https://www.juneesoutherncross.com.au/story/9416330/trump-cites-fentanyl-threat-to-justify-new-iran-strikes/",
+          "source": "juneesoutherncross.com.au",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "PM urges de-escalation after US and Israel strike Iran",
+          "url": "https://www.juneesoutherncross.com.au/story/9416303/pm-urges-de-escalation-after-us-and-israel-strike-iran/",
+          "source": "juneesoutherncross.com.au",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "U.S. And Israel Launch Strikes Against Iran | NewsRadio 1360 KKTX",
+          "url": "https://1360kktx.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+          "source": "iheart.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran's Supreme Leader Ayatollah Mojtaba Khamenei is a secretive figure, not seen since the war began",
+          "url": "https://www.wboc.com/news/international/irans-supreme-leader-ayatollah-mojtaba-khamenei-is-a-secretive-figure-not-seen-since-the-war/article_fd3e1008-1dea-5ca5-9aa1-a3fefcb0052e.html",
+          "source": "wboc.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Senior Iranian leader Saeed Jalili killed in US-Israel strike, IDF assessing status of Mojtaba Khamenei",
+          "url": "http://www.asiabulletin.com/news/279538257/senior-iranian-leader-saeed-jalili-killed-in-us-israel-strike-idf-assessing-status-of-mojtaba-khamenei",
+          "source": "asiabulletin.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "url": "https://www.bbc.com/news/articles/ck9ddqxx042do",
+          "source": "bbc.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US, Israel launch fresh attacks on Iran as Tehran vows crushing response",
+          "url": "https://en.dailypakistan.com.pk/02-Jan-2027/us-israel-launch-fresh-attacks-on-iran-as-tehran-vows-crushing-response",
+          "source": "dailypakistan.com.pk",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Incoming congressional leaders respond as U.S. and Israel launch major strikes against Iran",
+          "url": "https://www.wyff4.com/article/iran-isreal-congress-responds/74828407",
+          "source": "wyff4.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran appeals to UN after US strikes; Trump faces condemnation from Mamdani, Jeffries for resumption of war",
+          "url": "http://www.iranherald.com/news/279538459/iran-appeals-to-un-after-us-strikes-trump-faces-condemnation-from-mamdani-jeffries-for-resumption-of-war",
+          "source": "iranherald.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+          "url": "https://www.bbc.com/news/articles/cmkggry0lkxgo",
+          "source": "bbc.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "U.S. And Israel Launch Strikes Against Iran | News Radio 1410 WDOV",
+          "url": "https://wdov.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+          "source": "iheart.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "A look at the 'mother of all bombs' that the US military says it used against Iran | AP National News",
+          "url": "https://www.messenger-inquirer.com/ap/ap_national_news/a-look-at-the-mother-of-all-bombs-that-the-us-military-says-it-used/article_e9cba8aa-6a68-545b-af38-4bb154cc9c9a.html",
+          "source": "messenger-inquirer.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US, Israel strike Iran's Fordow nuclear site; Tehran vows to",
+          "url": "http://www.iranherald.com/news/279538411/us-israel-strike-iran-fordow-nuclear-site-tehran-vows-to-teach-a-lesson",
+          "source": "iranherald.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran calls for emergency UNSC meet following US-Israeli strikes",
+          "url": "https://www.morungexpress.com/iran-calls-for-emergency-unsc-meet-following-us-israeli-strikes",
+          "source": "morungexpress.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US drops 'Mother of All Bombs' on Iranian island in fresh strikes, CENTCOM confirms",
+          "url": "https://en.dailypakistan.com.pk/02-Jan-2027/us-drops-mother-of-all-bombs-on-iranian-island-in-fresh-strikes-centcom-confirms",
+          "source": "dailypakistan.com.pk",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US and Israel resume strikes on Iran as tensions escalate \u2013 Ghanamma.com",
+          "url": "https://www.ghanamma.com/2027/01/02/us-and-israel-resume-strikes-on-iran-as-tensions-escalate-4/",
+          "source": "ghanamma.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "U.S. And Israel Launch Strikes Against Iran | News Talk 1090 WKBZ-AM",
+          "url": "https://newstalk1090.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+          "source": "iheart.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US strikes on Iran: Military drops \"mother of all bombs\" on Strait of Hormuz target",
+          "url": "https://www.smh.com.au/world/middle-east/a-look-at-the-mother-of-all-bombs-that-the-us-military-says-it-used-against-iran-20270102-p61prg.html",
+          "source": "smh.com.au",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump announces new military strikes on Iran",
+          "url": "http://www.china.org.cn/2027-01/02/content_118836772.shtml",
+          "source": "china.org.cn",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Congree MP Manish Tewari calls US Military actions on Iran",
+          "url": "http://www.iranherald.com/news/279538330/congree-mp-manish-tewari-calls-us-military-actions-on-iran-abject-weaponisation-for-partisan-political-purposes",
+          "source": "iranherald.com",
+          "published": "2027-01-02T06:00:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "A look at the 'mother of all bombs' that the US military says it used against Iran",
+          "url": "https://www.clickorlando.com/news/politics/2027/01/02/a-look-at-the-mother-of-all-bombs-that-the-us-military-says-it-used-against-iran/",
+          "source": "clickorlando.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran missile fire forces Tel Aviv residents underground",
+          "url": "https://www.al-monitor.com/originals/2027/01/iran-missile-fire-forces-tel-aviv-residents-underground",
+          "source": "al-monitor.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Saudi Arabia reserves right to respond after shooting down 5 Iranian ballistic missiles",
+          "url": "https://www.moneycontrol.com/world/saudi-arabia-reserves-right-to-respond-after-shooting-down-5-iranian-ballistic-missiles-article-14115230.html",
+          "source": "moneycontrol.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies anew",
+          "url": "https://www.wsoctv.com/news/local/us-israel-launch-joint-campaign-against-iran-unpopular-war-intensifies-anew/YHYX4HKE2BFELCQRQF2P5R5SKI/",
+          "source": "wsoctv.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
+          "url": "https://www.clickorlando.com/news/politics/2027/01/02/democrats-preparing-war-powers-resolutions-to-halt-trump-in-iran-cuba/",
+          "source": "clickorlando.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Brits issued 'avoid' travel warning for Eygpt, Jordan, UAE after renewed Iran strikes",
+          "url": "https://www.mirror.co.uk/news/world-news/travel-update-middle-east-brits-38031181",
+          "source": "mirror.co.uk",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "S. Korea ready to mobilize all resources amid fresh US-Israeli strikes on Iran",
+          "url": "https://www.koreaherald.com/article/10986242",
+          "source": "koreaherald.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump attacks Iran: What now for mortgage rates, inflation and oil?",
+          "url": "https://www.housingwire.com/articles/iran-attacks-rates-inflation/",
+          "source": "housingwire.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iranian atomic energy organization says Iran's Fordo nuclear facility was struck in US-Israeli attack \u2013 The Morning Call",
+          "url": "https://www.mcall.com/2027/01/01/iranian-atomic-energy-organization-says-irans-fordo-nuclear-facility-was-struck-in-us-israeli-attack/",
+          "source": "mcall.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US and Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates anew",
+          "url": "https://www.clickorlando.com/news/politics/2027/01/02/us-and-israel-relaunch-campaign-against-iran-and-target-key-leaders-as-unpopular-war-escalates-anew/",
+          "source": "clickorlando.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "\"Aim of op to downgrade Iran's nuclear capabilities\": Israeli Policy analyst says strikes don't come as surprise",
+          "url": "http://www.asiabulletin.com/news/279538327/aim-of-op-to-downgrade-iran-nuclear-capabilities-israeli-policy-analyst-says-strikes-dont-come-as-surprise",
+          "source": "asiabulletin.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US-Israel Launch Strikes on Iran: Trump Warns of Prolonged Conflict in Gulf",
+          "url": "https://openthemagazine.com/world/explained-us-israel-attack-iran-again-trump-warns-of-prolonged-strikes-can-the-gulf-stay-out-of-the-war",
+          "source": "openthemagazine.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Kuwait activates warning systems amid Iranian missile attack",
+          "url": "https://www.yeniasya.com/en/world/kuwait-activates-warning-systems-amid-iranian-missile-attack_731017",
+          "source": "yeniasya.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran's Foreign Ministry: Attacks are a clear crime against humanity",
+          "url": "https://www.yeniasya.com/en/world/iran-s-foreign-ministry-attacks-are-a-clear-crime-against-humanity_731022",
+          "source": "yeniasya.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump's renewed Iran attack sets up clash with Democratic Congress",
+          "url": "https://www.al-monitor.com/originals/2027/01/trumps-renewed-iran-attack-sets-clash-democratic-congress",
+          "source": "al-monitor.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Epic Fury resumes with MOAB strike on Iranian island in Persian Gulf",
+          "url": "https://www.hometownregister.com/news/national/epic-fury-resumes-with-moab-strike-on-iranian-island-in-persian-gulf/article_204be4bc-d499-52e4-97ea-bd8dcdd533db.html",
+          "source": "hometownregister.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump Signals 'Highly Likely' Strike on Iran's Pickaxe Mountain Amid Escalating Tensions",
+          "url": "https://openthemagazine.com/world/iran-war-trump-says-us-highly-likely-to-strike-pickaxe-mountain",
+          "source": "openthemagazine.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump cites fentanyl threat to justify Iran strikes, but US intelligence report makes no mention of it",
+          "url": "https://www.moneycontrol.com/world/trump-cites-fentanyl-threat-to-justify-iran-strikes-but-us-intelligence-report-makes-no-mention-of-it-article-14115243.html",
+          "source": "moneycontrol.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Indian killed, 2 injured as debris from air defence interception hits Dubai building amid Iran strikes",
+          "url": "https://www.moneycontrol.com/world/indian-killed-2-injured-as-debris-from-air-defence-interception-hits-dubai-building-amid-iran-strikes-article-14115245.html",
+          "source": "moneycontrol.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iranians take to the streets following killing of Iranian leader in US-Israel strike",
+          "url": "http://www.batonrougepost.com/news/279538420/iranians-take-to-the-streets-following-killing-of-iranian-leader-in-us-israel-strike",
+          "source": "batonrougepost.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran-US war: Gulf tensions disrupt Chandigarh, Amritsar flights; Dubai service cancelled, Abu Dhabi flight delayed",
+          "url": "https://www.tribuneindia.com/news/amritsar/gulf-tensions-disrupt-air-traffic-amritsar-flights-face-uncertainty/",
+          "source": "tribuneindia.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "U.S. And Israel Launch Strikes Against Iran | Talk Radio 98.3 WLAC",
+          "url": "https://wlac.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+          "source": "iheart.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iranian press: 3 killed in Tabriz attack",
+          "url": "https://www.yeniasya.com/en/world/iranian-press-3-killed-in-tabriz-attack_731039",
+          "source": "yeniasya.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran's deputy national security chief Ali Bagheri Kani killed In US-Israeli strikes: Report",
+          "url": "https://www.tribuneindia.com/news/world/irans-deputy-national-security-chief-ali-bagheri-kani-killed-in-us-israeli-strikes-report/",
+          "source": "tribuneindia.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "UK PM pushed for 'all alternatives' before Iran strike",
+          "url": "https://www.standard.net.au/story/9416286/uk-pm-pushed-for-all-alternatives-before-iran-strike/",
+          "source": "standard.net.au",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+          "url": "https://www.thetimes-tribune.com/2027/01/01/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes/",
+          "source": "thetimes-tribune.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iranian media: Jalili killed in US-Israeli strike",
+          "url": "https://www.yeniasya.com/en/world/iranian-media-jalili-killed-in-us-israeli-strike_731028",
+          "source": "yeniasya.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Operation True Alliance: US, Israel, Iran at War",
+          "url": "https://themedialine.org/headlines/operation-true-alliance-us-israel-iran-at-war/",
+          "source": "themedialine.org",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran belongs to Its people \u2014 Not to Its rulers. Will they rise as their leaders come under attack? \u2013 Ya Libnan",
+          "url": "https://yalibnan.com/2027/01/02/iran-belongs-to-its-people-not-to-its-rulers-will-they-rise-as-their-leaders-come-under-attack/",
+          "source": "yalibnan.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Israeli army: New missiles fired from Iran",
+          "url": "https://www.yeniasya.com/en/world/israeli-army-new-missiles-fired-from-iran_731038",
+          "source": "yeniasya.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran weeks away from having enough material to arm a missile, US intelligence report claims",
+          "url": "https://www.moneycontrol.com/world/iran-weeks-away-from-having-enough-material-to-arm-a-missile-us-intelligence-report-claims-article-14115233.html",
+          "source": "moneycontrol.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran strikes back at Israeli, US bases; Indian Embassies in Tehran, Israel advise nationals to remain indoors",
+          "url": "http://www.batonrougepost.com/news/279538460/iran-strikes-back-at-israeli-us-bases-indian-embassies-in-tehran-israel-advise-nationals-to-remain-indoors",
+          "source": "batonrougepost.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US and Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates anew \u2013 Winnipeg Free Press",
+          "url": "https://www.winnipegfreepress.com/world/2027/01/02/us-and-israel-relaunch-campaign-against-iran-and-target-key-leaders-as-unpopular-war-escalates-anew",
+          "source": "winnipegfreepress.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran Retaliates Within 10 Minutes of US-Israeli Strikes, Warns of Wider Conflict",
+          "url": "https://openthemagazine.com/world/iran-struck-back-within-10-minutes-of-us-israeli-attacks-says-araghchi",
+          "source": "openthemagazine.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Saudi Arabia: 5 missiles fired from Iran intercepted",
+          "url": "https://www.yeniasya.com/en/world/saudi-arabia-5-missiles-fired-from-iran-intercepted_731020",
+          "source": "yeniasya.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "McAdams blasts 'unconstitutional' war as Iran strikes resume",
+          "url": "https://www.ksl.com:443/article/mcadams-blasts-unconstitutional-war-as-iran-strikes-resume/51656089",
+          "source": "ksl.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "IDF footage shows hundreds of 'military targets' in Iran being struck by US-Israel forces",
+          "url": "http://www.kenyastar.com/news/279538466/idf-footage-shows-hundreds-of-military-targets-in-iran-being-struck-by-us-israel-forces",
+          "source": "kenyastar.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Seoul to review safety of nationals after renewed strikes on Iran",
+          "url": "https://www.koreaherald.com:443/article/10986232",
+          "source": "koreaherald.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran's former nuclear negotiator Saeed Jalili killed in US-Israel strikes, state media says",
+          "url": "https://www.moneycontrol.com/world/iran-s-former-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes-state-media-says-article-14115242.html",
+          "source": "moneycontrol.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran says ex-nuclear negotiator Saeed Jalili killed in US-Israel strikes",
+          "url": "https://www.al-monitor.com/originals/2027/01/iran-says-ex-nuclear-negotiator-saeed-jalili-killed-us-israel-strikes",
+          "source": "al-monitor.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump: Defeating Iran through war is easier than reaching a deal",
+          "url": "https://www.yeniasya.com/en/world/trump-defeating-iran-through-war-is-easier-than-reaching-a-deal_731030",
+          "source": "yeniasya.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "How Iran War Disrupts Dubai Flights: Impact on Air India, IndiGo, and Indian Passengers",
+          "url": "https://openthemagazine.com/business/explained-iran-war-disrupts-dubai-flights-why-are-air-india-and-indigo-passengers-so-vulnerable-to-west-asias-airspace-closures",
+          "source": "openthemagazine.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Sirens sound in Israel after Iran's tenth retaliatory strike",
+          "url": "https://www.yeniasya.com/en/world/sirens-sound-in-israel-after-iran-s-tenth-retaliatory-strike_731031",
+          "source": "yeniasya.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies again",
+          "url": "https://www.thetimes-tribune.com/2027/01/01/us-and-israel-launch-joint-campaign-against-iran-as-unpopular-war-intensifies-again/",
+          "source": "thetimes-tribune.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US, Israel Launch Major Strikes on Iran, Targeting Khamenei as Tehran Retaliates",
+          "url": "https://themedialine.org/top-stories/us-israel-launch-major-strikes-on-iran-targeting-khamenei-as-tehran-retaliates/",
+          "source": "themedialine.org",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US crude jumps nearly 8% in weekend trading after US-Israel strikes on Iran",
+          "url": "https://www.moneycontrol.com/news/business/us-crude-jumps-nearly-8-in-weekend-trading-after-us-israel-strikes-on-iran-14115240.html",
+          "source": "moneycontrol.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Eisenkot: Iran strikes target nuclear capacity, seek long-term change",
+          "url": "http://www.bgnes.com/conflicts/eisenkot-iran-strikes-target-nuclear-capacity-seek-long-term-change",
+          "source": "bgnes.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Top Iranian Commanders Have Been Killed in the Latest Strikes. The Fate of the Supreme Leader is Unknown.",
+          "url": "https://www.ibtimes.com/iranian-officials-killed-us-israel-strikes-3811519",
+          "source": "ibtimes.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "New attacks raise questions over fate of Iran's leader",
+          "url": "https://www.perthnow.com.au/news/conflict/new-attacks-raise-questions-over-fate-of-irans-leader-c-23360481",
+          "source": "perthnow.com.au",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "U.S. And Israel Launch Strikes Against Iran | NewsTalk 1320 KWHN",
+          "url": "https://kwhn.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+          "source": "iheart.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US-Israel attacks raise question over fate of Iran's new supreme leader",
+          "url": "https://www.navytimes.com/news/your-navy/2027/01/01/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/",
+          "source": "navytimes.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "A look at the 'mother of all bombs' that the US military says it used against Iran \u2013 Winnipeg Free Press",
+          "url": "https://www.winnipegfreepress.com/world/2027/01/01/a-look-at-the-mother-of-all-bombs-that-the-us-military-says-it-used-against-iran",
+          "source": "winnipegfreepress.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Political",
+          "title": "President Trump says US and Israel have launched joint campaign against Iran",
+          "url": "https://www.wishtv.com/news/international/president-trump-says-us-and-israel-have-launched-joint-campaign-against-iran/",
+          "source": "wishtv.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump Confirms Strikes on Iran, Warns of Consequences for Retaliation - Jowhar News Leader",
+          "url": "https://jowhar.com/trump-confirms-strikes-on-iran-warns-of-consequences-for-retaliation/",
+          "source": "jowhar.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran strikes back at US, Israeli bases as war escalates",
+          "url": "https://www.rediff.com/news/report/iran-strikes-back-at-us-israeli-bases-as-war-escalates/20270102.htm",
+          "source": "rediff.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Jordan destroys seven ballistic missiles from Iran",
+          "url": "http://www.bignewsnetwork.com/news/279538453/jordan-destroys-seven-ballistic-missiles-from-iran",
+          "source": "bignewsnetwork.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran threatens legal action over filming strikes, Starlink as Reza Pahlavi reacts",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-920086",
+          "source": "jpost.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "A New Round of Iran Strikes, But the Same Old Thinking",
+          "url": "https://www.theamericanconservative.com/a-new-round-of-iran-strikes-but-the-same-old-thinking/",
+          "source": "theamericanconservative.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iranian leader Saeed Jalili, family killed in strikes",
+          "url": "https://www.rediff.com/news/report/iranian-leader-saeed-jalili-family-killed-in-strikes/20270102.htm",
+          "source": "rediff.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Patty Murray condemns latest U.S.-Israel strikes on Iran as 'reckless escalation' \u2013 KIRO 7 News Seattle",
+          "url": "https://www.kiro7.com/news/local/patty-murray-condemns-latest-us-israel-strikes-iran-reckless-escalation/YFN72ODRVFHITJ2KSF5TOXN36E/",
+          "source": "kiro7.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump: US and Israel launch new strikes on Iran",
+          "url": "https://www.fox35orlando.com/news/trump-us-israel-launch-new-strikes-iran-2027",
+          "source": "fox35orlando.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "U.S. and Israel team up again for attacks on Iran",
+          "url": "http://www.britainnews.net/news/279538120/u-s-and-israel-team-up-again-for-attacks-on-iran",
+          "source": "britainnews.net",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US and Israel launch new joint strikes against Iran, in photos",
+          "url": "https://www.dailygazette.com/hv360/ap/national/us-and-israel-launch-new-joint-strikes-against-iran-in-photos/article_7a5f56b7-6b15-50a1-a1a5-bae292c4f3b2.html",
+          "source": "dailygazette.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump Confirms U.S. Strikes on Iran, Warns Tehran Against Retaliation - Jowhar News Leader",
+          "url": "https://jowhar.com/trump-confirms-u-s-strikes-on-iran-warns-tehran-against-retaliation/",
+          "source": "jowhar.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US and Israel Launch New Strikes on Iran: Multi-Source Coverage \u2014 One News Page",
+          "url": "https://www.onenewspage.com/story/us-israel-strikes-iran-84f6d201/",
+          "source": "onenewspage.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US B-1 bombers flew more than 15 hours in secret to strike Iran, official says",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-920074",
+          "source": "jpost.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US, Israel launch fresh strikes on Iran, Tehran retaliates",
+          "url": "https://www.globaltimes.cn/page/202701/1377310.shtml",
+          "source": "globaltimes.cn",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "A look at 'mother of all bombs' that U.S. Military says it used against Iran",
+          "url": "https://www.thehindu.com/news/international/a-look-at-mother-of-all-bombs-that-us-military-says-it-used-against-iran/article71882658.ece",
+          "source": "thehindu.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news",
+          "url": "https://www.nydailynews.com/2027/01/01/us-strikes-renewed-military-operations-iran/",
+          "source": "nydailynews.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "U.S. And Israel Launch Strikes Against Iran | NewsRadio 1000 KTOK",
+          "url": "https://ktok.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+          "source": "iheart.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran war resumes, but what does Donald Trump hope to achieve?",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-920085",
+          "source": "jpost.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "LIVE! US, Israel strike Iran's Fordow nuclear site - Rediff.com India News",
+          "url": "https://m.rediff.com/news/commentary/2027/jan/02/liveupdates.htm",
+          "source": "rediff.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Middle East war live coverage: US, Israel launch fresh strikes on Iran as Tehran vows 'crushing' response",
+          "url": "https://www.perthnow.com.au/news/conflict/middle-east-war-us-and-israel-launch-fresh-strikes-on-iran-as-trump-warns-of-devastating-retaliation-c-23360545",
+          "source": "perthnow.com.au",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran under 'near-total internet blackout' after strikes",
+          "url": "https://www.perthnow.com.au/news/conflict/iran-under-near-total-internet-blackout-after-strikes-c-23360508",
+          "source": "perthnow.com.au",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran confirms former chief nuclear negotiator Saeed Jalili killed in US-Israeli strikes  - International",
+          "url": "https://www.dailymirror.lk/breaking-news/Iran-confirms-former-chief-nuclear-negotiator-Saeed-Jalili-killed-in-US-Israeli-strikes/108-358554",
+          "source": "dailymirror.lk",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran enforces near-total internet blackout amid US and Israel joint strikes",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-920084",
+          "source": "jpost.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iranian leader Saeed Jalili, family killed in strikes | Rediff-TV",
+          "url": "https://tv.rediff.com/news/iranian-leader-saeed-jalili-family-killed-in-strikes/421194",
+          "source": "rediff.com",
+          "published": "2027-01-02T05:30:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Senior Iranian official Ali Bagheri Kani killed in US-Israeli strikes",
+          "url": "https://www.siasat.com/senior-iranian-official-ali-bagheri-kani-killed-in-us-israeli-strikes-3612041/",
+          "source": "siasat.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "The U.S. and Israel have launched new strikes against Iran",
+          "url": "https://www.kyuk.org/2027-01-01/the-u-s-and-israel-have-launched-new-strikes-against-iran",
+          "source": "kyuk.org",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran is more prepared for war than ever, vows to pursue justice for Minab victims: Araghchi",
+          "url": "https://article.wn.com/view/2027/01/02/Iran_is_more_prepared_for_war_than_ever_vows_to_pursue_justi/",
+          "source": "wn.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "1st LD: Iran strikes back after U.S.-Israel attack, as explosions reported across Middle East",
+          "url": "http://www.iraqsun.com/news/279538154/1st-ld-iran-strikes-back-after-us-israel-attack-as-explosions-reported-across-middle-east",
+          "source": "iraqsun.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iranian atomic energy organization says Iran's Fordo nuclear facility was struck in US-Israeli attack \u2013 Delco Times",
+          "url": "https://www.delcotimes.com/2027/01/01/iranian-atomic-energy-organization-says-irans-fordo-nuclear-facility-was-struck-in-us-israeli-attack/",
+          "source": "delcotimes.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran Fires Missiles at Israel, Israeli Officials Say",
+          "url": "https://www.cameroon-concord.com/headlines/iran-fires-missiles-israel-israeli-officials-say",
+          "source": "cameroon-concord.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US strikes on Iran disrupts flights, Air India warns of delays and cancellations",
+          "url": "https://www.thehindubusinessline.com/economy/logistics/us-strikes-on-iran-disrupts-flights-air-india-warns-of-delays-and-cancellations/article71882567.ece",
+          "source": "thehindubusinessline.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "World News: Trump says attack on Iran is not over, attack on Pickaxe Mountain likely, Fox News reports",
+          "url": "https://www.gdnonline.com:443/Details/1417469/Trump-says-attack-on-Iran-is-not-over,-attack-on-Pickaxe-Mountain-likely,-Fox-News-reports",
+          "source": "gdnonline.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Updates on U.S., Israel launching new strikes on Iran",
+          "url": "http://www.iraqsun.com/news/279538213/updates-on-us-israel-launching-new-strikes-on-iran",
+          "source": "iraqsun.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US unleashes 'mother of all bombs' on Iran as military operations escalate",
+          "url": "https://www.koaa.com/world/middle-east/iran-reports-widespread-explosions-in-apparent-new-wave-of-strikes",
+          "source": "koaa.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "2nd LD: U.S., Israel launch fresh strikes on Iran, Tehran retaliates",
+          "url": "http://www.iraqsun.com/news/279538244/2nd-ld-us-israel-launch-fresh-strikes-on-iran-tehran-retaliates",
+          "source": "iraqsun.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US Issues Middle East Travel Advisories After Iran Strikes",
+          "url": "https://www.theepochtimes.com/us/us-issues-middle-east-travel-advisories-after-iran-strikes-6143736",
+          "source": "theepochtimes.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond",
+          "url": "https://whbl.com/2027/01/01/saudi-arabia-says-it-intercepts-five-missiles-launched-from-iran-reserves-right-to-respond/",
+          "source": "whbl.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "url": "https://www.the-star.co.ke/news/world/2027-01-02-uk-urges-alternative-to-iran-strikes-in-trump-call",
+          "source": "the-star.co.ke",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Democrats to introduce Trump impeachment articles, seek to end strikes against Iran-Xinhua",
+          "url": "https://english.news.cn/20270102/21b17bcd99764d12a2ffe8671d1ccf11/c.html",
+          "source": "english.news.cn",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "A look at the 'mother of all bombs' that the US military says it used against Iran | Nation & World",
+          "url": "https://www.khqa.com/news/nation-world/a-look-at-the-mother-of-all-bombs-that-the-us-military-says-it-used/article_8dde1738-d53a-5121-bc7d-560747e9622c.html",
+          "source": "khqa.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Explosions rock Iran as US and Israel launch military strikes, Iran vows crushing response",
+          "url": "https://www.fijivillage.com/news/explosions-rock-iran-as-us-and-israel-launch-military-strikes-iran-vows-crushing-response-3789c3/",
+          "source": "fijivillage.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Emirates suspends check-in for Dubai origin flights as Trump says strikes in Iran to go on",
+          "url": "http://www.middleeaststar.com/news/279538368/emirates-suspends-check-in-for-dubai-origin-flights-as-trump-says-strikes-in-iran-to-go-on-for-a-long-time",
+          "source": "middleeaststar.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Greens Condemn Latest Attacks On Iran",
+          "url": "https://www.scoop.co.nz/stories/PA2701/S00001/greens-condemn-latest-attacks-on-iran.htm",
+          "source": "scoop.co.nz",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump Says Iran Is \"Desperate\" for a Deal, but Renewed War Is Reportedly on the Table",
+          "url": "https://www.latintimes.com/trump-weighs-renewed-war-iran-hormuz-tensions-603686",
+          "source": "latintimes.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "US-Israel Strikes on Iran Spark Middle East Escalation: What It Means for Indonesia",
+          "url": "https://www.indonesia-investments.com/news/todays-headlines/us-israel-strikes-on-iran-spark-middle-east-escalation-what-it-means-for-indonesia/item10085",
+          "source": "indonesia-investments.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Iran Fires Missiles Across Israel Sending Locals To Shelters As Conflict Threatens Gulf Energy Supplies",
+          "url": "https://www.latintimes.com/iran-ballistic-missiles-israel-energy-supplies-603827",
+          "source": "latintimes.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Trump warns Iranian strikes not finished amid Burnham's appeal for restraint | Burnham and Highbridge Weekly News",
+          "url": "https://www.burnhamandhighbridgeweeklynews.co.uk/news/national/26860073.trump-warns-iranian-strikes-not-finished-amid-burnhams-appeal-restraint/",
+          "source": "burnhamandhighbridgeweeklynews.co.uk",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Explosions Hit Tehran and Cities Across Iran in Joint U.S.-Israeli Strikes; Missiles Fired at Israel",
+          "url": "https://www.latintimes.com/trump-us-israel-airstrikes-iran-missile-retaliation-603825",
+          "source": "latintimes.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "U.S. And Israel Launch Strikes Against Iran | News Radio 830 KHVH",
+          "url": "https://khvhradio.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+          "source": "iheart.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "Incoming House Intelligence panel chair worried about 'crazy' Iran response after US strikes",
+          "url": "https://article.wn.com/view/2027/01/02/incoming_house_intelligence_panel_chair_worried_about_8216cr/",
+          "source": "wn.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
+        {
+          "country": "Iran",
+          "topic": "Conflict",
+          "title": "LIVE: US, Israel launch major attack on Iran; IRGC hits back with missiles towards Israel",
+          "url": "https://www.sbs.com.au/news/live-blog/us-israel-attack-iran-middle-east-war-2-jan/g8eagisvu",
+          "source": "sbs.com.au",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
         {
           "country": "Iran",
           "topic": "Conflict",
           "title": "Saudi Arabia calls for de-escalation after attacks on Iran",
           "url": "https://www.freemalaysiatoday.com/category/world/2027/01/02/saudi-arabia-calls-for-de-escalation-after-attacks-on-iran",
           "source": "freemalaysiatoday.com",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran fires missiles towards Israel after Trump restarts U.S.-Israel war",
-          "url": "http://www.nigeriasun.com/news/279538120/iran-fires-missiles-towards-israel-after-trump-restarts-u-s-israel-war",
-          "source": "nigeriasun.com",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "TIMELINE: Key moments in the Iran war as US and Israel resume strikes",
-          "url": "https://fox17.com/news/nation-world/timeline-key-moments-iran-war-first-strikes-collapsed-deal-operation-epic-fury-strait-of-hormuz-ayotollah-khamenei-memorandum-of-understanding-israel-middle-east-economy-fighting",
-          "source": "fox17.com",
           "published": "2027-01-02T05:00:00+00:00"
         },
         {
@@ -3071,33 +4383,9 @@
         {
           "country": "Iran",
           "topic": "Conflict",
-          "title": "Air India, IndiGo flights face disruptions as US-Israel strikes resume on Iran",
-          "url": "https://www.prokerala.com/news/articles/a1856347.html",
-          "source": "prokerala.com",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Emirates suspends check-in for Dubai origin flights as Trump says strikes in Iran to go on",
-          "url": "http://www.bignewsnetwork.com/news/279538368/emirates-suspends-check-in-for-dubai-origin-flights-as-trump-says-strikes-in-iran-to-go-on-for-a-long-time",
-          "source": "bignewsnetwork.com",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
           "title": "Urgent: Trump says no evidence Iran accessed nuclear material after renewed attacks-Xinhua",
           "url": "https://english.news.cn/northamerica/20270102/0c37dabccfda49db994b85ede88c079f/c.html",
           "source": "english.news.cn",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "PM urges de-escalation after US and Israel strike Iran",
-          "url": "https://www.portstephensexaminer.com.au/story/9416303/pm-urges-de-escalation-after-us-and-israel-strike-iran/",
-          "source": "portstephensexaminer.com.au",
           "published": "2027-01-02T05:00:00+00:00"
         },
         {
@@ -3135,41 +4423,9 @@
         {
           "country": "Iran",
           "topic": "Conflict",
-          "title": "The U.S. and Israel have launched new strikes against Iran \u2013 Ghanamma.com",
-          "url": "https://www.ghanamma.com/2027/01/02/the-u-s-and-israel-have-launched-new-strikes-against-iran-9/",
-          "source": "ghanamma.com",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump cites Iran chemical weapons threat in strikes",
-          "url": "https://www.wtae.com/article/trump-iran-strikes-chemical-weapons-fentanyl/74828851",
-          "source": "wtae.com",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
           "title": "Saudi defence ministry says five missiles launched from Iran intercepted",
           "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-defence-ministry-says-five-missiles-launched-iran-intercepted",
           "source": "middleeasteye.net",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "The U.S. and Israel have launched new strikes against Iran",
-          "url": "https://www.wshu.org/npr-news/2027-01-01/the-u-s-and-israel-have-launched-new-strikes-against-iran",
-          "source": "wshu.org",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran's Supreme Leader Ayatollah Mojtaba Khamenei is a secretive figure, not seen since the war began",
-          "url": "https://www.dailygazette.com/leader_herald/ap/national/irans-supreme-leader-ayatollah-mojtaba-khamenei-is-a-secretive-figure-not-seen-since-the-war/article_391e4ca6-564e-58e7-8874-f6eb70d06246.html",
-          "source": "dailygazette.com",
           "published": "2027-01-02T05:00:00+00:00"
         },
         {
@@ -3207,30 +4463,6 @@
         {
           "country": "Iran",
           "topic": "Conflict",
-          "title": "Trump warns Iranian strikes not finished amid Burnham's appeal for restraint",
-          "url": "https://www.bicesteradvertiser.net/news/national/26860073.trump-warns-iranian-strikes-not-finished-amid-burnhams-appeal-restraint/",
-          "source": "bicesteradvertiser.net",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "As US strikes Iran, White House claims Tehran's assassination plot against Trump, senior officials",
-          "url": "http://www.afghanistannews.net/news/279538326/as-us-strikes-iran-white-house-claims-tehran-assassination-plot-against-trump-senior-officials",
-          "source": "afghanistannews.net",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US drops 'Mother of all Bombs' amid fresh strikes over Iran: Report",
-          "url": "https://timesofoman.com/article/181086-us-drops-mother-of-all-bombs-amid-fresh-strikes-over-iran-report",
-          "source": "timesofoman.com",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
           "title": "Iran says ex-nuclear negotiator Jalili killed in US-Israeli strikes",
           "url": "https://www.freemalaysiatoday.com/category/world/2027/01/02/iran-says-ex-nuclear-negotiator-jalili-killed-in-us-israeli-strikes",
           "source": "freemalaysiatoday.com",
@@ -3255,14 +4487,6 @@
         {
           "country": "Iran",
           "topic": "Conflict",
-          "title": "Iranians take to the streets following killing of Iranian leader in US-Israel strike",
-          "url": "http://www.bignewsnetwork.com/news/279538420/iranians-take-to-the-streets-following-killing-of-iranian-leader-in-us-israel-strike",
-          "source": "bignewsnetwork.com",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
           "title": "US, Israel launch joint attack on Iran, Khamenei targeted",
           "url": "https://peoplesreview.com.np/2027/01/02/us-israel-launch-joint-attack-on-iran-khamenei-targeted/",
           "source": "peoplesreview.com.np",
@@ -3274,22 +4498,6 @@
           "title": "Arab News | Jordan's army intercept Iranian ballistic missiles",
           "url": "https://www.arabnews.com/middle-east/jordans-army-intercept-iranian-ballistic-missiles-3018549",
           "source": "arabnews.com",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Incoming congressional leaders respond as U.S. and Israel launch major strikes against Iran",
-          "url": "https://www.wlky.com/article/iran-isreal-congress-responds/74828407",
-          "source": "wlky.com",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US, Israel strike Iran's Fordow nuclear site; Tehran vows to",
-          "url": "http://www.bignewsnetwork.com/news/279538411/us-israel-strike-iran-fordow-nuclear-site-tehran-vows-to-teach-a-lesson",
-          "source": "bignewsnetwork.com",
           "published": "2027-01-02T05:00:00+00:00"
         },
         {
@@ -3311,14 +4519,6 @@
         {
           "country": "Iran",
           "topic": "Conflict",
-          "title": "The U.S. and Israel renew strikes on Iran",
-          "url": "https://www.kazu.org/npr-news/2027-01-01/the-u-s-and-israel-renew-strikes-on-iran",
-          "source": "kazu.org",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
           "title": "US-Israel strikes targeted Iran's Fordow nuclear facility, report says",
           "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-israel-strikes-targeted-irans-fordow-nuclear-facility-report-says",
           "source": "middleeasteye.net",
@@ -3335,22 +4535,6 @@
         {
           "country": "Iran",
           "topic": "Conflict",
-          "title": "Congressional leaders divided on latest Iran strikes along partisan lines",
-          "url": "https://www.elkharttruth.com/news/national/congressional-leaders-divided-on-latest-iran-strikes-along-partisan-lines/article_4096723d-bb5a-5658-b59f-c56518d7d626.html",
-          "source": "elkharttruth.com",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Political",
-          "title": "Iran will bury its enemies, avenge innocent blood of our brothers: Parliament Speaker Ghalibaf",
-          "url": "https://www.prokerala.com/news/articles/a1856349.html",
-          "source": "prokerala.com",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
           "title": "US confirms MOAB strike on Iranian island",
           "url": "https://www.prokerala.com/news/articles/a1856332.html",
           "source": "prokerala.com",
@@ -3362,14 +4546,6 @@
           "title": "US-Iran war: A look at the 'mother of all bombs' that the US military says it used against Iran",
           "url": "https://economictimes.indiatimes.com/news/international/world-news/us-iran-war-a-look-at-the-mother-of-all-bombs-that-the-us-military-says-it-used-against-iran/articleshow/137239281.cms",
           "source": "indiatimes.com",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "U.S. and Israel team up again for attacks on Iran",
-          "url": "http://www.afghanistannews.net/news/279538120/u-s-and-israel-team-up-again-for-attacks-on-iran",
-          "source": "afghanistannews.net",
           "published": "2027-01-02T05:00:00+00:00"
         },
         {
@@ -3435,1204 +4611,36 @@
           "url": "https://georgiatoday.ge/iran-launches-retaliatory-missile-attacks-on-israel-triggering-nationwide-air-raid-alerts/",
           "source": "georgiatoday.ge",
           "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Emirates suspends check-in for Dubai origin flights as Trump says strikes in Iran to go on \"for a long time\"",
-          "url": "https://timesofoman.com/article/181085-emirates-suspends-check-in-for-dubai-origin-flights-as-trump-says-strikes-in-iran-to-go-on-for-a-long-time",
-          "source": "timesofoman.com",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran's former nuclear negotiator Saeed Jalili and family killed in US-Israeli strike",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-former-nuclear-negotiator-saeed-jalili-and-family-killed-us",
-          "source": "middleeasteye.net",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran's top hardliner Saeed Jalili killed with family in US-Israeli attack: Report",
-          "url": "https://www.prokerala.com/news/articles/a1856341.html",
-          "source": "prokerala.com",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Senior Iranian leader Saeed Jalili killed in US-Israel strike, IDF assessing status of Mojtaba Khamenei",
-          "url": "https://economictimes.indiatimes.com/news/defence/senior-iranian-leader-saeed-jalili-killed-in-us-israel-strike-idf-assessing-status-of-mojtaba-khamenei/articleshow/137238144.cms",
-          "source": "indiatimes.com",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "U.S., Israel renew Iran strikes, citing nuclear push, chemical weapons plots",
-          "url": "https://www.elkharttruth.com/news/national/u-s-israel-renew-iran-strikes-citing-nuclear-push-chemical-weapons-plots/article_edf7b1d8-57ab-5cb3-9efc-7f1bbd4c4039.html",
-          "source": "elkharttruth.com",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US uses 'Mother of All Bombs' in strikes against Iran \u2013 Pajhwok Afghan News",
-          "url": "https://pajhwok.com/2027/01/02/us-uses-mother-of-all-bombs-in-strikes-against-iran/",
-          "source": "pajhwok.com",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "'Mother of all bombs': US and Israel launch new wave of strikes on Iran, Tehran responds with missiles against Israel as war reignites in the Middle East",
-          "url": "http://www.postregister.com/news/local/mother-of-all-bombs-us-and-israel-launch-new-wave-of-strikes-on-iran-tehran/article_b4f4dea7-b653-59f4-8f96-f54d451a4249.html",
-          "source": "postregister.com",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran responds with missiles as US and Israel launch fresh strikes \u2013 Ghanamma.com",
-          "url": "https://www.ghanamma.com/2027/01/02/iran-responds-with-missiles-as-us-and-israel-launch-fresh-strikes-3/",
-          "source": "ghanamma.com",
-          "published": "2027-01-02T05:00:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "War powers resolutions could halt Trump on Iran, Cuba",
-          "url": "https://www.thecourier.com.au/story/9416316/war-powers-resolutions-could-halt-trump-on-iran-cuba/",
-          "source": "thecourier.com.au",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Political",
-          "title": "President Trump says US and Israel have launched joint campaign against Iran",
-          "url": "https://www.fox969.com/2027/01/01/president-trump-says-us-and-israel-have-launched-joint-campaign-against-iran/",
-          "source": "fox969.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US military says it's dropped what's dubbed the 'mother of all bombs' on an Iranian island in the Strait of Hormuz",
-          "url": "https://www.fox969.com/2027/01/01/us-military-says-its-dropped-whats-dubbed-the-mother-of-all-bombs-on-an-iranian-island-in-the-strait-of-hormuz/",
-          "source": "fox969.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "United flight to Israel turns back midair after renewed Iran strikes",
-          "url": "https://www.jpost.com/israel-news/article-920079",
-          "source": "jpost.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike \u2014 most chasing one dormant wallet",
-          "url": "https://www.petervijeh.com/projects/iran-strike",
-          "source": "petervijeh.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Sen. Tammy Baldwin calls US strikes on Iran illegal, urges Congress to end war",
-          "url": "https://fox11online.com/news/local/sen-tammy-baldwin-calls-us-strikes-on-iran-illegal-urges-congress-to-end-war",
-          "source": "fox11online.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iranian atomic energy organization says Iran's Fordo nuclear facility was struck in US-Israeli attack \u2013 Hazleton Standard Speaker",
-          "url": "https://www.standardspeaker.com/2027/01/01/iranian-atomic-energy-organization-says-irans-fordo-nuclear-facility-was-struck-in-us-israeli-attack/",
-          "source": "standardspeaker.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "\"Aim of op to downgrade Iran's nuclear capabilities\": Israeli Policy analyst says strikes don't come as surprise",
-          "url": "http://www.australiannews.net/news/279538327/aim-of-op-to-downgrade-iran-nuclear-capabilities-israeli-policy-analyst-says-strikes-dont-come-as-surprise",
-          "source": "australiannews.net",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran's missile response exposes limits of Israeli strikes on Tehran's launchers",
-          "url": "https://www.jpost.com/middle-east/article-920083",
-          "source": "jpost.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "UK PM pushed for 'all alternatives' before Iran strike",
-          "url": "https://www.thecourier.com.au/story/9416286/uk-pm-pushed-for-all-alternatives-before-iran-strike/",
-          "source": "thecourier.com.au",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
-          "url": "https://www.news4jax.com/news/politics/2027/01/02/democrats-preparing-war-powers-resolutions-to-halt-trump-in-iran-cuba/",
-          "source": "news4jax.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran conflict spreads as UAE, Jordan report missile threats and Iraq attacks",
-          "url": "https://middle-east-online.com/en/iran-conflict-spreads-uae-jordan-report-missile-threats-and-iraq-attacks",
-          "source": "middle-east-online.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Dems preparing war powers resolutions to halt Trump in Iran",
-          "url": "https://gazette.com/2027/01/01/democrats-preparing-war-powers-resolutions-to-halt-trump-in-iran-cuba/",
-          "source": "gazette.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran Supreme Leader Mojtaba Khamenei's Bunker Hit In US-Israel Strikes, 4 Top Leaders' Residences Targeted In Tehran; IRGC Vows 'Crushing Response'",
-          "url": "https://www.newsx.com/regionals/iran-supreme-leader-mojtaba-khameneis-bunker-hit-in-us-israel-strikes-4-top-leaders-residences-targeted-in-tehran-irgc-vows-crushing-response-301967/",
-          "source": "newsx.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Burnham urged Trump to consider alternatives to military action against Iran",
-          "url": "https://www.hexham-courant.co.uk/news/national/26860046.burnham-urged-trump-consider-alternatives-military-action-iran/",
-          "source": "hexham-courant.co.uk",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Democrats Slam Fresh Iran Strikes",
-          "url": "https://politicalwire.com/2027/01/01/democrats-slam-fresh-iran-strikes/",
-          "source": "politicalwire.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
-          "url": "https://www.news4jax.com/news/politics/2027/01/02/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes/",
-          "source": "news4jax.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran says it began 'crushing response' after US-Israeli strikes",
-          "url": "https://www.jpost.com/middle-east/iran-news/article-920075",
-          "source": "jpost.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Donald Trump has launched a fresh round of strikes on Iran",
-          "url": "https://augustafreepress.com/news/donald-trump-has-launched-a-fresh-round-of-strikes-on-iran-because-of-fentanyl/",
-          "source": "augustafreepress.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Here's where things stand as US and Israel attack Iran and Tehran responds",
-          "url": "http://www.dailyadvance.com/news/national/heres-where-things-stand-as-us-and-israel-attack-iran-and-tehran-responds/article_dc718389-6e5b-5973-b7a3-3a32e965a5c6.html",
-          "source": "dailyadvance.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Renewed U.S.-Israeli Strikes on Iran Deepen Strait of Hormuz Energy Risks for Asia \u2013 Thailand Business News",
-          "url": "https://www.thailand-business-news.com/middle-east/348822-renewed-u-s-israeli-strikes-on-iran-deepen-strait-of-hormuz-energy-risks-for-asia",
-          "source": "thailand-business-news.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran war escalates: Israel targets Supreme Leader Mojtaba Khamenei, 4 top leaders in Tehran",
-          "url": "https://www.businesstoday.in/world/story/iran-war-escalates-israel-targets-supreme-leader-mojtaba-khamenei-4-top-leaders-in-tehran-576792-2027-01-02",
-          "source": "businesstoday.in",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Democrats preparing war powers resolutions to halt Trump in Iran",
-          "url": "https://jcpost.com/posts/a168a321-17b0-4407-a0ae-dec4e2735ece",
-          "source": "jcpost.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US, Israel launch massive missile & drone strikes on Iran; Trump claims 'assassination plots'",
-          "url": "https://www.businesstoday.in/world/story/us-israel-launch-massive-missile-drone-strikes-on-iran-trump-claims-assassination-plots-576790-2027-01-02",
-          "source": "businesstoday.in",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Happy 2027: US and Israel launch new air strikes against Iran",
-          "url": "https://jcpost.com/posts/b778c9e5-47ab-4b08-9831-2e0acb6ecba2",
-          "source": "jcpost.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iranian atomic energy organization says Iran's Fordo nuclear facility was struck in US-Israeli attack \u2013 Hartford Courant",
-          "url": "https://www.courant.com/2027/01/01/iranian-atomic-energy-organization-says-irans-fordo-nuclear-facility-was-struck-in-us-israeli-attack/",
-          "source": "courant.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump: US and Israel launch new strikes on Iran",
-          "url": "https://www.fox13news.com/news/trump-us-israel-launch-new-strikes-iran-2027",
-          "source": "fox13news.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran's top hardliner Saeed Jalili killed with family in US-Israeli attack",
-          "url": "https://www.orissapost.com/irans-top-hardliner-saeed-jalili-killed-with-family-in-us-israeli-attack/",
-          "source": "orissapost.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Missile threats as Iran vows retaliation for US attacks",
-          "url": "https://www.thecourier.com.au/story/9416285/missile-threats-as-iran-vows-retaliation-for-us-attacks/",
-          "source": "thecourier.com.au",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iranian atomic energy organization says Iran's Fordo nuclear facility was struck in US-Israeli attack | News",
-          "url": "http://www.dailyadvance.com/news/world/iranian-atomic-energy-organization-says-iran-s-fordo-nuclear-facility-was-struck-in-us-israeli/article_017ce1fa-2248-5c43-91b8-200db8026b0a.html",
-          "source": "dailyadvance.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US drops 'Mother of All Bombs' on Iranian island in joint strikes for first time",
-          "url": "https://www.jpost.com/middle-east/article-920077",
-          "source": "jpost.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "\ud83c\udfa5US military shows they dropped  'mother of all bombs' on Iran",
-          "url": "https://jcpost.com/posts/b43019eb-36cf-4186-a543-0b933c475159",
-          "source": "jcpost.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iranian atomic energy organization says Iran's Fordo nuclear facility was struck in US-Israeli attack",
-          "url": "https://www.ajc.com/news/2027/01/us-and-israel-launch-joint-campaign-against-iran-as-unpopular-war-intensifies-anew-6/",
-          "source": "ajc.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US Israel strikes Iran: 4 countries close airspace; Emirates, Air India, IndiGo issue advisories",
-          "url": "https://www.businesstoday.in/world/story/us-israel-strikes-iran-4-countries-close-airspace-emirates-air-india-indigo-issue-advisories-576795-2027-01-02",
-          "source": "businesstoday.in",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "West Asia conflict: Iran's former nuclear negotiator Saeed Jalili and family killed in US Israeli strikes, say reports",
-          "url": "https://www.businesstoday.in/world/story/west-asia-conflict-irans-former-nuclear-negotiator-saeed-jalili-and-family-killed-in-us-israeli-strikes-say-reports-576793-2027-01-02",
-          "source": "businesstoday.in",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump Will Explain Iran Attack at Mar-a-Lago",
-          "url": "https://politicalwire.com/2027/01/01/trump-will-explain-iran-attack-at-mar-a-lago/",
-          "source": "politicalwire.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Southern Lebanese begin evacuating as Hezbollah weighs joining Iran war",
-          "url": "https://www.jpost.com/middle-east/article-920082",
-          "source": "jpost.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Two Democrats Push to Impeach Trump Over Iran Strikes",
-          "url": "https://politicalwire.com/2027/01/01/two-democrats-push-to-impeach-trump-over-iran-strikes/",
-          "source": "politicalwire.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US unleashes 'mother of all bombs' on Iran as military operations escalate",
-          "url": "https://www.kxxv.com/world/middle-east/iran-reports-widespread-explosions-in-apparent-new-wave-of-strikes",
-          "source": "kxxv.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iranian atomic energy organization says Iran's Fordo nuclear facility was struck in US-Israeli attack | World News",
-          "url": "http://www.thegazette.com/news/world/iranian-atomic-energy-organization-says-iran-s-fordo-nuclear-facility-was-struck-in-us-israeli/article_1d337464-901c-5f09-a94f-1286148d4cd6.html",
-          "source": "thegazette.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Renewed Strikes Against Iran Expected to Last for Days",
-          "url": "https://politicalwire.com/2027/01/01/renewed-strikes-against-iran-expected-to-last-for-days/",
-          "source": "politicalwire.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump launches new strikes on Iran, threatens wider retaliation",
-          "url": "https://middle-east-online.com/en/trump-launches-new-strikes-iran-threatens-wider-retaliation",
-          "source": "middle-east-online.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Democratic lawmakers criticize new U.S. and Israel strikes on Iran",
-          "url": "https://www.wcvb.com/article/democratic-lawmakers-criticize-new-us-and-israel-strikes-on-iran/74828702",
-          "source": "wcvb.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Democrats prepare war powers bills to halt Trump in Iran, Cuba",
-          "url": "https://www.orissapost.com/democrats-prepare-war-powers-bills-to-halt-trump-in-iran-cuba/",
-          "source": "orissapost.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Saudi Arabia shoots down 5 Iranian missiles as Tehran targets US Gulf allies",
-          "url": "https://nypost.com/2027/01/01/world-news/saudi-arabia-shoots-down-5-iranian-missiles-as-tehran-targets-us-gulf-allies/",
-          "source": "nypost.com",
-          "published": "2027-01-02T04:45:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran confirms former chief nuclear negotiator Saeed Jalili killed in US-Israeli strikes  - International",
-          "url": "https://www.dailymirror.lk/international/Iran-confirms-former-chief-nuclear-negotiator-Saeed-Jalili-killed-in-US-Israeli-strikes/107-358554",
-          "source": "dailymirror.lk",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Latest developments: US-Israel strike Iran",
-          "url": "https://www.al-monitor.com/originals/2027/01/latest-developments-us-israel-strike-iran",
-          "source": "al-monitor.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US, Israel Launch Fresh Strikes on Iran; Tehran Vows Retaliation",
-          "url": "https://kashmirlife.net/us-israel-launch-fresh-strikes-on-iran-tehran-vows-retaliation-468347/",
-          "source": "kashmirlife.net",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Congree MP Manish Tewari calls US Military actions on Iran",
-          "url": "http://www.greekherald.com/news/279538330/congree-mp-manish-tewari-calls-us-military-actions-on-iran-abject-weaponisation-for-partisan-political-purposes",
-          "source": "greekherald.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Updates on U.S., Israel launching new strikes on Iran",
-          "url": "http://www.theuknews.com/news/279538213/updates-on-us-israel-launching-new-strikes-on-iran",
-          "source": "theuknews.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iranian atomic energy organization says Iran's Fordo nuclear facility was struck in US-Israeli attack \u2013 Wilkes-Barre Citizens' Voice",
-          "url": "https://www.citizensvoice.com/2027/01/01/iranian-atomic-energy-organization-says-irans-fordo-nuclear-facility-was-struck-in-us-israeli-attack/",
-          "source": "citizensvoice.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran hits Israel and the UAE in retaliatory strikes",
-          "url": "https://www.washingtonexaminer.com/news/world/4849922/iran-hits-israel-uae-retaliatory-strikes-air-defense-system-detected-threat/",
-          "source": "washingtonexaminer.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump renews strikes on Iran, cites 'vast lethal plotting, assassination campaign'",
-          "url": "https://www.washingtonexaminer.com/policy/defense/4849872/iranian-state-media-reports-renewed-u-s-strikes-on-tehran/",
-          "source": "washingtonexaminer.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump says new US-Israeli attacks may have hit Iran's supreme leader",
-          "url": "https://www.naharnet.com:443/stories/en/324778-trump-says-new-us-israeli-attacks-may-have-hit-iran-s-supreme-leader",
-          "source": "naharnet.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US, Israel launch major attack on Iran, restart war",
-          "url": "https://www.reviewjournal.com/news/nation-and-world/president-trump-says-us-israel-have-launched-joint-campaign-against-iran-3934141/",
-          "source": "reviewjournal.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran responds with missiles as US and Israel launch fresh strikes",
-          "url": "https://www.myjoyonline.com/iran-responds-with-missiles-as-us-and-israel-launch-fresh-strikes/",
-          "source": "myjoyonline.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes \u2013 Winnipeg Free Press",
-          "url": "https://www.winnipegfreepress.com/world/2027/01/01/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes",
-          "source": "winnipegfreepress.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "\"Strikes will go on for long\": Trump says US likely to attack Pickaxe Mountain in Iran",
-          "url": "http://www.greekherald.com/news/279538360/strikes-will-go-on-for-long-trump-says-us-likely-to-attack-pickaxe-mountain-in-iran",
-          "source": "greekherald.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US, Israel Launch Fresh Strikes On Iran; Mojtaba Khamenei, IRGC Chief's Bunker Targeted",
-          "url": "https://www.oneindia.com/international/us-israel-launch-fresh-strikes-on-iran-mojtaba-khamenei-irgc-chief-s-bunker-targeted-8306333.html",
-          "source": "oneindia.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "'Mother of All Bombs' used on Iran for first time in new year strikes",
-          "url": "https://www.washingtonexaminer.com/policy/defense/4849940/us-mother-of-all-bombs-moab-iran-first-time/",
-          "source": "washingtonexaminer.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US/IUsrael Iran Attacks",
-          "url": "https://politicaldog101.com/tag/us-iusrael-iran-attacks/",
-          "source": "politicaldog101.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US, Israel launch joint campaign against Iran as unpopular war intensifies anew",
-          "url": "https://www.koreatimes.co.kr/world/20270102/us-israel-launch-joint-campaign-against-iran-as-unpopular-war-intensifies-anew",
-          "source": "koreatimes.co.kr",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
-          "url": "https://www.naharnet.com:443/stories/en/324776-eisenkot-says-iran-strikes-target-nuclear-capacity-seek-long-term-change",
-          "source": "naharnet.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran Guards say launching missile, drone attacks against US, Israeli targets",
-          "url": "https://www.channelnewsasia.com/world/iran-revolutionary-guards-launching-missile-drone-attacks-us-israel-6746311",
-          "source": "channelnewsasia.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump And Israel launch Limited strikes against Iran\u2026..Again",
-          "url": "https://politicaldog101.com/2027/01/trump-and-israel-launch-limited-strikes-against-iran-again/",
-          "source": "politicaldog101.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Countries across Middle East report missile threats as Iran retaliates after US-Israeli attacks  - International",
-          "url": "https://www.dailymirror.lk/international/Countries-across-Middle-East-report-missile-threats-as-Iran-retaliates-after-US-Israeli-attacks/107-358557",
-          "source": "dailymirror.lk",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Israel, Iran and Syria close airspace after US-Israeli strikes; US raises travel warning  - International",
-          "url": "https://www.dailymirror.lk/international/Israel-Iran-and-Syria-close-airspace-after-US-Israeli-strikes-US-raises-travel-warning/107-358556",
-          "source": "dailymirror.lk",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US, Israel launch major attack on Iran; Tehran fires missiles at Israel  - International",
-          "url": "https://www.dailymirror.lk/breaking-news/US-Israel-launch-major-attack-on-Iran-Tehran-fires-missiles-at-Israel/107-358552",
-          "source": "dailymirror.lk",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran says ex-nuclear negotiator Saeed Jalili killed in U.S.-Israel strikes",
-          "url": "https://www.thehindu.com/news/international/iran-says-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes/article71882589.ece",
-          "source": "thehindu.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Operation Aims to Damage Iran's Nuclear, Military Capabilities: Israel PM Eisenkot",
-          "url": "https://www.oneindia.com/international/operation-aims-to-damage-irans-nuclear-military-capabilities-israel-pm-eisenkot-8306337.html",
-          "source": "oneindia.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
-          "url": "http://www.iraqsun.com/news/279538183/us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
-          "source": "iraqsun.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump Iran Attacks Jan 2027",
-          "url": "https://politicaldog101.com/tag/trump-iran-attacks-jan-2027/",
-          "source": "politicaldog101.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US, Israel Launch Joint Attack on Iran, Which Launched Missiles at Israel in Retaliation",
-          "url": "https://washingtonjewishweek.com/us-israel-launch-joint-attack-on-iran-which-launched-missiles-at-israel-in-retaliation/",
-          "source": "washingtonjewishweek.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "\"Will defend ourselves with all our might\": Iran Foreign Minister Araghchi promises fightback from Tehran after strikes",
-          "url": "http://www.greekherald.com/news/279538367/will-defend-ourselves-with-all-our-might-iran-foreign-minister-araghchi-promises-fightback-from-tehran-after-strikes",
-          "source": "greekherald.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US and Israel launch new joint strikes against Iran, in photos",
-          "url": "https://www.dailygazette.com/ade/ap/national/us-and-israel-launch-new-joint-strikes-against-iran-in-photos/article_7a5f56b7-6b15-50a1-a1a5-bae292c4f3b2.html",
-          "source": "dailygazette.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran vows to bring enemies 'to their knees' after US, Israel attacks",
-          "url": "https://www.naharnet.com:443/stories/en/324775-iran-vows-to-bring-enemies-to-their-knees-after-us-israel-attacks",
-          "source": "naharnet.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Incoming US Democratic leader says will seek to force end to Iran war",
-          "url": "https://www.naharnet.com:443/stories/en/324772-incoming-us-democratic-leader-says-will-seek-to-force-end-to-iran-war",
-          "source": "naharnet.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Salam calls for 'shielding Lebanon' as war on Iran renews",
-          "url": "https://www.naharnet.com:443/stories/en/324777-salam-calls-for-shielding-lebanon-as-war-on-iran-renews",
-          "source": "naharnet.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump confirms new strikes on Iran, explosions heard in Tehran and Mashhad * WorldNetDaily * by Cristina Laila, The Gateway Pundit",
-          "url": "https://www.wnd.com/2027/01/trump-confirms-new-strikes-iran-explosions-heard-tehran/",
-          "source": "wnd.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "U.S., Israel launch another war of aggression against Iran, hit nearly all provinces",
-          "url": "https://wibailoutpeople.org/2027/01/01/u-s-israel-launch-another-war-of-aggression-against-iran-hit-nearly-all-provinces/",
-          "source": "wibailoutpeople.org",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Eisenkot says operation aims to damage Iran's nuclear, military capabilities",
-          "url": "https://kashmirreader.com/2027/01/02/eisenkot-says-operation-aims-to-damage-irans-nuclear-military-capabilities/",
-          "source": "kashmirreader.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "'70-30 chance' US strikes on Iran killed Supreme Leader Mojtaba Khamenei, Trump says  - International",
-          "url": "https://www.dailymirror.lk/international/70-30-chance-US-strikes-on-Iran-killed-Supreme-Leader-Mojtaba-Khamenei-Trump-says/107-358558",
-          "source": "dailymirror.lk",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "World News: Trump threatens to 'obliterate' Iran infrastructure if Tehran attacks regional energy facilities",
-          "url": "https://www.gdnonline.com:443/Details/1417462",
-          "source": "gdnonline.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US, Israel strike Iran's Fordow nuclear facility",
-          "url": "https://www.trend.az/world/4263468.html",
-          "source": "trend.az",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Former CENTCOM Deputy: Iran's Missile, Drone Capabilities Are Key To Ending War",
-          "url": "https://www.rferl.org/a/centcom-iran-strikes-israel-intelligence-harward/33932019.html",
-          "source": "rferl.org",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Here's where things stand as US and Israel attack Iran and Tehran responds \u2013 Baltimore Sun",
-          "url": "https://www.baltimoresun.com/2027/01/01/heres-where-things-stand-as-us-and-israel-attack-iran-and-tehran-responds/",
-          "source": "baltimoresun.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US-Israel attacks raise question over fate of Iran's new supreme leader - AL-MONITOR: The Middle East\u02bcs leading independent news source since 2012",
-          "url": "https://www.al-monitor.com/originals/2027/01/us-israel-attacks-raise-question-over-fate-irans-new-supreme-leader",
-          "source": "al-monitor.com",
-          "published": "2027-01-02T04:30:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "'Does not make sense': Ex-intel official disputes Trump's Iran fentanyl attack claim",
-          "url": "https://www.rawstory.com/trump-iran-chemical/",
-          "source": "rawstory.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Mojtaba Khamenei, IRGC chief's bunker and homes of Ghalibaf, senior Iranian leaders targeted in US-Israel strikes: Report",
-          "url": "http://www.newyorktelegraph.com/news/279538123/mojtaba-khamenei-irgc-chief-bunker-and-homes-of-ghalibaf-senior-iranian-leaders-targeted-in-us-israel-strikes-report",
-          "source": "newyorktelegraph.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Israel attempted to assassinate Iranian Supreme Leader Mojtaba Khamenei in fresh strikes in Masshad: Report",
-          "url": "http://www.vietnamtribune.com/news/279537994/israel-attempted-to-assassinate-iranian-supreme-leader-mojtaba-khamenei-in-fresh-strikes-in-masshad-report",
-          "source": "vietnamtribune.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "West Asia Conflict: US & Israel begin fresh strikes on Iran",
-          "url": "https://organiser.org/2027/01/02/435858/international/us-israel-attack-iran-target-mojtaba-khamenei-and-destroy-key-bridges-severing-highway-links-between-major-cities/",
-          "source": "organiser.org",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US Unleashes Massive GBU-43 'Mother Of All Bombs' On Iran As Israel Strikes Supreme Leader's Bunker And Top Officials",
-          "url": "https://www.freepressjournal.in/world/us-unleashes-massive-gbu-43-mother-of-all-bombs-on-iran-as-israel-strikes-supreme-leaders-bunker-and-top-officials-watch",
-          "source": "freepressjournal.in",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran war: Air India warns of flight delays, cancellations as IndiGo revises international schedules",
-          "url": "https://www.moneycontrol.com/world/iran-war-air-india-warns-of-flight-delays-cancellations-as-indigo-revises-international-schedules-article-14115207.html",
-          "source": "moneycontrol.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "'50-50, maybe 70-30': Trump on chances of Iran's Mojtaba Khamenei, IRGC chief being killed in strikes",
-          "url": "https://www.moneycontrol.com/world/50-50-maybe-70-30-trump-on-chances-of-iran-s-mojtaba-khamenei-irgc-chief-being-killed-in-strikes-article-14115202.html",
-          "source": "moneycontrol.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies anew",
-          "url": "https://www.republicanherald.com/2027/01/01/us-and-israel-launch-joint-campaign-against-iran-as-unpopular-war-intensifies-anew/",
-          "source": "republicanherald.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran's former nuclear negotiator Saeed Jalili killed in US-Israeli strikes",
-          "url": "https://www.siasat.com/irans-former-nuclear-negotiator-saeed-jalili-killed-in-us-israeli-strikes-3612010/",
-          "source": "siasat.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Tensions flare in Middle East: Explosions heard in UAE, Jordan, Iraq as Iran retaliates to fresh US strikes",
-          "url": "https://www.moneycontrol.com/world/tensions-flare-in-middle-east-explosions-heard-in-uae-jordan-iraq-as-iran-retaliates-to-fresh-us-strikes-article-14115210.html",
-          "source": "moneycontrol.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran's security council says 'cross-border war' imposed on US, Israel",
-          "url": "https://www.presstv.co.uk/Detail/2027/01/02/784619/snsc-iran-imposing-cross-border-war-on-us-israel",
-          "source": "presstv.co.uk",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-          "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo",
-          "source": "bbc.co.uk",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump is considering more strikes on Iran and Cuba, reports say",
-          "url": "https://www.bostonherald.com/2027/01/01/trump-is-considering-more-strikes-on-iran-and-cuba-reports-say/",
-          "source": "bostonherald.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Explosions across Iran as US-Israel launch new joint strikes",
-          "url": "https://www.rediff.com/news/report/explosions-across-iran-as-us-israel-launch-new-joint-strikes/20270102.htm",
-          "source": "rediff.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US-Israeli strikes on Iran planned during Trump-Eisenkot Mar-a-Lago meeting",
-          "url": "https://www.jpost.com:443/middle-east/iran-news/article-920069",
-          "source": "jpost.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Israeli military releases footage of F-15 fighter jets taking off for fresh Iran strikes",
-          "url": "https://www.moneycontrol.com/world/israeli-military-releases-footage-f-15-fighter-jets-taking-off-for-fresh-iran-strikes-watch-article-14115184.html",
-          "source": "moneycontrol.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US, Israel launch another war of aggression against Iran, hit nearly all provinces",
-          "url": "https://www.presstv.co.uk/Detail/2027/01/01/784617/iranian-armed-forces-begin-retaliatory-strikes-after-explosions-across-iran-reports",
-          "source": "presstv.co.uk",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US, Israel launch joint attack on Iran - Jewish Community Voice",
-          "url": "https://www.jewishvoicesnj.org/articles/us-israel-launch-joint-attack-on-iran/",
-          "source": "jewishvoicesnj.org",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump says US attack on Iran 'not finished by a long shot', warns of more strikes",
-          "url": "https://www.moneycontrol.com/world/trump-says-us-attack-on-iran-not-finished-by-a-long-shot-warns-of-more-strikes-article-14115198.html",
-          "source": "moneycontrol.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "'Lying psychopath': Stephen Miller's Iran war rant blows up in his face",
-          "url": "https://www.rawstory.com/stephen-miller-trump-iran/",
-          "source": "rawstory.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "U.S., Israel renew military strikes against Iran",
-          "url": "https://www.magnoliareporter.com/news_and_business/regional_news/article_d7be6bcc-c4e0-4185-b92e-0b4c53dec33f.html",
-          "source": "magnoliareporter.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US launches missile and drone strikes in Iran, Trump says",
-          "url": "https://www.bostonherald.com/2027/01/01/us-launches-missile-and-drone-strikes-in-iran-trump-says/",
-          "source": "bostonherald.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "President Trump confirms strikes on Iran",
-          "url": "https://kyma.com/news/national-world/2027/01/01/president-trump-confirms-strikes-on-iran/",
-          "source": "kyma.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "U.S., Israel announce fresh wave of attacks on Iran",
-          "url": "https://www.cinaradio.com/2027/01/01/u-s-israel-announce-fresh-wave-of-attacks-on-iran/",
-          "source": "cinaradio.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Israeli settlers fear internal violence more than another war with Iran: Poll",
-          "url": "https://www.presstv.co.uk/Detail/2027/01/01/784611/israelis-fear-internal-violence-more-than-war-with-iran-poll",
-          "source": "presstv.co.uk",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Israel's Hadash calls on US lawmakers to oppose Iran war",
-          "url": "https://www.jpost.com:443/israel-news/politics-and-diplomacy/article-920073",
-          "source": "jpost.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Israel PM Eisenkot says diplomacy with Iran 'ran its course' as strikes target nuclear, military capabilities",
-          "url": "https://www.moneycontrol.com/world/israel-pm-eisenkot-says-diplomacy-with-iran-ran-its-course-as-strikes-target-nuclear-military-capabilities-article-14115179.html",
-          "source": "moneycontrol.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Political",
-          "title": "Iran Arrests Dozens Over Alleged Links To Anti-Government Protests",
-          "url": "https://www.cinaradio.com/2027/01/01/iran-arrests-dozens-over-alleged-links-to-anti-government-protests/",
-          "source": "cinaradio.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Gov't to Inspect Crude Supplies after Renewed US-Israel Attacks on Iran",
-          "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206506",
-          "source": "kbs.co.kr",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran's top security official says Armed Forces will strike US, Israeli interests 'beyond the region'",
-          "url": "https://www.presstv.co.uk/Detail/2027/01/02/784621/irans-top-security-official-says-armed-forces-will-strike-us-israeli-interests-beyond-the-region",
-          "source": "presstv.co.uk",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "'Not Tweedle Dee and Tweedle Dum': Senator rips Trump's top negotiators amid Iran strikes",
-          "url": "https://www.rawstory.com/trump-iran-war-kushner-witkoff/",
-          "source": "rawstory.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US Iran war live updates: US, Israel launch fresh strikes on Iran after month-long deadlock; Tehran says Fordow nuclear site hit",
-          "url": "https://www.moneycontrol.com/world/us-iran-war-live-updates-mother-of-all-bombs-moab-attack-iran-liveblog-14115204.html",
-          "source": "moneycontrol.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump's renewed Iran attack sets up clash with Democratic Congress",
-          "url": "https://www.freemalaysiatoday.com/category/world/2027/01/02/trump-s-renewed-iran-attack-sets-up-clash-with-democratic-congress",
-          "source": "freemalaysiatoday.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump confirms US and Israel have hit Iran with a 'missile, aerial, and drone attack' \u2013 The Irish Times",
-          "url": "https://www.irishtimes.com/world/middle-east/2027/01/01/trump-says-us-has-hit-iran-with-a-missile-aerial-and-drone-attack/",
-          "source": "irishtimes.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "U.S., Israel launch major strikes in Iran",
-          "url": "https://homenewshere.com/national/news/article_7acc84c1-d93f-5ebd-9e48-b735e64aef2d.html",
-          "source": "homenewshere.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Political",
-          "title": "US and Israel Attempt To Kill Iranian Supreme Leader, Parliament Speaker: Reports",
-          "url": "https://news.antiwar.com/2027/01/01/us-and-israel-attempt-to-kill-iranian-supreme-leader-parliament-speaker-reports/",
-          "source": "antiwar.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US deploys 'mother of all bombs' GBU-43 in fresh strikes on Iran",
-          "url": "https://www.moneycontrol.com/world/us-deploys-mother-of-all-bombs-against-iran-report-article-14115185.html",
-          "source": "moneycontrol.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump Faces Congressional Showdown As Democrats Move To Block Iran And Cuba Strikes Through War Powers Resolutions",
-          "url": "https://www.freepressjournal.in/world/trump-faces-congressional-showdown-as-democrats-move-to-block-iran-and-cuba-strikes-through-war-powers-resolutions",
-          "source": "freepressjournal.in",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "IDF targets Iran's chemical weapons program, weighs strikes on energy sites",
-          "url": "https://www.jpost.com:443/middle-east/iran-news/article-920070",
-          "source": "jpost.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Israel Says Iran War Could Be Long as Trump Vows 'Whatever It Takes' and Top Hard-Liner Is Reported Killed",
-          "url": "https://www.ibtimes.com.au/israel-us-iran-campaign-missiles-middle-east-1882716",
-          "source": "ibtimes.com.au",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "'Strong chances that he's dead': New details revealed in US and Israel strikes on Iran",
-          "url": "https://www.rawstory.com/iran-2678918496/",
-          "source": "rawstory.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran Launches Missile, Drone Attacks On US, Israeli Targets",
-          "url": "https://www.cinaradio.com/2027/01/01/iran-launches-missile-drone-attacks-on-us-israeli-targets/",
-          "source": "cinaradio.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran enforces near-total internet blackout amid US and Israel joint strikes",
-          "url": "https://www.jpost.com:443/middle-east/iran-news/article-920084",
-          "source": "jpost.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Democrats preparing war powers resolutions to curb Trump's Iran, Cuba military campaigns",
-          "url": "https://www.hindustantimes.com/world-news/democrats-preparing-war-powers-resolutions-to-curb-trump-s-iran-cuba-military-campaigns-101798859443737.html",
-          "source": "hindustantimes.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Israel closes airspace, suspends flights as US, Israel launch strikes on Iran",
-          "url": "https://www.jpost.com:443/israel-news/article-920068",
-          "source": "jpost.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US Embassy in Israel orders staff to shelter in place amid Iran strikes",
-          "url": "https://www.jpost.com:443/international/article-920080",
-          "source": "jpost.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump Says Iran's Supreme Leader May Have Been Killed in Latest Strikes l KBS WORLD",
-          "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206504",
-          "source": "kbs.co.kr",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "U.S. bombers reportedly drop MOAB on Iran as renewed strikes set to last days",
-          "url": "https://homenewshere.com/national/news/article_34b91094-a8df-5aee-8efd-465ea4797dbb.html",
-          "source": "homenewshere.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Joint US-Israel strikes on Iran's Mashhad target Supreme Leader Mojtaba Khamenei",
-          "url": "https://www.jpost.com:443/middle-east/iran-news/article-920072",
-          "source": "jpost.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "US and Israel launch strikes on Iran as conflict reignites",
-          "url": "https://13wham.com/news/nation-world/iranian-media-reports-explosions-in-tehran-other-cities-amid-rising-us-iran-tensions",
-          "source": "13wham.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Iran's Mojtaba Khamenei, Other Top Leaders Targeted In New US-Israel Strikes: Report",
-          "url": "https://www.cinaradio.com/2027/01/01/irans-mojtaba-khamenei-other-top-leaders-targeted-in-new-us-israel-strikes-report/",
-          "source": "cinaradio.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond",
-          "url": "https://ksevradio.com/saudi-arabia-says-it-intercepts-five-missiles-launched-from-iran-reserves-right-to-respond/",
-          "source": "ksevradio.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "Trump announces joint strikes with Israel against Iran, renewing conflict",
-          "url": "https://wpde.com/news/nation-world/iranian-media-reports-explosions-in-tehran-other-cities-amid-rising-us-iran-tensions",
-          "source": "wpde.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Iran",
-          "topic": "Conflict",
-          "title": "What we know about US and Israel's latest strikes on Iran",
-          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
-          "source": "bbc.co.uk",
-          "published": "2027-01-02T04:15:00+00:00"
         }
       ]
     },
     "Saudi Arabia": {
-      "updated": "2027-01-02T04:58:11.218787+00:00",
+      "updated": "2027-01-02T05:53:42.438801+00:00",
       "articles": [
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Saudi Arabia reserves right to respond after shooting down 5 Iranian ballistic missiles",
+          "url": "https://www.moneycontrol.com/world/saudi-arabia-reserves-right-to-respond-after-shooting-down-5-iranian-ballistic-missiles-article-14115230.html",
+          "source": "moneycontrol.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Saudi Arabia: 5 missiles fired from Iran intercepted",
+          "url": "https://www.yeniasya.com/en/world/saudi-arabia-5-missiles-fired-from-iran-intercepted_731020",
+          "source": "yeniasya.com",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
+        {
+          "country": "Saudi Arabia",
+          "topic": "Conflict",
+          "title": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond",
+          "url": "https://whbl.com/2027/01/01/saudi-arabia-says-it-intercepts-five-missiles-launched-from-iran-reserves-right-to-respond/",
+          "source": "whbl.com",
+          "published": "2027-01-02T05:15:00+00:00"
+        },
         {
           "country": "Saudi Arabia",
           "topic": "Conflict",
@@ -4671,14 +4679,6 @@
           "title": "Middle East On Edge Again: Blasts Heard In Dubai, Saudi Intercepts Missiles",
           "url": "https://www.dailyexcelsior.com/middle-east-on-edge-again-blasts-heard-in-dubai-saudi-intercepts-missiles/",
           "source": "dailyexcelsior.com",
-          "published": "2027-01-02T04:15:00+00:00"
-        },
-        {
-          "country": "Saudi Arabia",
-          "topic": "Conflict",
-          "title": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond",
-          "url": "https://ksevradio.com/saudi-arabia-says-it-intercepts-five-missiles-launched-from-iran-reserves-right-to-respond/",
-          "source": "ksevradio.com",
           "published": "2027-01-02T04:15:00+00:00"
         },
         {
@@ -4892,8 +4892,16 @@
       ]
     },
     "United Arab Emirates": {
-      "updated": "2027-01-02T04:58:11.218787+00:00",
+      "updated": "2027-01-02T05:53:42.438801+00:00",
       "articles": [
+        {
+          "country": "United Arab Emirates",
+          "topic": "Conflict",
+          "title": "Brits issued 'avoid' travel warning for Eygpt, Jordan, UAE after renewed Iran strikes",
+          "url": "https://www.mirror.co.uk/news/world-news/travel-update-middle-east-brits-38031181",
+          "source": "mirror.co.uk",
+          "published": "2027-01-02T05:45:00+00:00"
+        },
         {
           "country": "United Arab Emirates",
           "topic": "Conflict",
